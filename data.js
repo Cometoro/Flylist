@@ -17440,9 +17440,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "펜트하우스",
     "tags": [
       "드라마 OST"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    ]
   },
   {
     "number": "90165",
@@ -17455,9 +17453,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "니키",
     "tags": [
       "Lily"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    ]
   },
   {
     "number": "90164",
@@ -17468,9 +17464,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "米津玄師",
     "tagKo": "요네즈 켄시",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    "tags": []
   },
   {
     "number": "90163",
@@ -17481,9 +17475,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "藤井風",
     "tagKo": "후지이 카제",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    "tags": []
   },
   {
     "number": "90156",
@@ -17496,9 +17488,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "피노키오피",
     "tags": [
       "하츠네 미쿠"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    ]
   },
   {
     "number": "90152",
@@ -17509,9 +17499,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "SHISHAMO",
     "tagKo": "시샤모",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    "tags": []
   },
   {
     "number": "90157",
@@ -17524,9 +17512,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "아도",
     "tags": [
       "애니메이션"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    ]
   },
   {
     "number": "90155",
@@ -17539,9 +17525,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "오렌지스타",
     "tags": [
       "IA"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    ]
   },
   {
     "number": "90150",
@@ -17552,9 +17536,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "RADWIMPS",
     "tagKo": "래드윔프스",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    "tags": []
   },
   {
     "number": "90149",
@@ -17567,9 +17549,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "백 넘버",
     "tags": [
       "드라마 OST"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    ]
   },
   {
     "number": "90148",
@@ -17580,9 +17560,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "レトロリロン",
     "tagKo": "레트로리론",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    "tags": []
   },
   {
     "number": "90147",
@@ -17595,9 +17573,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "바운디",
     "tags": [
       "애니메이션"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    ]
   },
   {
     "number": "71052",
@@ -17607,9 +17583,7 @@ window.FLYLIST_SONGS = [
     "tag": "네네코 마시로",
     "category": "버츄얼 아티스트",
     "group": "스텔라이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    "tags": []
   },
   {
     "number": "71075",
@@ -17622,9 +17596,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "유니",
       "시유"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-10-01"
+    ]
   },
   {
     "number": "70801",
@@ -17636,8 +17608,477 @@ window.FLYLIST_SONGS = [
     "group": "상록수",
     "tags": [
       "시유"
+    ]
+  },
+  {
+    "number": "90168",
+    "titleKo": "리빙 데드",
+    "titleOriginal": "リビングデッド",
+    "artist": "なとり",
+    "tag": "なとり",
+    "category": "J-POP",
+    "group": "なとり",
+    "tagKo": "나토리",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90169",
+    "titleKo": "아이 아이 아",
+    "titleOriginal": "アイ・アイ・ア",
+    "artist": "Ado",
+    "tag": "Ado",
+    "category": "J-POP",
+    "group": "Ado",
+    "tagKo": "아도",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90171",
+    "titleKo": "100엔 키스",
+    "titleOriginal": "100円キッス",
+    "artist": "LET ME KNOW",
+    "tag": "LET ME KNOW",
+    "category": "J-POP",
+    "group": "LET ME KNOW",
+    "tagKo": "렛 미 노우",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90174",
+    "titleKo": "모에챳카 파이어",
+    "titleOriginal": "モエチャッカファイア",
+    "artist": "弌誠",
+    "tag": "弌誠",
+    "category": "J-POP",
+    "group": "弌誠",
+    "tagKo": "잇세이",
+    "tags": [
+      "젠레스 존 제로"
     ],
     "updateType": "new",
-    "updatedAt": "2026-10-01"
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90175",
+    "titleKo": "레몬 멜론 쿠키",
+    "titleOriginal": "LEMON MELON COOKIE",
+    "artist": "TAK(Feat.初音ミク)",
+    "tag": "TAK",
+    "category": "보카로",
+    "group": "TAK",
+    "tagKo": "탁",
+    "tags": [
+      "하츠네 미쿠"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90176",
+    "titleKo": "융해 sink",
+    "titleOriginal": "融解sink",
+    "artist": "Vaundy",
+    "tag": "Vaundy",
+    "category": "J-POP",
+    "group": "Vaundy",
+    "tagKo": "바운디",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90177",
+    "titleKo": "새벽이 오기 전에 뛰어올라",
+    "titleOriginal": "夜明け前に飛び乗って",
+    "artist": "MIMI(Feat.初音ミク)",
+    "tag": "MIMI",
+    "category": "보카로",
+    "group": "MIMI",
+    "tagKo": "미미",
+    "tags": [
+      "하츠네 미쿠"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90179",
+    "titleKo": "제로",
+    "titleOriginal": "零-zero-",
+    "artist": "tuki.",
+    "tag": "tuki.",
+    "category": "애니메이션",
+    "group": "스노우볼 어스",
+    "tagKo": "츠키",
+    "tags": [
+      "애니메이션"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90181",
+    "titleKo": "열이상",
+    "titleOriginal": "熱異常",
+    "artist": "いよわ(Feat.足立レイ)",
+    "tag": "いよわ",
+    "category": "보카로",
+    "group": "いよわ",
+    "tagKo": "이요와",
+    "tags": [
+      "아다치 레이"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90182",
+    "titleKo": "계속 러브송",
+    "titleOriginal": "ずっとラブソング",
+    "artist": "Vaundy",
+    "tag": "Vaundy",
+    "category": "J-POP",
+    "group": "Vaundy",
+    "tagKo": "바운디",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90184",
+    "titleKo": "Bedroom Talk",
+    "titleOriginal": "Bedroom Talk",
+    "artist": "Official髭男dism",
+    "tag": "Official髭男dism",
+    "category": "J-POP",
+    "group": "Official髭男dism",
+    "tagKo": "오피셜히게단디즘",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90185",
+    "titleKo": "러그 트레인",
+    "titleOriginal": "ラグトレイン",
+    "artist": "稲葉曇(Feat.歌愛ユキ)",
+    "tag": "稲葉曇",
+    "category": "보카로",
+    "group": "稲葉曇",
+    "tagKo": "이나바 쿠모리",
+    "tags": [
+      "카아이 유키"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90186",
+    "titleKo": "Future Place",
+    "titleOriginal": "Future Place",
+    "artist": "Poppin'Party",
+    "tag": "Poppin'Party",
+    "category": "애니메이션",
+    "group": "BanG Dream!",
+    "tagKo": "포핀파티",
+    "tags": [
+      "애니메이션",
+      "게임 OST"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90187",
+    "titleKo": "퍼펫",
+    "titleOriginal": "Puppet",
+    "artist": "なとり",
+    "tag": "なとり",
+    "category": "J-POP",
+    "group": "なとり",
+    "tagKo": "나토리",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90191",
+    "titleKo": "아무것도 없어",
+    "titleOriginal": "なんもねえ",
+    "artist": "忘れらんねえよ",
+    "tag": "忘れらんねえよ",
+    "category": "애니메이션",
+    "group": "야니네코",
+    "tagKo": "와스레란네에요",
+    "tags": [
+      "애니메이션"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90194",
+    "titleKo": "이데아가 넘쳐서 잠들 수 없어",
+    "titleOriginal": "イデアが溢れて 眠れない",
+    "artist": "Vaundy",
+    "tag": "Vaundy",
+    "category": "J-POP",
+    "group": "Vaundy",
+    "tagKo": "바운디",
+    "tags": [
+      "드라마 OST"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90195",
+    "titleKo": "전생사과",
+    "titleOriginal": "転生林檎",
+    "artist": "ピノキオピー(Feat.初音ミク)",
+    "tag": "ピノキオピー",
+    "category": "보카로",
+    "group": "ピノキオピー",
+    "tagKo": "피노키오피",
+    "tags": [
+      "하츠네 미쿠"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90198",
+    "titleKo": "파라볼라",
+    "titleOriginal": "パラボラ",
+    "artist": "Official髭男dism",
+    "tag": "Official髭男dism",
+    "category": "J-POP",
+    "group": "Official髭男dism",
+    "tagKo": "오피셜히게단디즘",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90199",
+    "titleKo": "올 나이트 라디오",
+    "titleOriginal": "オールナイトレディオ",
+    "artist": "Ado",
+    "tag": "Ado",
+    "category": "J-POP",
+    "group": "Ado",
+    "tagKo": "아도",
+    "tags": [
+      "드라마 OST"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90201",
+    "titleKo": "사랑받지 못해도 네가 있어",
+    "titleOriginal": "愛されなくても 君がいる",
+    "artist": "ピノキオピー(Feat.初音ミク)",
+    "tag": "ピノキオピー",
+    "category": "보카로",
+    "group": "ピノキオピー",
+    "tagKo": "피노키오피",
+    "tags": [
+      "하츠네 미쿠"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90202",
+    "titleKo": "아보카도",
+    "titleOriginal": "アボカド",
+    "artist": "yonige",
+    "tag": "yonige",
+    "category": "J-POP",
+    "group": "yonige",
+    "tagKo": "요니게",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90203",
+    "titleKo": "Brand New",
+    "titleOriginal": "Brand New",
+    "artist": "Mrs. GREEN APPLE",
+    "tag": "Mrs. GREEN APPLE",
+    "category": "J-POP",
+    "group": "Mrs. GREEN APPLE",
+    "tagKo": "미세스 그린 애플",
+    "tags": [
+      "영화 OST"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90205",
+    "titleKo": "둔갑의 꽃",
+    "titleOriginal": "化けの花",
+    "artist": "なきそ(Feat.初音ミク)",
+    "tag": "なきそ",
+    "category": "보카로",
+    "group": "なきそ",
+    "tagKo": "나키소",
+    "tags": [
+      "하츠네 미쿠"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90207",
+    "titleKo": "두근거림",
+    "titleOriginal": "Tokimeki",
+    "artist": "Vaundy",
+    "tag": "Vaundy",
+    "category": "J-POP",
+    "group": "Vaundy",
+    "tagKo": "바운디",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90208",
+    "titleKo": "Surges",
+    "titleOriginal": "Surges",
+    "artist": "Orangestar(Feat.夏背,ルワン)",
+    "tag": "Orangestar",
+    "category": "J-POP",
+    "group": "Orangestar",
+    "tagKo": "오렌지스타",
+    "tags": [
+      "카세",
+      "루완"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90209",
+    "titleKo": "좋아",
+    "titleOriginal": "好き",
+    "artist": "星野源",
+    "tag": "星野源",
+    "category": "J-POP",
+    "group": "星野源",
+    "tagKo": "호시노 겐",
+    "tags": [
+      "드라마 OST"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90210",
+    "titleKo": "쏙독새",
+    "titleOriginal": "夜鷹 - Yodaka",
+    "artist": "米津玄師",
+    "tag": "米津玄師",
+    "category": "J-POP",
+    "group": "米津玄師",
+    "tagKo": "요네즈 켄시",
+    "tags": [
+      "영화 OST"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90214",
+    "titleKo": "Loneliness",
+    "titleOriginal": "Loneliness",
+    "artist": "Mrs. GREEN APPLE",
+    "tag": "Mrs. GREEN APPLE",
+    "category": "J-POP",
+    "group": "Mrs. GREEN APPLE",
+    "tagKo": "미세스 그린 애플",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90215",
+    "titleKo": "쿠츠즈레",
+    "titleOriginal": "くつずれ",
+    "artist": "ハチワレ(CV:田中誠人)",
+    "tag": "ハチワレ",
+    "category": "애니메이션",
+    "group": "먼작귀",
+    "tagKo": "하치와레",
+    "tags": [
+      "애니메이션"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90216",
+    "titleKo": "아리카",
+    "titleOriginal": "アリカ",
+    "artist": "マルシィ",
+    "tag": "マルシィ",
+    "category": "J-POP",
+    "group": "マルシィ",
+    "tagKo": "마르시",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90217",
+    "titleKo": "문라이트",
+    "titleOriginal": "ムーンライト",
+    "artist": "星街すいせい",
+    "tag": "星街すいせい",
+    "category": "버츄얼 아티스트",
+    "group": "홀로라이브",
+    "tagKo": "호시마치 스이세이",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90245",
+    "titleKo": "미무카와 나이스 트라이",
+    "titleOriginal": "みむかゥわナイストライ",
+    "artist": "ぬぬぬぬぬぬぬぬぬぬ...(Feat.初音ミク)",
+    "tag": "ぬぬぬぬぬぬぬぬぬぬ...",
+    "category": "보카로",
+    "group": "ぬぬぬぬぬぬぬぬぬぬ...",
+    "tagKo": "누누누누누누누누누누...",
+    "tags": [
+      "하츠네 미쿠"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "number": "90246",
+    "titleKo": "재회",
+    "titleOriginal": "再会",
+    "artist": "Vaundy",
+    "tag": "Vaundy",
+    "category": "애니메이션",
+    "group": "히카루가 죽은 여름",
+    "tagKo": "바운디",
+    "tags": [
+      "애니메이션"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-15"
   }
 ];
