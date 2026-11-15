@@ -6,7 +6,9 @@
   <meta name="theme-color" content="#11151b">
   <meta name="description" content="TJ 일본곡을 번호, 제목, 원제, 아티스트로 찾는 개인 노래방 아카이브">
   <link rel="canonical" href="https://cometoro.github.io/Flylist/">
-  <link rel="icon" href="data:,">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="./assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
   <title>Flylist</title>
 
   <meta property="og:type" content="website">
@@ -20,18 +22,19 @@
   <meta name="twitter:description" content="TJ 일본곡 검색 아카이브">
   <link rel="stylesheet" href="./styles.css?v=20260921-1">
   <link rel="stylesheet" href="./custom.css?v=20260722-2">
+  <link rel="stylesheet" href="./redesign.css?v=20261116-1">
   <script src="./data.js?v=20261115-1" defer></script>
-  <script src="./app.js?v=20260918-3" defer></script>
+  <script src="./app.js?v=20261116-1" defer></script>
 </head>
-<body id="top">
+<body id="top" class="redesign">
   <div id="mainApp">
     <header class="app-header">
       <div class="brand-row">
         <div>
-          <div class="badge-row" aria-label="Flylist edition">
-            <span class="badge">TJ SONG BOOK</span>
-          </div>
-          <h1><span>Fly</span><span>list</span></h1>
+          <a class="brand-home" href="./index.html" aria-label="Flylist 홈">
+            <img src="./assets/logo-mark.svg" width="72" height="48" alt="">
+            <h1><span>Fly</span><span>list</span></h1>
+          </a>
         </div>
       </div>
 
@@ -50,9 +53,9 @@
       </form>
 
       <div id="stats" class="stats" aria-label="곡 수"></div>
-      <nav id="categoryTabs" class="tabs" aria-label="카테고리" role="tablist"></nav>
     </header>
-
+    <div class="library-shell">
+    <nav id="categoryTabs" class="tabs" aria-label="카테고리" role="tablist"></nav>
     <main id="mainView">
       <div class="toolbar">
         <div id="resultSummary" class="result-summary"></div>
@@ -78,6 +81,12 @@
       <nav class="pagination pagination-bottom" data-pagination="main" aria-label="곡 목록 페이지 하단" hidden></nav>
       <p id="emptyState" class="empty-state" hidden>검색 결과가 없다요.</p>
     </main>
+    <aside id="mascotGuide" class="mascot-guide" aria-label="Heki">
+      <img src="./assets/heki-guide.webp" width="320" height="320" alt="곡 목록을 안내하는 Heki">
+      <p>어떤 곡을 부를까?</p>
+    </aside>
+    <aside id="songDetails" class="song-details" aria-label="선택한 곡 정보" hidden></aside>
+    </div>
   </div>
 
   <section id="favoritesView" class="favorites-view" hidden>
@@ -146,12 +155,17 @@
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <nav class="bottom-nav" aria-label="주요 메뉴">
+    <button type="button" id="navHome"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z M9 20v-7h6v7"/></svg><span>홈</span></button>
+    <button type="button" id="navSearch"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>검색</span></button>
+    <button type="button" id="navFavorites"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg><span>즐겨찾기</span></button>
+  </nav>
   <button id="mobileSearchButton" class="mobile-search-button" type="button" aria-label="검색창으로 이동" title="검색창으로 이동"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
   <button class="top-link" type="button" aria-label="맨 위로" title="맨 위로">↑</button>
   <!-- Keep this date aligned with the GitHub commit date when publishing. -->
   <footer class="site-footer">
     <span>DATA VERIFIED</span>
-    <time datetime="2026-11-15">2026.11.15</time>
+    <time datetime="2026-11-16">2026.11.16</time>
   </footer>
 </body>
 </html>

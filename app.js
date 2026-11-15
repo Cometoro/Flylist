@@ -293,6 +293,8 @@
   const artistAliasCache = new WeakMap();
   const groupIdsCache = new WeakMap();
   let sectionSequence = 0;
+  let selectedNumber = null;
+  const desktopDetails = window.matchMedia("(min-width: 1100px)");
   let sectionPrefix = "main";
   let activeIndexId = "";
   let indexScrollFrame = 0;
@@ -490,8 +492,31 @@
       }
     });
 
-    [els.songList, els.favoriteSongList].forEach(list => {
+    [els.songList, els.favoriteSongList, document.getElementById("songDetails")].forEach(list => {
       list.addEventListener("click", handleListClick);
+    });
+    desktopDetails.addEventListener("change", syncSongSelection);
+    document.getElementById("navHome").addEventListener("click", () => {
+      selectedNumber = null;
+      state.category = "전체";
+      state.query = "";
+      els.searchInput.value = "";
+      pageState.main.page = 1;
+      state.scrollPositions["main:전체:page:1"] = 0;
+      history.replaceState({ view: "main" }, "", `${location.pathname}${location.search}`);
+      showMainView();
+    });
+    document.getElementById("navSearch").addEventListener("click", () => {
+      selectedNumber = null;
+      syncSongSelection();
+      document.getElementById("mobileSearchButton").click();
+    });
+    document.getElementById("navFavorites").addEventListener("click", () => openFavorites(true));
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && selectedNumber && els.indexDrawer.hidden) {
+        selectedNumber = null;
+        syncSongSelection();
+      }
     });
 
     document.querySelectorAll("[data-open-index]").forEach(button => {
@@ -562,6 +587,7 @@
     window.addEventListener("resize", () => {
       scheduleIndexActivation();
       syncVisualViewport();
+      revealSelectedTab(els.categoryTabs);
     }, { passive: true });
     document.addEventListener("keydown", handleDrawerKeydown);
     document.addEventListener("focusin", syncEditingState);
@@ -742,6 +768,20 @@
   }
 
   function handleListClick(event) {
+    if (event.target.closest(".detail-close")) {
+      const current = selectedNumber;
+      selectedNumber = null;
+      syncSongSelection();
+      const root = state.view === "favorites" ? els.favoriteSongList : els.songList;
+      root.querySelector(`.song-select[data-number="${current}"]`)?.focus({ preventScroll: true });
+      return;
+    }
+    const selectButton = event.target.closest(".song-select");
+    if (selectButton) {
+      selectedNumber = selectedNumber === selectButton.dataset.number ? null : selectButton.dataset.number;
+      syncSongSelection();
+      return;
+    }
     const tagOverflow = event.target.closest(".song-tag-more");
     if (tagOverflow) {
       const row = tagOverflow.closest(".song-tags");
@@ -795,6 +835,7 @@
   function renderCurrentView() {
     if (state.view === "favorites") renderFavorites();
     else refreshFavoriteButtons(els.songList);
+    refreshFavoriteButtons(document.getElementById("songDetails"));
   }
 
   function refreshFavoriteButtons(root) {
@@ -1037,6 +1078,7 @@
           categories.includes(state.category) ? state.category : ""
         );
     els.songList.replaceChildren(...content);
+    syncSongSelection();
     renderIndex(els.sectionIndex, entries);
     els.mainIndexButton.hidden = Boolean(state.query) || entries.length < 2;
     if (state.view === "main") activateIndex(entries);
@@ -1064,6 +1106,23 @@
     });
     els.favoriteEmptyState.hidden = favoriteSongs.length > 0;
     els.favoriteEmptyState.textContent = state.favoriteQuery ? "검색 결과가 없습니다." : "즐겨찾기한 곡이 없습니다.";
+    if (!songs.some(isSongFavorite)) {
+      els.favoriteEmptyState.replaceChildren();
+      const portrait = document.createElement("img");
+      portrait.src = "./assets/heki-thinking.webp";
+      portrait.alt = "고민하는 표정의 Heki";
+      portrait.className = "empty-heki";
+      portrait.width = 180;
+      portrait.height = 180;
+      const message = document.createElement("span");
+      message.textContent = "아직 담은 곡이 없어";
+      const browse = document.createElement("button");
+      browse.type = "button";
+      browse.className = "empty-action";
+      browse.textContent = "곡 찾기";
+      browse.addEventListener("click", () => els.favoritesBack.click());
+      els.favoriteEmptyState.append(portrait, message, browse);
+    }
     if (!favoriteSongs.length && (state.favoriteQuery || state.favoriteCategory !== "전체")) {
       const button = document.createElement("button");
       button.type = "button";
@@ -1086,6 +1145,7 @@
       ? buildFavoriteSections(pageItems, entries)
       : buildFavoriteQuickList(pageItems);
     els.favoriteSongList.replaceChildren(...content);
+    syncSongSelection();
     renderIndex(els.favoriteSectionIndex, entries);
     els.favoriteIndexButton.hidden = state.favoriteMode === "quick"
       || Boolean(state.favoriteQuery)
@@ -1441,10 +1501,61 @@
     return info.alias ? `${info.name} · ${info.alias}` : info.name;
   }
 
+  function syncSongSelection() {
+    const root = state.view === "favorites" ? els.favoriteSongList : els.songList;
+    const cards = [...root.querySelectorAll(".song-card")];
+    const selected = cards.find(card => card.dataset.song === selectedNumber);
+    if (!selected) selectedNumber = null;
+    cards.forEach(card => {
+      const active = card === selected;
+      card.classList.toggle("is-selected", active);
+      const button = card.querySelector(".song-select");
+      button.setAttribute("aria-expanded", String(active));
+      button.setAttribute("aria-controls", "songDetails");
+      card.querySelector(".song-expanded").hidden = true;
+    });
+    const panel = document.getElementById("songDetails");
+    (state.view === "main" ? document.querySelector(".library-shell") : document.body).append(panel);
+    document.body.classList.toggle("has-selected-song", Boolean(selected));
+    panel.classList.toggle("has-song", Boolean(selected));
+    panel.hidden = !selected;
+    document.getElementById("navHome").setAttribute("aria-current", state.view === "main" ? "page" : "false");
+    document.getElementById("navFavorites").setAttribute("aria-current", state.view === "favorites" ? "page" : "false");
+    panel.replaceChildren();
+    if (!selected) {
+      return;
+    }
+    panel.dataset.accent = selected.dataset.accent;
+    const song = songsByNumber.get(selectedNumber);
+    const eyebrow = document.createElement("p");
+    eyebrow.className = "detail-eyebrow";
+    eyebrow.textContent = song.category;
+    const title = document.createElement("h2");
+    title.textContent = song.titleKo;
+    const artist = document.createElement("p");
+    artist.className = "detail-artist";
+    artist.textContent = song.artist;
+    const details = selected.querySelector(".song-expanded").cloneNode(true);
+    details.removeAttribute("id");
+    details.hidden = false;
+    const actions = document.createElement("div");
+    actions.className = "detail-actions";
+    const number = selected.querySelector(".song-number").cloneNode(true);
+    const favorite = selected.querySelector(".favorite").cloneNode(true);
+    actions.append(number, favorite);
+    const close = document.createElement("button");
+    close.type = "button";
+    close.className = "detail-close";
+    close.setAttribute("aria-label", "곡 정보 닫기");
+    close.textContent = "×";
+    panel.append(eyebrow, title, artist, actions, details, close);
+  }
+
   function makeSongCard(song, categoryOverride = "") {
     const card = document.createElement("article");
     card.className = "song-card";
     card.dataset.accent = categoryOverride || song.category;
+    card.dataset.song = String(song.number);
 
     const number = document.createElement("button");
     number.type = "button";
@@ -1458,14 +1569,29 @@
     const updateBadge = state.view === "main" && state.category === "업데이트" && song.updateType
       ? `<span class="update-kind-badge" data-kind="${song.updateType === "modified" ? "modified" : "new"}">${song.updateType === "modified" ? "수정" : "신규"}</span>`
       : "";
-    body.innerHTML = `
-      <div class="song-title-row">
-        <div class="song-title">${highlightSearchText(song.titleKo)}</div>
+    const select = document.createElement("button");
+    select.type = "button";
+    select.className = "song-select";
+    select.dataset.number = String(song.number);
+    select.setAttribute("aria-expanded", "false");
+    select.setAttribute("aria-label", `${song.titleKo} 상세정보`);
+    select.innerHTML = `
+      <span class="song-title-row">
+        <span class="song-title">${highlightSearchText(song.titleKo)}</span>
         ${updateBadge}
-      </div>
-      <div class="song-original">${highlightSearchText(song.titleOriginal)}</div>
-      <div class="song-artist">${highlightSearchText(song.artist)}</div>
+      </span>
+      <span class="song-artist">${highlightSearchText(song.artist)}</span>
     `;
+    body.append(select);
+    const expanded = document.createElement("div");
+    expanded.className = "song-expanded";
+    expanded.id = `detail-${sectionPrefix}-${song.number}-${sectionSequence}`;
+    expanded.hidden = true;
+    select.setAttribute("aria-controls", expanded.id);
+    const original = document.createElement("div");
+    original.className = "song-original";
+    original.textContent = song.titleOriginal;
+    expanded.append(original);
     const chipRow = document.createElement("div");
     chipRow.className = "song-tags";
     const chips = getVisibleChips(song);
@@ -1492,7 +1618,7 @@
       more.textContent = `+${chips.length - 3}`;
       chipRow.append(more);
     }
-    body.append(chipRow);
+    expanded.append(chipRow);
 
     const favorite = document.createElement("button");
     favorite.type = "button";
@@ -1503,7 +1629,7 @@
     favorite.setAttribute("aria-pressed", String(pressed));
     favorite.textContent = pressed ? "♥" : "♡";
 
-    card.append(number, body, favorite);
+    card.append(body, number, favorite, expanded);
     return card;
   }
 
@@ -1555,7 +1681,7 @@
         showToast("즐겨찾기에서 제외되었습니다.");
       } else {
         state.favoriteExclusions.delete(number);
-        showToast("즐겨찾기에 추가되었습니다.");
+        showHekiToast("즐겨찾기에 담았어", "favorite");
       }
     } else if (state.favorites.has(number)) {
       state.favorites.delete(number);
@@ -1563,7 +1689,7 @@
     } else {
       state.favorites.add(number);
       state.favoriteExclusions.delete(number);
-      showToast("즐겨찾기에 추가되었습니다.");
+      showHekiToast("즐겨찾기에 담았어", "favorite");
     }
 
     saveSet("flylist:favorites", state.favorites);
@@ -1582,7 +1708,7 @@
     } else {
       state.artistFavorites.add(groupId);
       groupSongs.forEach(song => state.favoriteExclusions.delete(song.number));
-      showToast("아티스트의 모든 곡을 즐겨찾기에 추가했습니다.");
+      showHekiToast("아티스트의 곡들을 담았어", "favorite");
     }
     saveSet("flylist:favorite-artists", state.artistFavorites);
     saveSet("flylist:favorite-exclusions", state.favoriteExclusions);
@@ -1649,7 +1775,8 @@
         syncEditingState();
       }
     }
-    showToast(copied ? `${number} 복사됨` : `복사할 수 없습니다. TJ ${number}`);
+    if (copied) showHekiToast("번호 복사했어", "copy");
+    else showToast(`복사할 수 없습니다. TJ ${number}`);
   }
 
   function exportFavorites() {
@@ -2450,7 +2577,25 @@
     return parts.join("");
   }
 
+  function showHekiToast(message, kind) {
+    showToast(message);
+    els.toast.dataset.reaction = kind;
+    const face = document.createElement("img");
+    face.src = "./assets/heki-smile.webp";
+    face.alt = "";
+    face.className = "toast-heki";
+    face.width = 48;
+    face.height = 48;
+    const mark = document.createElement("span");
+    mark.className = "reaction-mark";
+    mark.setAttribute("aria-hidden", "true");
+    mark.textContent = kind === "favorite" ? "♥" : "✓";
+    els.toast.prepend(face);
+    els.toast.append(mark);
+  }
+
   function showToast(message, undo) {
+    delete els.toast.dataset.reaction;
     const text = document.createElement("span");
     text.textContent = message;
     els.toast.replaceChildren(text);
