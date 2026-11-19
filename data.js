@@ -17619,9 +17619,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "なとり",
     "tagKo": "나토리",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90169",
@@ -17632,9 +17630,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Ado",
     "tagKo": "아도",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90171",
@@ -17645,9 +17641,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "LET ME KNOW",
     "tagKo": "렛 미 노우",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90174",
@@ -17660,9 +17654,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "잇세이",
     "tags": [
       "젠레스 존 제로"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90175",
@@ -17675,9 +17667,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "탁",
     "tags": [
       "하츠네 미쿠"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90176",
@@ -17688,9 +17678,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Vaundy",
     "tagKo": "바운디",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90177",
@@ -17703,9 +17691,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "미미",
     "tags": [
       "하츠네 미쿠"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90179",
@@ -17718,9 +17704,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "츠키",
     "tags": [
       "애니메이션"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90181",
@@ -17733,9 +17717,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "이요와",
     "tags": [
       "아다치 레이"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90182",
@@ -17746,9 +17728,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Vaundy",
     "tagKo": "바운디",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90184",
@@ -17759,9 +17739,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Official髭男dism",
     "tagKo": "오피셜히게단디즘",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90185",
@@ -17774,9 +17752,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "이나바 쿠모리",
     "tags": [
       "카아이 유키"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90186",
@@ -17790,9 +17766,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "애니메이션",
       "게임 OST"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90187",
@@ -17803,9 +17777,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "なとり",
     "tagKo": "나토리",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90191",
@@ -17818,9 +17790,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "와스레란네에요",
     "tags": [
       "애니메이션"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90194",
@@ -17833,9 +17803,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "바운디",
     "tags": [
       "드라마 OST"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90195",
@@ -17848,9 +17816,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "피노키오피",
     "tags": [
       "하츠네 미쿠"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90198",
@@ -17861,9 +17827,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Official髭男dism",
     "tagKo": "오피셜히게단디즘",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90199",
@@ -17876,9 +17840,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "아도",
     "tags": [
       "드라마 OST"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90201",
@@ -17891,9 +17853,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "피노키오피",
     "tags": [
       "하츠네 미쿠"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90202",
@@ -17904,9 +17864,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "yonige",
     "tagKo": "요니게",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90203",
@@ -17919,9 +17877,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "미세스 그린 애플",
     "tags": [
       "영화 OST"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90205",
@@ -17934,9 +17890,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "나키소",
     "tags": [
       "하츠네 미쿠"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90207",
@@ -17947,9 +17901,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Vaundy",
     "tagKo": "바운디",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90208",
@@ -17963,9 +17915,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "카세",
       "루완"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90209",
@@ -17978,9 +17928,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "호시노 겐",
     "tags": [
       "드라마 OST"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90210",
@@ -17993,9 +17941,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "요네즈 켄시",
     "tags": [
       "영화 OST"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90214",
@@ -18006,9 +17952,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Mrs. GREEN APPLE",
     "tagKo": "미세스 그린 애플",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90215",
@@ -18021,9 +17965,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "하치와레",
     "tags": [
       "애니메이션"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90216",
@@ -18034,9 +17976,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "マルシィ",
     "tagKo": "마르시",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90217",
@@ -18047,9 +17987,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "홀로라이브",
     "tagKo": "호시마치 스이세이",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "tags": []
   },
   {
     "number": "90245",
@@ -18062,9 +18000,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "누누누누누누누누누누...",
     "tags": [
       "하츠네 미쿠"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-11-15"
+    ]
   },
   {
     "number": "90246",
@@ -18077,8 +18013,115 @@ window.FLYLIST_SONGS = [
     "tagKo": "바운디",
     "tags": [
       "애니메이션"
+    ]
+  },
+  {
+    "number": "90264",
+    "titleKo": "우사기 랩 (리듬감 있는 자들 ver.)",
+    "titleOriginal": "うさぎラップ (リズム感のある者たちver.)",
+    "artist": "うさぎ(CV:小澤亜李),モモンガ(CV:井口裕香) 他2名",
+    "tag": "うさぎ,モモンガ",
+    "category": "애니메이션",
+    "group": "먼작귀",
+    "tagKo": "우사기, 모몽가",
+    "tags": [
+      "애니메이션",
+      "치이카와"
     ],
     "updateType": "new",
-    "updatedAt": "2026-11-15"
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "number": "90229",
+    "titleKo": "논브레스 오블리주",
+    "titleOriginal": "ノンブレス・オブリージュ",
+    "artist": "ピノキオピー(Feat.初音ミク)",
+    "tag": "ピノキオピー",
+    "category": "보카로",
+    "group": "ピノキオピー",
+    "tagKo": "피노키오피",
+    "tags": [
+      "하츠네 미쿠"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "number": "90224",
+    "titleKo": "생떼 부리기",
+    "titleOriginal": "ないものねだり",
+    "artist": "KANA-BOON",
+    "tag": "KANA-BOON",
+    "category": "J-POP",
+    "group": "KANA-BOON",
+    "tagKo": "카나분",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "number": "90221",
+    "titleKo": "소라미미",
+    "titleOriginal": "soramimi",
+    "artist": "Vaundy",
+    "tag": "Vaundy",
+    "category": "J-POP",
+    "group": "Vaundy",
+    "tagKo": "바운디",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "number": "90219",
+    "titleKo": "카오스미스",
+    "titleOriginal": "C.h.a.o.s.m.y.t.h.",
+    "artist": "ONE OK ROCK",
+    "tag": "ONE OK ROCK",
+    "category": "J-POP",
+    "group": "ONE OK ROCK",
+    "tagKo": "원 오크 록",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "number": "90218",
+    "titleKo": "사랑해줘 사랑해줘 사랑해줘",
+    "titleOriginal": "愛して愛して愛して",
+    "artist": "きくお(Feat.初音ミク)",
+    "tag": "きくお",
+    "category": "보카로",
+    "group": "きくお",
+    "tagKo": "키쿠오",
+    "tags": [
+      "하츠네 미쿠"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "number": "71534",
+    "titleKo": "연애세포",
+    "titleOriginal": "연애세포(恋愛細胞)",
+    "artist": "이세계아이돌",
+    "tag": "이세계아이돌",
+    "category": "버츄얼 아티스트",
+    "group": "왁타버스",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "number": "71506",
+    "titleKo": "REBELS",
+    "titleOriginal": "REBELS",
+    "artist": "이세계아이돌",
+    "tag": "이세계아이돌",
+    "category": "버츄얼 아티스트",
+    "group": "왁타버스",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-11-19"
   }
 ];
