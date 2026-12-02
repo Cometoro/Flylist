@@ -2,6 +2,8 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'; manifest-src 'none'">
+  <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#11151b">
   <meta name="description" content="TJ 일본곡을 번호, 제목, 원제, 아티스트로 찾는 개인 노래방 아카이브">
@@ -23,8 +25,8 @@
   <link rel="stylesheet" href="./styles.css?v=20260921-1">
   <link rel="stylesheet" href="./custom.css?v=20260722-2">
   <link rel="stylesheet" href="./redesign.css?v=20261116-1">
-  <script src="./data.js?v=20261119-1" defer></script>
-  <script src="./app.js?v=20261116-1" defer></script>
+  <script src="./data.js?v=20261203-1" defer></script>
+  <script src="./app.js?v=20261203-1" defer></script>
 </head>
 <body id="top" class="redesign">
   <div id="mainApp">
@@ -162,10 +164,9 @@
   </nav>
   <button id="mobileSearchButton" class="mobile-search-button" type="button" aria-label="검색창으로 이동" title="검색창으로 이동"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
   <button class="top-link" type="button" aria-label="맨 위로" title="맨 위로">↑</button>
-  <!-- Keep this date aligned with the GitHub commit date when publishing. -->
   <footer class="site-footer">
     <span>DATA VERIFIED</span>
-    <time datetime="2026-11-19">2026.11.19</time>
+    <time datetime="2026-12-03">2026.12.03</time>
   </footer>
 </body>
 </html>

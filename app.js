@@ -1813,7 +1813,8 @@
 
     try {
       const payload = JSON.parse(await readFileText(file));
-      const importedFavorites = getStringArray(payload?.favorites);
+      if (!isFavoritesBackup(payload)) throw new Error("Invalid favorites backup");
+      const importedFavorites = getStringArray(payload.favorites);
       const importedArtists = getStringArray(payload?.artistFavorites);
       const importedExclusions = getStringArray(payload?.favoriteExclusions);
       if (!importedFavorites.length && !importedArtists.length) {
@@ -1834,6 +1835,19 @@
     } catch {
       showToast("Flylist 즐겨찾기 백업 파일을 확인해 주세요.");
     }
+  }
+
+  function isFavoritesBackup(payload) {
+    if (!payload || typeof payload !== "object" || Array.isArray(payload)) return false;
+    if (payload.version !== undefined && payload.version !== 1) return false;
+    const fields = ["favorites", "artistFavorites", "favoriteExclusions"];
+    return fields.every(key => {
+      const values = payload[key];
+      if (values === undefined) return true;
+      return Array.isArray(values) && values.length <= 10000
+        && values.every(value => typeof value === "string"
+          && value.length > 0 && value.length <= 512);
+    });
   }
 
   function getStringArray(value) {
