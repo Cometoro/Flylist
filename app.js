@@ -995,7 +995,10 @@
         select.append(option);
       }
       select.value = String(paging.page);
-      controls.append(makeArrow(-1, "이전 페이지", paging.page === 1), select,
+      const pagePicker = document.createElement("div");
+      pagePicker.className = "pagination-page";
+      pagePicker.append(select);
+      controls.append(makeArrow(-1, "이전 페이지", paging.page === 1), pagePicker,
         makeArrow(1, "다음 페이지", paging.page === paging.totalPages));
       nav.append(range, controls);
     });
@@ -1575,11 +1578,15 @@
     select.dataset.number = String(song.number);
     select.setAttribute("aria-expanded", "false");
     select.setAttribute("aria-label", `${song.titleKo} 상세정보`);
+    const originalTitle = String(song.titleOriginal || "").trim();
+    const showOriginal = originalTitle
+      && originalTitle.normalize("NFKC") !== String(song.titleKo || "").trim().normalize("NFKC");
     select.innerHTML = `
       <span class="song-title-row">
         <span class="song-title">${highlightSearchText(song.titleKo)}</span>
         ${updateBadge}
       </span>
+      ${showOriginal ? `<span class="song-title-original">${highlightSearchText(originalTitle)}</span>` : ""}
       <span class="song-artist">${highlightSearchText(song.artist)}</span>
     `;
     body.append(select);
@@ -2373,8 +2380,8 @@
     const label = entry?.label || "빠른 이동";
     document.querySelectorAll("[data-open-index]").forEach(button => {
       const text = button.querySelector(".index-button-label");
-      if (text) text.textContent = label;
-      button.setAttribute("aria-label", `${label} 빠른 이동 열기`);
+      if (text) text.textContent = "빠른 이동";
+      button.setAttribute("aria-label", entry ? `${label} 빠른 이동 열기` : "빠른 이동 열기");
     });
   }
 
