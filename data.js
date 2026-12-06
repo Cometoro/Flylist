@@ -18115,9 +18115,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "TWS",
     "tagKo": "투어스",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "90257",
@@ -18128,9 +18126,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "YAO",
     "tagKo": "야오",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "90255",
@@ -18143,9 +18139,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "오모이",
     "tags": [
       "하츠네 미쿠"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    ]
   },
   {
     "number": "90244",
@@ -18156,9 +18150,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "back number",
     "tagKo": "백 넘버",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "90243",
@@ -18169,9 +18161,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "藤井風",
     "tagKo": "후지이 카제",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "90240",
@@ -18184,9 +18174,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "요루시카",
     "tags": [
       "애니메이션"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    ]
   },
   {
     "number": "90239",
@@ -18197,9 +18185,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "なとり",
     "tagKo": "나토리",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "90232",
@@ -18210,9 +18196,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Mrs. GREEN APPLE",
     "tagKo": "미세스 그린 애플",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "90230",
@@ -18225,9 +18209,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "펜트하우스",
     "tags": [
       "애니메이션"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    ]
   },
   {
     "number": "71604",
@@ -18241,9 +18223,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "시유",
       "유니"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    ]
   },
   {
     "number": "71639",
@@ -18256,9 +18236,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "와이번P",
     "tags": [
       "유니"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    ]
   },
   {
     "number": "71244",
@@ -18268,9 +18246,7 @@ window.FLYLIST_SONGS = [
     "tag": "이오몽",
     "category": "버츄얼 아티스트",
     "group": "미츄",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "70353",
@@ -18280,9 +18256,7 @@ window.FLYLIST_SONGS = [
     "tag": "이오몽",
     "category": "버츄얼 아티스트",
     "group": "미츄",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "70725",
@@ -18296,9 +18270,7 @@ window.FLYLIST_SONGS = [
       "Mint Fantôme",
       "도굴왕: 엔드라인",
       "애니메이션"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    ]
   },
   {
     "number": "68762",
@@ -18311,9 +18283,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "카나에",
     "tags": [
       "60시리즈 이상"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    ]
   },
   {
     "number": "68957",
@@ -18324,9 +18294,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "니지산지",
     "tagKo": "카나에",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "68915",
@@ -18340,9 +18308,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "오버테이크!",
       "애니메이션"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    ]
   },
   {
     "number": "71191",
@@ -18352,9 +18318,7 @@ window.FLYLIST_SONGS = [
     "tag": "고세구",
     "category": "버츄얼 아티스트",
     "group": "왁타버스",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "71181",
@@ -18364,9 +18328,7 @@ window.FLYLIST_SONGS = [
     "tag": "고세구",
     "category": "버츄얼 아티스트",
     "group": "왁타버스",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "71429",
@@ -18376,9 +18338,7 @@ window.FLYLIST_SONGS = [
     "tag": "하나나",
     "category": "버츄얼 아티스트",
     "group": "",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "tags": []
   },
   {
     "number": "51244",
@@ -18391,8 +18351,84 @@ window.FLYLIST_SONGS = [
     "tags": [
       "Miiro",
       "미로"
+    ]
+  },
+  {
+    "number": "90262",
+    "titleKo": "아무것도 아니야,",
+    "titleOriginal": "なんでもないよ、",
+    "artist": "マカロニえんぴつ",
+    "tag": "マカロニえんぴつ",
+    "category": "J-POP",
+    "group": "マカロニえんぴつ",
+    "tagKo": "마카로니 엔피츠",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "number": "90261",
+    "titleKo": "활짝 피어라",
+    "titleOriginal": "咲き誇れ",
+    "artist": "YOASOBI",
+    "tag": "YOASOBI",
+    "category": "J-POP",
+    "group": "YOASOBI",
+    "tagKo": "요아소비",
+    "tags": [
+      "드라마 OST",
+      "블라섬"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "number": "90260",
+    "titleKo": "그리즐리에게 습격당한다면♡",
+    "titleOriginal": "グリズリーに襲われたら♡",
+    "artist": "神宿",
+    "tag": "神宿",
+    "category": "J-POP",
+    "group": "神宿",
+    "tagKo": "카미야도",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "number": "71714",
+    "titleKo": "Lowkey",
+    "titleOriginal": "Lowkey",
+    "artist": "PLAVE,RIIZE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브, 라이즈",
+    "tags": [
+      "PLAVE",
+      "플레이브",
+      "RIIZE",
+      "라이즈"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "number": "74199",
+    "titleKo": "FIRESTARTER",
+    "titleOriginal": "FIRESTARTER",
+    "artist": "K/DA 외 3명(Feat.Sophie Powers,MIYEON,SOYEON)",
+    "tag": "K/DA",
+    "category": "버츄얼 아티스트",
+    "group": "K/DA",
+    "tagKo": "케이디에이",
+    "tags": [
+      "리그 오브 레전드",
+      "Sophie Powers",
+      "미연",
+      "소연"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-06"
   }
 ];
