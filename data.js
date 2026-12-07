@@ -18362,9 +18362,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "マカロニえんぴつ",
     "tagKo": "마카로니 엔피츠",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-06"
+    "tags": []
   },
   {
     "number": "90261",
@@ -18378,9 +18376,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "드라마 OST",
       "블라섬"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-06"
+    ]
   },
   {
     "number": "90260",
@@ -18391,9 +18387,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "神宿",
     "tagKo": "카미야도",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-06"
+    "tags": []
   },
   {
     "number": "71714",
@@ -18409,9 +18403,7 @@ window.FLYLIST_SONGS = [
       "플레이브",
       "RIIZE",
       "라이즈"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-06"
+    ]
   },
   {
     "number": "74199",
@@ -18427,8 +18419,468 @@ window.FLYLIST_SONGS = [
       "Sophie Powers",
       "미연",
       "소연"
+    ]
+  },
+  {
+    "number": "84484",
+    "titleKo": "여섯 번째 여름",
+    "titleOriginal": "여섯 번째 여름",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "71280",
+    "titleKo": "Star Trace",
+    "titleOriginal": "Star Trace",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "86100",
+    "titleKo": "WAY 4 LUV",
+    "titleOriginal": "WAY 4 LUV",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "85515",
+    "titleKo": "Merry PLLIstmas",
+    "titleOriginal": "Merry PLLIstmas",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "43616",
+    "titleKo": "달랐을까",
+    "titleOriginal": "달랐을까",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [
+      "드라마 OST",
+      "나의 해리에게"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "52159",
+    "titleKo": "꽃송이들의 퍼레이드",
+    "titleOriginal": "꽃송이들의 퍼레이드",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "71147",
+    "titleKo": "Heart Stage",
+    "titleOriginal": "Heart Stage",
+    "artist": "캐치! 티니핑, PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [
+      "애니메이션",
+      "쥬얼스타캐치! 티니핑",
+      "캐치! 티니핑"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "43175",
+    "titleKo": "Pump Up The Volume!",
+    "titleOriginal": "Pump Up The Volume!",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "52127",
+    "titleKo": "그런 것 같아",
+    "titleOriginal": "그런 것 같아",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "71337",
+    "titleKo": "푸른 하늘에 단비",
+    "titleOriginal": "푸른 하늘에 단비",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "51429",
+    "titleKo": "이 밤을 빌려 말해요",
+    "titleOriginal": "이 밤을 빌려 말해요",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [
+      "오늘 밤, 세계에서 이 사랑이 사라진다 해도"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "83465",
+    "titleKo": "기다릴게",
+    "titleOriginal": "기다릴게",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "52103",
+    "titleKo": "Born Savage",
+    "titleOriginal": "Born Savage",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "50620",
+    "titleKo": "숨바꼭질 (Hide and Seek)",
+    "titleOriginal": "숨바꼭질 (Hide and Seek)",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "44615",
+    "titleKo": "Dash",
+    "titleOriginal": "Dash",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "86108",
+    "titleKo": "우리 영화",
+    "titleOriginal": "우리 영화",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "44617",
+    "titleKo": "Chroma Drift",
+    "titleOriginal": "Chroma Drift",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "52108",
+    "titleKo": "Lunar Hearts",
+    "titleOriginal": "Lunar Hearts",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "51069",
+    "titleKo": "봉숭아",
+    "titleOriginal": "봉숭아",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "43097",
+    "titleKo": "Pixel world",
+    "titleOriginal": "Pixel world",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "52341",
+    "titleKo": "괜찮아 사랑이니까 (Original)",
+    "titleOriginal": "괜찮아 사랑이니까 (Original)",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [
+      "드라마 OST",
+      "오늘도 매진했습니다"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "83690",
+    "titleKo": "왜요 왜요 왜?",
+    "titleOriginal": "왜요 왜요 왜?",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "44638",
+    "titleKo": "Island",
+    "titleOriginal": "Island",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "86106",
+    "titleKo": "버추얼 아이돌",
+    "titleOriginal": "버추얼 아이돌",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "44618",
+    "titleKo": "RIZZ",
+    "titleOriginal": "RIZZ",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "51058",
+    "titleKo": "BBUU!",
+    "titleOriginal": "BBUU!",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "86101",
+    "titleKo": "Watch Me Woo!",
+    "titleOriginal": "Watch Me Woo!",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "84515",
+    "titleKo": "I Just Love Ya",
+    "titleOriginal": "I Just Love Ya",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "86107",
+    "titleKo": "From",
+    "titleOriginal": "From",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "44637",
+    "titleKo": "12:32(A to T)",
+    "titleOriginal": "12:32(A to T)",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "84488",
+    "titleKo": "Dear. PLLI",
+    "titleOriginal": "Dear. PLLI",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "43938",
+    "titleKo": "멈추지 않아",
+    "titleOriginal": "멈추지 않아",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [
+      "드라마 OST",
+      "열혈사제2"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "52113",
+    "titleKo": "흥흥흥",
+    "titleOriginal": "흥흥흥",
+    "artist": "PLAVE (Feat.쏠)",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [
+      "쏠",
+      "SOLE"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "number": "52914",
+    "titleKo": "숨바꼭질 (일본어 버전)",
+    "titleOriginal": "かくれんぼ",
+    "artist": "PLAVE",
+    "tag": "PLAVE",
+    "category": "버츄얼 아티스트",
+    "group": "PLAVE",
+    "tagKo": "플레이브",
+    "tags": [
+      "일본어 버전"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-07"
   }
 ];
