@@ -18430,9 +18430,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "71280",
@@ -18443,9 +18441,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "86100",
@@ -18456,9 +18452,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "85515",
@@ -18469,9 +18463,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "43616",
@@ -18485,9 +18477,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "드라마 OST",
       "나의 해리에게"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    ]
   },
   {
     "number": "52159",
@@ -18498,9 +18488,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "71147",
@@ -18515,9 +18503,7 @@ window.FLYLIST_SONGS = [
       "애니메이션",
       "쥬얼스타캐치! 티니핑",
       "캐치! 티니핑"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    ]
   },
   {
     "number": "43175",
@@ -18528,9 +18514,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "52127",
@@ -18541,9 +18525,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "71337",
@@ -18554,9 +18536,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "51429",
@@ -18569,9 +18549,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "플레이브",
     "tags": [
       "오늘 밤, 세계에서 이 사랑이 사라진다 해도"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    ]
   },
   {
     "number": "83465",
@@ -18582,9 +18560,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "52103",
@@ -18595,9 +18571,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "50620",
@@ -18608,9 +18582,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "44615",
@@ -18621,9 +18593,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "86108",
@@ -18634,9 +18604,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "44617",
@@ -18647,9 +18615,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "52108",
@@ -18660,9 +18626,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "51069",
@@ -18673,9 +18637,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "43097",
@@ -18686,9 +18648,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "52341",
@@ -18702,9 +18662,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "드라마 OST",
       "오늘도 매진했습니다"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    ]
   },
   {
     "number": "83690",
@@ -18715,9 +18673,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "44638",
@@ -18728,9 +18684,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "86106",
@@ -18741,9 +18695,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "44618",
@@ -18754,9 +18706,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "51058",
@@ -18767,9 +18717,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "86101",
@@ -18780,9 +18728,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "84515",
@@ -18793,9 +18739,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "86107",
@@ -18806,9 +18750,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "44637",
@@ -18819,9 +18761,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "84488",
@@ -18832,9 +18772,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "PLAVE",
     "tagKo": "플레이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "tags": []
   },
   {
     "number": "43938",
@@ -18848,9 +18786,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "드라마 OST",
       "열혈사제2"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    ]
   },
   {
     "number": "52113",
@@ -18864,9 +18800,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "쏠",
       "SOLE"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-07"
+    ]
   },
   {
     "number": "52914",
@@ -18879,8 +18813,49 @@ window.FLYLIST_SONGS = [
     "tagKo": "플레이브",
     "tags": [
       "일본어 버전"
+    ]
+  },
+  {
+    "number": "90280",
+    "titleKo": "오버라이드",
+    "titleOriginal": "オーバーライド",
+    "artist": "吉田夜世(Feat.重音テト)",
+    "tag": "吉田夜世",
+    "category": "보카로",
+    "group": "吉田夜世",
+    "tagKo": "요시다 야세이",
+    "tags": [
+      "카사네 테토"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-07"
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "number": "90279",
+    "titleKo": "발묘",
+    "titleOriginal": "抜錨",
+    "artist": "ナナホシ管弦楽団(Feat.巡音ルカ)",
+    "tag": "ナナホシ管弦楽団",
+    "category": "보카로",
+    "group": "ナナホシ管弦楽団",
+    "tagKo": "나나호시 관현악단",
+    "tags": [
+      "메구리네 루카"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "number": "90226",
+    "titleKo": "일요일의 러브레터",
+    "titleOriginal": "日曜日のラブレター",
+    "artist": "Official髭男dism",
+    "tag": "Official髭男dism",
+    "category": "J-POP",
+    "group": "Official髭男dism",
+    "tagKo": "오피셜히게단디즘",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-09"
   }
 ];
