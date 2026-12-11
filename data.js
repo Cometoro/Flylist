@@ -18826,9 +18826,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "요시다 야세이",
     "tags": [
       "카사네 테토"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-09"
+    ]
   },
   {
     "number": "90279",
@@ -18841,9 +18839,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "나나호시 관현악단",
     "tags": [
       "메구리네 루카"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-09"
+    ]
   },
   {
     "number": "90226",
@@ -18854,8 +18850,34 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Official髭男dism",
     "tagKo": "오피셜히게단디즘",
+    "tags": []
+  },
+  {
+    "number": "90282",
+    "titleKo": "아 포스테리오리",
+    "titleOriginal": "ア・ポステリオリ",
+    "artist": "Mrs. GREEN APPLE",
+    "tag": "Mrs. GREEN APPLE",
+    "category": "J-POP",
+    "group": "Mrs. GREEN APPLE",
+    "tagKo": "미세스 그린 애플",
     "tags": [],
     "updateType": "new",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "number": "90281",
+    "titleKo": "연기와 블루",
+    "titleOriginal": "煙とブルー",
+    "artist": "ネクライトーキー",
+    "tag": "ネクライトーキー",
+    "category": "애니메이션",
+    "group": "야니네코",
+    "tagKo": "네크라이토키",
+    "tags": [
+      "애니메이션"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-12"
   }
 ];
