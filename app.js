@@ -1093,9 +1093,10 @@
     sectionSequence = 0;
     sectionPrefix = "favorites";
     renderFavoriteTabs();
+    const favoriteSearch = prepareSearch(els.favoriteSearchInput.value);
     const favoriteSongs = songs.filter(song => {
       const categoryMatched = state.favoriteCategory === "전체" || hasCategory(song, state.favoriteCategory);
-      const queryMatched = !state.favoriteQuery || scoreSong(song, state.favoriteQuery) > 0;
+      const queryMatched = !state.favoriteQuery || scoreSong(song, favoriteSearch) > 0;
       return categoryMatched && queryMatched && isSongFavorite(song);
     });
     const entries = [];
@@ -1211,8 +1212,9 @@
   function getMainSongs() {
     const categorySongs = getCategorySongs(state.category);
     if (!state.query) return categorySongs;
+    const search = prepareSearch(els.searchInput.value);
     return categorySongs
-      .map(song => ({ song, score: scoreSong(song, state.query) }))
+      .map(song => ({ song, score: scoreSong(song, search) }))
       .filter(result => result.score > 0)
       .sort((a, b) => b.score - a.score
         || collator.compare(a.song.titleKo, b.song.titleKo)
@@ -2177,20 +2179,57 @@
       groups: [song.group, song.jpopGroup, song.tag, song.tagKo].map(normalize).filter(Boolean),
       tags: getCustomTags(song).map(normalize).filter(Boolean)
     };
+    fields.readings = (window.FLYLIST_READINGS?.[song.number] || []).map(normalize);
+    fields.kana = [...fields.titles, ...fields.readings].filter(value => /[ァ-ヶ]/.test(value))
+      .map(value => value.replace(/[ァ-ヶ]/g, char => String.fromCharCode(char.charCodeAt(0) - 96)));
+    fields.titleInitials = fields.titles.map(initials);
+    fields.otherInitials = [...fields.artists, ...fields.aliases, ...fields.groups, ...fields.tags].map(initials);
     searchFieldCache.set(song, fields);
     return fields;
   }
 
-  function scoreSong(song, query) {
+  function initials(value) {
+    // NFKC converts typed consonants to leading jamo, starting at U+1100.
+    return value.replace(/[가-힣]/g, char =>
+      String.fromCharCode(0x1100 + Math.floor((char.charCodeAt(0) - 0xac00) / 588)));
+  }
+
+  function prepareSearch(value) {
+    const query = normalize(value);
+    const terms = value.trim().split(/\s+/);
+    return { query, terms: terms.length > 1 && terms.length <= 12 ? terms.map(normalize).filter(Boolean) : [] };
+  }
+
+  function scoreSong(song, { query, terms }) {
+    const direct = scoreTerm(song, query);
+    if (direct || !terms.length) return direct;
+    let sum = 0;
+    for (const term of terms) {
+      const score = scoreTerm(song, term);
+      if (!score) return 0;
+      sum += score;
+    }
+    return sum / terms.length * 0.72;
+  }
+
+  function scoreTerm(song, query) {
     if (!query) return 0;
     const fields = getSearchFields(song);
     if (fields.number === query) return 1400;
+    if (/^[ᄀ-ᄒ]+$/.test(query)) {
+      return Math.max(scoreSearchValues(fields.titleInitials, query, 1100, 840, 600),
+        scoreSearchValues(fields.otherInitials, query, 800, 650, 420));
+    }
     let score = fields.number.startsWith(query) ? 900 : 0;
     score = Math.max(score, scoreSearchValues(fields.titles, query, 1200, 1000, 760));
     score = Math.max(score, scoreSearchValues(fields.artists, query, 920, 760, 560));
     score = Math.max(score, scoreSearchValues(fields.aliases, query, 880, 720, 520));
     score = Math.max(score, scoreSearchValues(fields.groups, query, 820, 680, 480));
     score = Math.max(score, scoreSearchValues(fields.tags, query, 780, 640, 440));
+    if (query.length >= 2 || /[ぁ-ヿ]/.test(query)) {
+      score = Math.max(score, scoreSearchValues(fields.readings, query, 1080, 710, query.length >= 3 ? 400 : 0));
+      if (/[ぁ-ゖ]/.test(query)) score = Math.max(score, scoreSearchValues(fields.kana, query, 1080, 710, 400));
+    }
     return Math.max(score, getSearchText(song).includes(query) ? 200 : 0);
   }
 
@@ -2249,13 +2288,22 @@
     return [...entries, ...entities.values()];
   }
 
+  function isOneEditAway(a, b) {
+    if (Math.abs(a.length - b.length) > 1) return false;
+    let i = 0;
+    while (i < a.length && a[i] === b[i]) i++;
+    if (a.length === b.length) return a.slice(i + 1) === b.slice(i + 1);
+    return a.slice(i + Number(a.length > b.length)) === b.slice(i + Number(b.length > a.length));
+  }
+
   function getSearchSuggestions(value) {
-    const query = normalize(value);
+    const search = prepareSearch(value);
+    const { query } = search;
     if (!query) return [];
     const index = suggestionIndex || (suggestionIndex = buildSuggestionIndex());
-    return index
+    const matches = index
       .map(entry => {
-        let score = entry.song ? scoreSong(entry.song, query) : 0;
+        let score = entry.song ? scoreSong(entry.song, search) : 0;
         if (!entry.song) {
           score = scoreSearchValues(entry.keywords, query, 1150, 900, 700);
           score = Math.max(score, entry.searchText.includes(query) ? 500 : 0);
@@ -2268,6 +2316,12 @@
         || collator.compare(a.entry.meta, b.entry.meta))
       .slice(0, 6)
       .map(result => result.entry);
+    if (matches.length || query.length < 3 || query.length > 48 || /^\d+$/.test(query)) return matches;
+    return index.filter(entry => {
+      const values = entry.song ? getSearchFields(entry.song).titles : entry.keywords;
+      return values.some(word => isOneEditAway(query, word));
+    }).slice(0, 4).map(entry => ({ ...entry, meta: "비슷한 검색어 · " + entry.meta }));
+
   }
 
   function renderIndex(container, entries) {

@@ -24,9 +24,10 @@
   <meta name="twitter:description" content="TJ 일본곡 검색 아카이브">
   <link rel="stylesheet" href="./styles.css?v=20260921-1">
   <link rel="stylesheet" href="./custom.css?v=20260722-2">
-  <link rel="stylesheet" href="./redesign.css?v=20261203-2">
+  <link rel="stylesheet" href="./redesign.css?v=20261213-1">
   <script src="./data.js?v=20261212-1" defer></script>
-  <script src="./app.js?v=20261203-2" defer></script>
+  <script src="./readings.js?v=20261213-1" defer></script>
+  <script src="./app.js?v=20261213-1" defer></script>
 </head>
 <body id="top" class="redesign">
   <div id="mainApp">
@@ -44,7 +45,7 @@
         <label class="visually-hidden" for="searchInput">곡 검색</label>
         <div class="search-field">
           <svg class="search-icon ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <input id="searchInput" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="번호, 제목, 원제, 아티스트 검색"
+          <input id="searchInput" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="곡명, 가수, 번호, 초성, 발음 검색"
             role="combobox" aria-autocomplete="list" aria-controls="searchSuggestionList" aria-expanded="false">
           <div id="searchSuggestions" class="search-suggestions" hidden>
             <div id="searchSuggestionList" class="search-suggestion-list" role="listbox" aria-label="검색 제안"></div>
