@@ -255,6 +255,11 @@
     "ずっと真夜中でいいのに。": "즛토마요"
   };
   const searchAliasMap = {
+    "ヨルシカ": ["Yorushika"],
+    "藤井風": ["Fujii Kaze", "후지이카제"],
+    "椎名林檎": ["링고", "Sheena Ringo"],
+    "宝鐘マリン": ["마린 선장", "Houshou Marine"],
+    "YOASOBI": ["요아소비", "ヨアソビ"],
     "BUMP OF CHICKEN": ["범프"],
     "DECO*27": ["데코27", "데코 니나"],
     "wowaka": ["와우아카"],
@@ -264,22 +269,21 @@
     "鏡音レン": ["렌"],
     "巡音ルカ": ["루카"],
     "重音テト": ["테토"],
-    "星街すいせい": ["스이세이"],
+    "星街すいせい": ["스이세이", "스이쨩", "스이짱", "Hoshimachi Suisei"],
     "아이리 칸나": ["칸나"],
-    "Official髭男dism": ["히게단"],
-    "米津玄師": ["켄시"],
-    "ASIAN KUNG-FU GENERATION": ["아지캉"],
+    "Official髭男dism": ["히게단", "히게단디즘", "Higedan", "Official Hige Dandism"],
+    "米津玄師": ["켄시", "요네즈", "Kenshi Yonezu", "Yonezu Kenshi"],
+    "ASIAN KUNG-FU GENERATION": ["아지캉", "아시안 쿵푸 제너레이션"],
     "Aimer": ["에이머"],
     "Creepy Nuts": ["크리피"],
-    "Mrs. GREEN APPLE": ["미세스"],
-    "ONE OK ROCK": ["원오크", "원오크록"],
+    "Mrs. GREEN APPLE": ["미세스", "미세스그린애플"],
+    "ONE OK ROCK": ["원오크", "원오크록", "원옥록", "OOR"],
     "ORANGE RANGE": ["오렌지레인지"],
     "RADWIMPS": ["래드"],
-    "SEKAI NO OWARI": ["세카오와"],
+    "SEKAI NO OWARI": ["세카오와", "세카이노오와리"],
     "ポルノグラフィティ": ["포르노"],
-    "椎名林檎": ["링고"],
     "緑黄色社会": ["료쿠샤카"],
-    "ずっと真夜中でいいのに。": ["즈토마요"]
+    "ずっと真夜中でいいのに。": ["즈토마요", "즛토마요", "ZUTOMAYO"]
   };
   const normalizedAliasMap = new Map(
     Object.entries(aliasMap).map(([name, alias]) => [normalizeIdentity(name), alias])
@@ -325,6 +329,7 @@
     migrateGroupFavoriteIds();
     pruneFavoriteState();
     renderStats();
+    renderGuidePicks();
     renderTabs();
     renderFavoriteTabs();
     bindEvents();
@@ -856,6 +861,33 @@
     els.stats.innerHTML = `현재 <strong>${songs.length}곡</strong> 수록`;
   }
 
+  function renderGuidePicks() {
+    const recent = songs.filter(song => song.updateType === "new").slice(0, 3);
+    if (!recent.length) return;
+    const guide = document.querySelector("#mascotGuide");
+    const title = document.createElement("h2");
+    title.textContent = "최근 추가곡";
+    guide.append(title);
+    for (const song of recent) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "guide-pick";
+      const label = document.createElement("span");
+      label.textContent = song.titleKo;
+      const artist = document.createElement("small");
+      artist.textContent = song.artist;
+      label.append(artist);
+      button.append(label, document.createTextNode("↗"));
+      button.addEventListener("click", () => {
+        state.category = "전체";
+        applySearchQuery(song.number);
+        els.searchInput.focus();
+        closeSearchSuggestions();
+      });
+      guide.append(button);
+    }
+  }
+
   function renderTabs() {
     els.categoryTabs.replaceChildren(...categoryLabels.map(label => {
       const button = document.createElement("button");
@@ -1047,6 +1079,20 @@
       : `${label} · ${filtered.length}곡`;
     els.emptyState.textContent = state.category === "업데이트" ? "업데이트 목록이 없습니다." : "검색 결과가 없습니다.";
     els.emptyState.hidden = filtered.length > 0;
+    if (!filtered.length && state.query && state.category === "전체") {
+      const alternatives = getSearchSuggestions(els.searchInput.value).slice(0, 3);
+      if (!alternatives.length) {
+        els.emptyState.textContent = "검색 결과가 없습니다. 제목 일부나 초성, TJ 번호로 검색해 보세요.";
+      }
+      for (const suggestion of alternatives) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "empty-action";
+        button.textContent = "혹시 " + suggestion.value + " 찾으셨나요?";
+        button.addEventListener("click", () => selectSuggestion(suggestion));
+        els.emptyState.append(button);
+      }
+    }
     if (!filtered.length && state.query && state.category !== "전체") {
       const button = document.createElement("button");
       button.type = "button";
@@ -1566,6 +1612,7 @@
     number.type = "button";
     number.className = "song-number";
     number.dataset.number = song.number;
+    number.title = "TJ 번호 복사";
     number.setAttribute("aria-label", `${song.number} 복사`);
     number.textContent = song.number;
 
@@ -2636,20 +2683,29 @@
       : state.query ? els.searchInput.value.trim() : "";
     if (!query) return escapeHtml(text);
 
-    const lowerText = text.toLocaleLowerCase("ko-KR");
-    const lowerQuery = query.toLocaleLowerCase("ko-KR");
-    const parts = [];
-    let cursor = 0;
-    let matchIndex = lowerText.indexOf(lowerQuery, cursor);
-
-    while (matchIndex !== -1) {
-      parts.push(escapeHtml(text.slice(cursor, matchIndex)));
-      parts.push(`<mark class="search-match">${escapeHtml(text.slice(matchIndex, matchIndex + query.length))}</mark>`);
-      cursor = matchIndex + query.length;
-      matchIndex = lowerText.indexOf(lowerQuery, cursor);
+    const { query: full, terms } = prepareSearch(query);
+    const chars = Array.from(text);
+    const offsets = [];
+    const compact = chars.map((char, i) => {
+      const part = normalize(char);
+      for (let j = 0; j < part.length; j++) offsets.push(i);
+      return part;
+    }).join("");
+    const hits = new Set();
+    for (const term of compact.includes(full) || !terms.length ? [full] : terms) {
+      if (!term) continue;
+      const source = /^[ᄀ-ᄒ]+$/.test(term) ? initials(compact) : compact;
+      let start = source.indexOf(term);
+      while (start >= 0) {
+        for (let i = offsets[start]; i <= offsets[start + term.length - 1]; i++) hits.add(i);
+        start = source.indexOf(term, start + term.length);
+      }
     }
-    parts.push(escapeHtml(text.slice(cursor)));
-    return parts.join("");
+    return chars.map((char, i) => {
+      if (!hits.has(i)) return escapeHtml(char);
+      const open = hits.has(i - 1) ? "" : '<mark class="search-match">';
+      return open + escapeHtml(char) + (hits.has(i + 1) ? "" : "</mark>");
+    }).join("");
   }
 
   function showHekiToast(message, kind) {

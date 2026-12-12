@@ -228,3 +228,41 @@ body.redesign {
   .redesign #categoryTabs .tab[data-category="즐겨찾기"] { display: none; }
   .redesign.is-editing .song-details.has-song,.redesign.drawer-open .bottom-nav { visibility: hidden; pointer-events: none; }
 }
+
+.redesign .search { position: relative; grid-template-columns: minmax(0,1fr); }
+.redesign .search input { border-radius: 10px; padding-right: 46px; }
+.redesign .search input:placeholder-shown { padding-right: 10px; }
+.redesign .search #clearSearch { position: absolute; inset: 2px 2px auto auto; height: 44px; width: 44px; background: transparent; border: 0; color: #c6c8d2; }
+.redesign .search:has(input:placeholder-shown) #clearSearch { display: none; }
+.redesign .song-card:not(.is-selected) .song-number {
+  background: #1b1c22; border-color: #363842; border-radius: 9px; color: #f0edf7;
+  transition: background .15s, border-color .15s;
+}
+.redesign .song-card:not(.is-selected) .song-number:is(:hover,:focus-visible,:active) {
+  background: #30263e; border-color: #af90d1;
+}
+.redesign .search-match { color: inherit; background: #a373dd48; border-radius: 3px; padding: 0; }
+.redesign .mascot-guide h2 { margin: 0 0 10px; text-align: left; font-size: 14px; color: #cab1eb; }
+.redesign .guide-pick {
+  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 14px; margin-top: 8px; border-radius: 10px; background: #1b1c22;
+  border: 1px solid #32343c; text-align: left; font-size: 14px; font-weight: 650; color: #f1eff5;
+}
+.redesign .guide-pick span { overflow-wrap: anywhere; }
+.redesign .guide-pick small { display: block; margin-top: 4px; color: #b1b4c0; font-size: 12px; font-weight: 400; }
+.redesign .guide-pick:is(:hover,:focus-visible) { border-color: #af90d1; }
+@media (max-width: 719px) {
+  .redesign #categoryTabs .tab { border-radius: 8px; }
+  .redesign #categoryTabs .tab:nth-child(n+4):not([aria-selected="true"]) { background-color: #18191d; }
+  .redesign .pagination { border-top: none; padding-block: 3px; }
+  .redesign .pagination-controls { grid-template-columns: 44px 88px 44px; }
+  .redesign .pagination-controls select { padding: 0 20px 0 4px; }
+  .redesign .pagination-page::after { right: 10px; }
+  .redesign .bottom-nav { border-top-color: #34353c; }
+  .redesign .bottom-nav button { position: relative; border: 0; border-radius: 10px; }
+  .redesign .bottom-nav button[aria-current="page"] { border: 0; background: #ffe3430e; }
+  .redesign .bottom-nav button[aria-current="page"]::before {
+    content: ""; position: absolute; top: 0; width: 32px; height: 2px; background: currentColor; border-radius: 2px;
+  }
+  .redesign .bottom-nav button:active,.redesign #categoryTabs .tab:active { opacity: .74; }
+}
