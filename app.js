@@ -1,7 +1,24 @@
 (function () {
   const songs = Array.isArray(window.FLYLIST_SONGS) ? window.FLYLIST_SONGS : [];
-  const songsByNumber = new Map(songs.map(song => [song.number, song]));
   const categories = ["보카로", "버츄얼 아티스트", "애니메이션", "J-POP"];
+  // Never prune stored favorites against a missing or invalid catalog.
+  const validCatalog = songs.length && songs.every(song =>
+    typeof song?.number === "string" && /^\d+$/.test(song.number)
+    && song.titleKo && song.artist && categories.includes(song.category));
+  const songsByNumber = new Map(validCatalog ? songs.map(song => [song.number, song]) : []);
+  if (!validCatalog || songsByNumber.size !== songs.length) {
+    const message = document.createElement("main");
+    message.className = "empty-state";
+    message.setAttribute("role", "alert");
+    message.textContent = "곡 목록을 불러오지 못했어요. 즐겨찾기는 그대로 보관돼요.";
+    const retry = document.createElement("button");
+    retry.className = "empty-action";
+    retry.textContent = "다시 시도";
+    retry.addEventListener("click", () => location.reload());
+    message.append(retry);
+    document.body.replaceChildren(message);
+    return;
+  }
   const categoryLabels = ["전체", "업데이트", "아티스트별", ...categories, "즐겨찾기"];
   const favoriteCategoryLabels = ["전체", ...categories];
   const sortOptions = {
@@ -50,13 +67,11 @@
     clearRecentSearches: document.querySelector("#clearRecentSearches"),
     stats: document.querySelector("#stats"),
     categoryTabs: document.querySelector("#categoryTabs"),
-    viewModeControl: document.querySelector("#viewModeControl"),
     sortSelect: document.querySelector("#sortSelect"),
     resultSummary: document.querySelector("#resultSummary"),
     songList: document.querySelector("#songList"),
     emptyState: document.querySelector("#emptyState"),
     updateSummary: document.querySelector("#updateSummary"),
-    sectionIndex: document.querySelector("#sectionIndex"),
     mainIndexButton: document.querySelector("#mainView [data-open-index]"),
     favoritesBack: document.querySelector("#favoritesBack"),
     favoriteCategoryTabs: document.querySelector("#favoriteCategoryTabs"),
@@ -67,7 +82,6 @@
     favoriteModeControl: document.querySelector("#favoriteModeControl"),
     favoriteSongList: document.querySelector("#favoriteSongList"),
     favoriteEmptyState: document.querySelector("#favoriteEmptyState"),
-    favoriteSectionIndex: document.querySelector("#favoriteSectionIndex"),
     favoriteIndexButton: document.querySelector("#favoritesView [data-open-index]"),
     exportFavorites: document.querySelector("#exportFavorites"),
     importFavoritesButton: document.querySelector("#importFavoritesButton"),
@@ -291,7 +305,8 @@
   const normalizedSearchAliasMap = new Map(
     Object.entries(searchAliasMap).map(([name, aliases]) => [normalizeIdentity(name), aliases])
   );
-  const searchTextCache = new WeakMap();
+  const groupInfoCache = new WeakMap();
+  const orderCache = new Map();
   const searchFieldCache = new WeakMap();
   const chipCache = new WeakMap();
   const artistAliasCache = new WeakMap();
@@ -330,8 +345,6 @@
     pruneFavoriteState();
     renderStats();
     renderGuidePicks();
-    renderTabs();
-    renderFavoriteTabs();
     bindEvents();
     syncViewFromLocation();
   }
@@ -409,14 +422,6 @@
       persistBrowseState();
       renderMain();
       restoreCurrentScrollPosition();
-    });
-
-    els.viewModeControl.addEventListener("click", event => {
-      const button = event.target.closest("[data-view-mode]");
-      if (!button || button.dataset.viewMode === state.viewMode) return;
-      state.viewMode = button.dataset.viewMode === "list" ? "list" : "card";
-      saveViewMode();
-      renderMain();
     });
 
     els.categoryTabs.addEventListener("click", event => {
@@ -514,7 +519,11 @@
     document.getElementById("navSearch").addEventListener("click", () => {
       selectedNumber = null;
       syncSongSelection();
-      document.getElementById("mobileSearchButton").click();
+      const input = state.view === "favorites" ? els.favoriteSearchInput : els.searchInput;
+      input.focus({ preventScroll: true });
+      input.select();
+      syncEditingState();
+      scrollInstantlyTo(input.closest("form"));
     });
     document.getElementById("navFavorites").addEventListener("click", () => openFavorites(true));
     document.addEventListener("keydown", event => {
@@ -530,19 +539,11 @@
     document.querySelectorAll("[data-close-index]").forEach(button => {
       button.addEventListener("click", closeIndexDrawer);
     });
-    [els.sectionIndex, els.favoriteSectionIndex, els.indexDrawerNav].forEach(index => {
-      index.addEventListener("click", event => {
-        const button = event.target.closest("[data-target]");
-        if (!button) return;
-        if (index === els.indexDrawerNav) closeIndexDrawer();
-        jumpToSection(button.dataset.target);
-      });
-    });
-    [els.sectionIndex, els.favoriteSectionIndex].forEach(index => {
-      index.addEventListener("input", event => {
-        if (!event.target.matches(".index-filter")) return;
-        filterIndexItems(index, event.target.value);
-      });
+    els.indexDrawerNav.addEventListener("click", event => {
+      const button = event.target.closest("[data-target]");
+      if (!button) return;
+      closeIndexDrawer();
+      jumpToSection(button.dataset.target);
     });
     els.indexDrawerFilter.addEventListener("input", () => {
       filterIndexItems(els.indexDrawerNav, els.indexDrawerFilter.value, els.indexDrawerEmpty);
@@ -552,13 +553,6 @@
     els.importFavoritesButton.addEventListener("click", () => els.importFavoritesFile.click());
     els.importFavoritesFile.addEventListener("change", importFavorites);
     els.topLink.addEventListener("click", scrollToPageTop);
-    document.querySelector("#mobileSearchButton").addEventListener("click", () => {
-      const input = state.view === "favorites" ? els.favoriteSearchInput : els.searchInput;
-      input.focus({ preventScroll: true });
-      input.select();
-      syncEditingState();
-      scrollInstantlyTo(input.closest("form"));
-    });
     [els.emptyState, els.favoriteEmptyState].forEach(empty => {
       empty.addEventListener("click", event => {
         if (!event.target.closest("[data-reset-filters]")) return;
@@ -824,7 +818,7 @@
       return;
     }
 
-    const expandButton = event.target.closest(".group-toggle, .group-expand");
+    const expandButton = event.target.closest(".group-toggle");
     if (expandButton) {
       const id = expandButton.dataset.groupId;
       state.expandedGroups.has(id) ? state.expandedGroups.delete(id) : state.expandedGroups.add(id);
@@ -974,13 +968,6 @@
     }
     els.sortSelect.value = state.sort;
 
-    const groupedView = state.category === "아티스트별";
-    els.viewModeControl.hidden = groupedView;
-    els.mainIndexButton.hidden = Boolean(state.query);
-    els.viewModeControl.querySelectorAll("[data-view-mode]").forEach(button => {
-      const selected = button.dataset.viewMode === state.viewMode;
-      button.setAttribute("aria-pressed", String(selected));
-    });
   }
 
   function paginate(items, view, key, grouped) {
@@ -1112,10 +1099,14 @@
     els.songList.classList.toggle("is-card-view", state.viewMode === "card" || state.category === "아티스트별");
     const grouped = !state.query && state.category === "아티스트별";
     const forcedCategory = categories.includes(state.category) ? state.category : "";
-    const ordered = grouped ? groupSongs(filtered, true)
-      : state.query ? filtered
+    const orderKey = state.category + ":" + state.sort;
+    if (!state.query && !orderCache.has(orderKey)) {
+      const sorted = grouped ? groupSongs(filtered)
         : forcedCategory ? sortFlatSongs(filtered, forcedCategory)
           : categories.flatMap(category => sortFlatSongs(filtered.filter(song => song.category === category), category));
+      orderCache.set(orderKey, sorted);
+    }
+    const ordered = state.query ? filtered : orderCache.get(orderKey);
     const pageItems = paginate(ordered, "main", JSON.stringify([state.category, state.query, state.sort]), grouped);
     const content = state.query
       ? buildSearchResults(pageItems)
@@ -1128,7 +1119,6 @@
         );
     els.songList.replaceChildren(...content);
     syncSongSelection();
-    renderIndex(els.sectionIndex, entries);
     els.mainIndexButton.hidden = Boolean(state.query) || entries.length < 2;
     if (state.view === "main") activateIndex(entries);
     persistBrowseState();
@@ -1142,8 +1132,8 @@
     const favoriteSearch = prepareSearch(els.favoriteSearchInput.value);
     const favoriteSongs = songs.filter(song => {
       const categoryMatched = state.favoriteCategory === "전체" || hasCategory(song, state.favoriteCategory);
-      const queryMatched = !state.favoriteQuery || scoreSong(song, favoriteSearch) > 0;
-      return categoryMatched && queryMatched && isSongFavorite(song);
+      return categoryMatched && isSongFavorite(song)
+        && (!state.favoriteQuery || scoreSong(song, favoriteSearch) > 0);
     });
     const entries = [];
     const artistCount = new Set(favoriteSongs.map(song => getFavoriteGroupInfo(song, song.category).id)).size;
@@ -1156,7 +1146,7 @@
     });
     els.favoriteEmptyState.hidden = favoriteSongs.length > 0;
     els.favoriteEmptyState.textContent = state.favoriteQuery ? "검색 결과가 없습니다." : "즐겨찾기한 곡이 없습니다.";
-    if (!songs.some(isSongFavorite)) {
+    if (!favoriteSongs.length && !songs.some(isSongFavorite)) {
       els.favoriteEmptyState.replaceChildren();
       const portrait = document.createElement("img");
       portrait.src = "./assets/heki-thinking.webp";
@@ -1196,7 +1186,6 @@
       : buildFavoriteQuickList(pageItems);
     els.favoriteSongList.replaceChildren(...content);
     syncSongSelection();
-    renderIndex(els.favoriteSectionIndex, entries);
     els.favoriteIndexButton.hidden = state.favoriteMode === "quick"
       || Boolean(state.favoriteQuery)
       || entries.length < 2;
@@ -1310,9 +1299,8 @@
 
       const cards = document.createElement("div");
       cards.className = "cards";
-      const sortedSongs = sortFlatSongs(categorySongs, category);
       let previousGroupId = "";
-      sortedSongs.forEach(song => {
+      categorySongs.forEach(song => {
         const card = makeSongCard(song, forcedCategory ? category : "");
         if (state.sort === "artist") {
           const info = getGroupInfo(song, category);
@@ -1368,11 +1356,8 @@
     wrap.className = "artist-directory-group song-group is-collapsible";
     wrap.dataset.accent = categoryOverride || group.info.category;
 
-    const expanded = Boolean(
-      (state.view === "main" && state.query)
-      || state.expandedGroups.has(group.info.id)
-    );
-    wrap.append(makeGroupHeader(group, true, indexEntries, expanded, showGroupFavorite));
+    const expanded = state.expandedGroups.has(group.info.id);
+    wrap.append(makeGroupHeader(group, indexEntries, expanded, showGroupFavorite));
 
     if (expanded) {
       const cards = document.createElement("div");
@@ -1383,12 +1368,12 @@
     return wrap;
   }
 
-  function groupSongs(items, combineCategories = false, categoryOverride = "") {
+  function groupSongs(items) {
     const byId = new Map();
     items.forEach(song => {
-      const info = getGroupInfo(song, categoryOverride);
-      const id = combineCategories ? info.id : `${categoryOverride || song.category}:${info.id}`;
-      if (!byId.has(id)) byId.set(id, { info, items: [] });
+      const info = getGroupInfo(song);
+      const id = info.id;
+      if (!byId.has(id)) byId.set(id, { info: { ...info }, items: [] });
       const group = byId.get(id);
       group.items.push(song);
       if (!group.info.alias && shouldAppendAlias(group.info.name, info.alias)) {
@@ -1424,11 +1409,18 @@
   }
 
   function getGroupInfo(song, categoryOverride = "") {
+    const category = categoryOverride || song.category;
+    if (!groupInfoCache.has(song)) groupInfoCache.set(song, new Map());
+    const groups = groupInfoCache.get(song);
+    if (!groups.has(category)) groups.set(category, buildGroupInfo(song, category));
+    return groups.get(category);
+  }
+
+  function buildGroupInfo(song, category) {
     let name = "";
     let alias = "";
     let type = "아티스트";
     const manualGroup = getManualGroup(song);
-    const category = categoryOverride || song.category;
     const categoryGroup = category === "J-POP"
       ? String(song.jpopGroup || manualGroup).trim()
       : manualGroup;
@@ -1500,29 +1492,25 @@
     return value && value !== song.category ? value : "";
   }
 
-  function makeGroupHeader(group, collapsible, indexEntries, expanded = false, showGroupFavorite = true) {
+  function makeGroupHeader(group, indexEntries, expanded, showGroupFavorite) {
     const header = document.createElement("div");
     header.className = "group-title-wrap";
     header.id = nextSectionId("group");
 
     const heading = document.createElement("h3");
     heading.className = "group-title";
-    if (collapsible) {
-      const toggle = document.createElement("button");
-      toggle.type = "button";
-      toggle.className = "group-toggle";
-      toggle.dataset.groupId = group.info.id;
-      toggle.setAttribute("aria-expanded", String(expanded));
-      toggle.setAttribute("aria-label", `${formatGroupName(group.info)} ${expanded ? "접기" : "펼치기"}`);
-      toggle.innerHTML = `
-        <span class="group-heading-text">${escapeHtml(formatGroupName(group.info))}<small>${group.items.length}곡 수록</small></span>
-        <span class="group-chevron" aria-hidden="true">⌄</span>
-      `;
-      heading.append(toggle);
-    } else {
-      heading.innerHTML = `${escapeHtml(formatGroupName(group.info))}<small>${group.items.length}곡 수록</small>`;
-    }
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "group-toggle";
+    toggle.dataset.groupId = group.info.id;
+    toggle.setAttribute("aria-expanded", String(expanded));
+    toggle.setAttribute("aria-label", `${formatGroupName(group.info)} ${expanded ? "접기" : "펼치기"}`);
+    toggle.innerHTML = `
+      <span class="group-heading-text">${escapeHtml(formatGroupName(group.info))}<small>${group.items.length}곡 수록</small></span>
+      <span class="group-chevron" aria-hidden="true">⌄</span>
+    `;
 
+    heading.append(toggle);
     header.append(heading);
     if (showGroupFavorite) {
       const favorite = document.createElement("button");
@@ -1532,7 +1520,7 @@
       favorite.setAttribute("aria-label", `${formatGroupName(group.info)} 전곡 즐겨찾기`);
       favorite.setAttribute("aria-pressed", String(state.artistFavorites.has(group.info.id)));
       favorite.textContent = state.artistFavorites.has(group.info.id) ? "♥" : "♡";
-      if (collapsible) favorite.classList.add("is-directory");
+      favorite.classList.add("is-directory");
       header.append(favorite);
     }
     indexEntries.push({
@@ -1563,7 +1551,6 @@
       const button = card.querySelector(".song-select");
       button.setAttribute("aria-expanded", String(active));
       button.setAttribute("aria-controls", "songDetails");
-      card.querySelector(".song-expanded").hidden = true;
     });
     const panel = document.getElementById("songDetails");
     (state.view === "main" ? document.querySelector(".library-shell") : document.body).append(panel);
@@ -1586,9 +1573,7 @@
     const artist = document.createElement("p");
     artist.className = "detail-artist";
     artist.textContent = song.artist;
-    const details = selected.querySelector(".song-expanded").cloneNode(true);
-    details.removeAttribute("id");
-    details.hidden = false;
+    const details = makeSongDetails(song);
     const actions = document.createElement("div");
     actions.className = "detail-actions";
     const number = selected.querySelector(".song-number").cloneNode(true);
@@ -1639,11 +1624,22 @@
       <span class="song-artist">${highlightSearchText(song.artist)}</span>
     `;
     body.append(select);
+    const favorite = document.createElement("button");
+    favorite.type = "button";
+    favorite.className = "favorite";
+    favorite.dataset.number = song.number;
+    const pressed = isSongFavorite(song);
+    favorite.setAttribute("aria-label", `${song.titleKo} 즐겨찾기`);
+    favorite.setAttribute("aria-pressed", String(pressed));
+    favorite.textContent = pressed ? "♥" : "♡";
+
+    card.append(body, number, favorite);
+    return card;
+  }
+
+  function makeSongDetails(song) {
     const expanded = document.createElement("div");
     expanded.className = "song-expanded";
-    expanded.id = `detail-${sectionPrefix}-${song.number}-${sectionSequence}`;
-    expanded.hidden = true;
-    select.setAttribute("aria-controls", expanded.id);
     const original = document.createElement("div");
     original.className = "song-original";
     original.textContent = song.titleOriginal;
@@ -1675,18 +1671,7 @@
       chipRow.append(more);
     }
     expanded.append(chipRow);
-
-    const favorite = document.createElement("button");
-    favorite.type = "button";
-    favorite.className = "favorite";
-    favorite.dataset.number = song.number;
-    const pressed = isSongFavorite(song);
-    favorite.setAttribute("aria-label", `${song.titleKo} 즐겨찾기`);
-    favorite.setAttribute("aria-pressed", String(pressed));
-    favorite.textContent = pressed ? "♥" : "♡";
-
-    card.append(body, number, favorite, expanded);
-    return card;
+    return expanded;
   }
 
   function sortSongs(items) {
@@ -1757,7 +1742,7 @@
     const previous = captureFavorites();
     const removing = state.artistFavorites.has(groupId);
     const groupSongs = songs.filter(song => getGroupIds(song).includes(groupId));
-    if (state.artistFavorites.has(groupId)) {
+    if (removing) {
       state.artistFavorites.delete(groupId);
       groupSongs.forEach(song => state.favoriteExclusions.delete(song.number));
       showToast("아티스트 즐겨찾기에서 제외되었습니다.");
@@ -1792,8 +1777,9 @@
   }
 
   function isSongFavorite(song) {
-    const groupFavorite = getGroupIds(song).some(groupId => state.artistFavorites.has(groupId));
-    return state.favorites.has(song.number) || (groupFavorite && !state.favoriteExclusions.has(song.number));
+    return state.favorites.has(song.number) || (state.artistFavorites.size > 0
+      && !state.favoriteExclusions.has(song.number)
+      && getGroupIds(song).some(groupId => state.artistFavorites.has(groupId)));
   }
 
   function bumpFavorite(selector) {
@@ -1949,14 +1935,6 @@
     }
   }
 
-  function saveViewMode() {
-    try {
-      localStorage.setItem("flylist:view-mode", state.viewMode);
-    } catch {
-      // View preference is optional; card view remains the fallback.
-    }
-  }
-
   function loadFavoriteMode() {
     try {
       return localStorage.getItem("flylist:favorite-mode") === "group" ? "group" : "quick";
@@ -2039,13 +2017,14 @@
   }
 
   function pruneFavoriteState() {
-    const validNumbers = new Set(songs.map(song => song.number));
+    const validNumbers = songsByNumber;
     const validGroupIds = new Set(songs.flatMap(getGroupIds));
     state.favorites = new Set([...state.favorites].filter(number => validNumbers.has(number)));
     state.favoriteExclusions = new Set([...state.favoriteExclusions].filter(number => validNumbers.has(number)));
     state.artistFavorites = new Set([...state.artistFavorites].filter(groupId => validGroupIds.has(groupId)));
     state.expandedGroups = new Set(
-      [...state.expandedGroups].filter(groupId => validGroupIds.has(groupId)).slice(-16)
+      [...state.expandedGroups].filter(id => typeof id === "string"
+        && (validGroupIds.has(id) || id.startsWith("favorite:"))).slice(-16)
     );
     saveSet("flylist:favorites", state.favorites);
     saveSet("flylist:favorite-exclusions", state.favoriteExclusions);
@@ -2195,31 +2174,11 @@
       .replace(/[^\p{L}\p{N}]+/gu, "");
   }
 
-  function getSearchText(song) {
-    if (searchTextCache.has(song)) return searchTextCache.get(song);
-    const value = normalize([
-      song.number,
-      song.titleKo,
-      song.titleOriginal,
-      song.artist,
-      song.tag,
-      song.tagKo,
-      ...getCustomTags(song),
-      ...getAliasCandidates(song),
-      ...getSearchAliasCandidates(song),
-      song.category,
-      ...getAlsoCategories(song),
-      song.group,
-      song.jpopGroup
-    ].join(" "));
-    searchTextCache.set(song, value);
-    return value;
-  }
-
   function getSearchFields(song) {
     if (searchFieldCache.has(song)) return searchFieldCache.get(song);
     const fields = {
       number: normalize(song.number),
+      categories: [song.category, ...getAlsoCategories(song)].map(normalize),
       titles: [song.titleKo, song.titleOriginal].map(normalize).filter(Boolean),
       artists: [song.artist].map(normalize).filter(Boolean),
       aliases: [...getAliasCandidates(song), ...getSearchAliasCandidates(song)].map(normalize).filter(Boolean),
@@ -2267,7 +2226,7 @@
       return Math.max(scoreSearchValues(fields.titleInitials, query, 1100, 840, 600),
         scoreSearchValues(fields.otherInitials, query, 800, 650, 420));
     }
-    let score = fields.number.startsWith(query) ? 900 : 0;
+    let score = fields.number.startsWith(query) ? 900 : fields.number.includes(query) ? 200 : 0;
     score = Math.max(score, scoreSearchValues(fields.titles, query, 1200, 1000, 760));
     score = Math.max(score, scoreSearchValues(fields.artists, query, 920, 760, 560));
     score = Math.max(score, scoreSearchValues(fields.aliases, query, 880, 720, 520));
@@ -2277,7 +2236,7 @@
       score = Math.max(score, scoreSearchValues(fields.readings, query, 1080, 710, query.length >= 3 ? 400 : 0));
       if (/[ぁ-ゖ]/.test(query)) score = Math.max(score, scoreSearchValues(fields.kana, query, 1080, 710, 400));
     }
-    return Math.max(score, getSearchText(song).includes(query) ? 200 : 0);
+    return score || (fields.categories.some(category => category.includes(query)) ? 200 : 0);
   }
 
   function scoreSearchValues(values, query, exactScore, prefixScore, containsScore) {
@@ -2295,8 +2254,6 @@
       label: song.titleKo,
       value: song.titleKo,
       meta: `곡 · ${song.number} · ${song.artist}`,
-      primary: normalize(song.titleKo),
-      searchText: getSearchText(song),
       song
     }));
     const entities = new Map();
@@ -2319,9 +2276,7 @@
         label,
         value,
         meta: type,
-        primary: normalize(value),
-        keywords,
-        searchText: normalize([label, ...keywords].join(" "))
+        keywords
       });
     };
 
@@ -2353,7 +2308,6 @@
         let score = entry.song ? scoreSong(entry.song, search) : 0;
         if (!entry.song) {
           score = scoreSearchValues(entry.keywords, query, 1150, 900, 700);
-          score = Math.max(score, entry.searchText.includes(query) ? 500 : 0);
         }
         return { entry, score };
       })
@@ -2369,38 +2323,6 @@
       return values.some(word => isOneEditAway(query, word));
     }).slice(0, 4).map(entry => ({ ...entry, meta: "비슷한 검색어 · " + entry.meta }));
 
-  }
-
-  function renderIndex(container, entries) {
-    container.replaceChildren();
-    if (entries.length < 2) {
-      container.hidden = true;
-      return;
-    }
-    container.hidden = false;
-    const tools = document.createElement("div");
-    tools.className = "section-index-tools";
-    const label = document.createElement("div");
-    label.className = "section-index-label";
-    label.textContent = "빠른 이동";
-    tools.append(label);
-
-    if (entries.length >= 8) {
-      tools.classList.add("has-filter");
-      const filter = document.createElement("input");
-      filter.type = "search";
-      filter.className = "index-filter";
-      filter.placeholder = "아티스트·작품 검색";
-      filter.autocomplete = "off";
-      filter.setAttribute("aria-label", "빠른 이동 검색");
-      tools.append(filter);
-    }
-
-    const empty = document.createElement("p");
-    empty.className = "index-filter-empty";
-    empty.textContent = "일치하는 항목이 없습니다.";
-    empty.hidden = true;
-    container.append(tools, empty, ...entries.map(makeIndexButton));
   }
 
   function makeIndexButton(entry) {
@@ -2455,25 +2377,7 @@
   function setActiveIndex(id) {
     if (!id || activeIndexId === id) return;
     activeIndexId = id;
-    document.querySelectorAll('.section-index-item[aria-current="true"]').forEach(button => {
-      button.setAttribute("aria-current", "false");
-    });
-    document.querySelectorAll(`.section-index-item[data-target="${cssEscape(id)}"]`).forEach(button => {
-      button.setAttribute("aria-current", "true");
-      keepIndexItemVisible(button);
-    });
     syncIndexButtonLabel(id);
-  }
-
-  function keepIndexItemVisible(button) {
-    const container = button.closest(".section-index");
-    if (!container || getComputedStyle(container).display === "none") return;
-    const topLimit = container.scrollTop + (container.querySelector(".section-index-tools")?.offsetHeight || 0);
-    const bottomLimit = container.scrollTop + container.clientHeight;
-    if (button.offsetTop < topLimit) container.scrollTop = Math.max(0, button.offsetTop - 8);
-    if (button.offsetTop + button.offsetHeight > bottomLimit) {
-      container.scrollTop = button.offsetTop + button.offsetHeight - container.clientHeight + 8;
-    }
   }
 
   function syncIndexButtonLabel(id = "") {
@@ -2604,7 +2508,6 @@
     els.favoritesView.hidden = false;
     document.body.classList.add("is-favorites-view");
     renderFavorites();
-    persistBrowseState();
     restoreCurrentScrollPosition();
   }
 
@@ -2616,7 +2519,6 @@
     els.favoritesView.hidden = true;
     document.body.classList.remove("is-favorites-view");
     renderMain();
-    persistBrowseState();
     restoreCurrentScrollPosition();
   }
 

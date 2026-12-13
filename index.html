@@ -22,12 +22,12 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Flylist">
   <meta name="twitter:description" content="TJ 일본곡 검색 아카이브">
-  <link rel="stylesheet" href="./styles.css?v=20260921-1">
+  <link rel="stylesheet" href="./styles.css?v=20261214-1">
   <link rel="stylesheet" href="./custom.css?v=20260722-2">
-  <link rel="stylesheet" href="./redesign.css?v=20261213-2">
+  <link rel="stylesheet" href="./redesign.css?v=20261214-1">
   <script src="./data.js?v=20261212-1" defer></script>
   <script src="./readings.js?v=20261213-2" defer></script>
-  <script src="./app.js?v=20261213-2" defer></script>
+  <script src="./app.js?v=20261214-1" defer></script>
 </head>
 <body id="top" class="redesign">
   <div id="mainApp">
@@ -64,10 +64,6 @@
         <div id="resultSummary" class="result-summary"></div>
         <div class="toolbar-actions">
           <button class="index-button" type="button" data-open-index aria-label="빠른 이동 열기"><span class="index-button-icon" aria-hidden="true">⚡︎</span><span class="index-button-label">빠른 이동</span></button>
-          <div id="viewModeControl" class="view-mode-control" role="group" aria-label="보기 방식">
-            <button type="button" data-view-mode="card" aria-label="카드형 보기" title="카드형 보기"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/></svg><span class="view-mode-label">카드</span></button>
-            <button type="button" data-view-mode="list" aria-label="목록형 보기" title="목록형 보기"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span class="view-mode-label">목록</span></button>
-          </div>
           <label class="select-wrap">
             <span class="visually-hidden">정렬</span>
             <select id="sortSelect"></select>
@@ -79,10 +75,9 @@
       <nav class="pagination" data-pagination="main" aria-label="곡 목록 페이지" hidden></nav>
       <div class="content-layout">
         <section id="songList" class="song-list" aria-live="polite"></section>
-        <aside id="sectionIndex" class="section-index" aria-label="빠른 이동"></aside>
       </div>
       <nav class="pagination pagination-bottom" data-pagination="main" aria-label="곡 목록 페이지 하단" hidden></nav>
-      <p id="emptyState" class="empty-state" hidden>검색 결과가 없다요.</p>
+      <p id="emptyState" class="empty-state" hidden>검색 결과가 없습니다.</p>
     </main>
     <aside id="mascotGuide" class="mascot-guide" aria-label="Heki">
       <img src="./assets/heki-guide.webp" width="320" height="320" alt="곡 목록을 안내하는 Heki">
@@ -134,7 +129,6 @@
       <nav class="pagination" data-pagination="favorites" aria-label="즐겨찾기 페이지" hidden></nav>
       <div class="content-layout">
         <section id="favoriteSongList" class="song-list" aria-live="polite"></section>
-        <aside id="favoriteSectionIndex" class="section-index" aria-label="즐겨찾기 빠른 이동"></aside>
       </div>
       <nav class="pagination pagination-bottom" data-pagination="favorites" aria-label="즐겨찾기 페이지 하단" hidden></nav>
       <p id="favoriteEmptyState" class="empty-state" hidden>즐겨찾기한 곡이 없다요.</p>
@@ -163,7 +157,6 @@
     <button type="button" id="navSearch"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>검색</span></button>
     <button type="button" id="navFavorites"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg><span>즐겨찾기</span></button>
   </nav>
-  <button id="mobileSearchButton" class="mobile-search-button" type="button" aria-label="검색창으로 이동" title="검색창으로 이동"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
   <button class="top-link" type="button" aria-label="맨 위로" title="맨 위로">↑</button>
   <footer class="site-footer">
     <span>DATA VERIFIED</span>
