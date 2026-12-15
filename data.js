@@ -18861,9 +18861,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Mrs. GREEN APPLE",
     "tagKo": "미세스 그린 애플",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-12"
+    "tags": []
   },
   {
     "number": "90281",
@@ -18876,8 +18874,73 @@ window.FLYLIST_SONGS = [
     "tagKo": "네크라이토키",
     "tags": [
       "애니메이션"
+    ]
+  },
+  {
+    "number": "68501",
+    "titleKo": "요와네하키",
+    "titleOriginal": "ヨワネハキ",
+    "artist": "MAISONdes(Feat.和ぬか&asmi)",
+    "tag": "MAISONdes",
+    "category": "J-POP",
+    "group": "MAISONdes",
+    "tagKo": "메종데스",
+    "tags": [
+      "와누카",
+      "아스미"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-12"
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "number": "68676",
+    "titleKo": "골판지의 색",
+    "titleOriginal": "ダンボールの色",
+    "artist": "MAISONdes(Feat.4na & もっさ)",
+    "tag": "MAISONdes",
+    "category": "J-POP",
+    "group": "MAISONdes",
+    "tagKo": "메종데스",
+    "tags": [
+      "못사"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "number": "68738",
+    "titleKo": "도쿄 섄디 랑데부",
+    "titleOriginal": "トウキョウ・シャンディ・ランデヴ",
+    "artist": "MAISONdes(Feat.花譜,ツミキ)",
+    "tag": "花譜",
+    "category": "애니메이션",
+    "group": "우루세이 야츠라",
+    "tagKo": "카후",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "버츄얼 아티스트",
+      "KAF",
+      "츠미키",
+      "메종데스"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "number": "68893",
+    "titleKo": "휴대폰 좀 보여줘",
+    "titleOriginal": "けーたいみしてよ",
+    "artist": "MAISONdes(Feat.はしメロ,maeshima soshi)",
+    "tag": "MAISONdes",
+    "category": "J-POP",
+    "group": "MAISONdes",
+    "tagKo": "메종데스",
+    "tags": [
+      "하시메로",
+      "마에시마 소시"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-15"
   }
 ];
