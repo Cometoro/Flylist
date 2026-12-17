@@ -18888,9 +18888,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "와누카",
       "아스미"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-15"
+    ]
   },
   {
     "number": "68676",
@@ -18903,9 +18901,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "메종데스",
     "tags": [
       "못사"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-15"
+    ]
   },
   {
     "number": "68738",
@@ -18923,9 +18919,7 @@ window.FLYLIST_SONGS = [
       "KAF",
       "츠미키",
       "메종데스"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-15"
+    ]
   },
   {
     "number": "68893",
@@ -18939,8 +18933,122 @@ window.FLYLIST_SONGS = [
     "tags": [
       "하시메로",
       "마에시마 소시"
+    ]
+  },
+  {
+    "number": "90273",
+    "titleKo": "셰이드의 먼지는 연장",
+    "titleOriginal": "シェードの埃は延長",
+    "artist": "ずっと真夜中でいいのに。",
+    "tag": "ずっと真夜中でいいのに。",
+    "category": "J-POP",
+    "group": "ずっと真夜中でいいのに。",
+    "tagKo": "즛토마요",
+    "tags": [
+      "드라마 OST",
+      "아이시",
+      "SHADE"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "number": "90268",
+    "titleKo": "섬의 노래 (세이렌 ver.)",
+    "titleOriginal": "島のうた (セイレーンver.)",
+    "artist": "セイレーン(CV:鈴木みのり),人魚(CV:大木咲絵子),人魚(CV:七瀬彩夏)",
+    "tag": "セイレーン,人魚",
+    "category": "애니메이션",
+    "group": "먼작귀",
+    "tagKo": "세이렌, 인어",
+    "tags": [
+      "애니메이션",
+      "치이카와",
+      "인어의 섬의 비밀"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "number": "90267",
+    "titleKo": "Boom Boom Boom",
+    "titleOriginal": "Boom Boom Boom",
+    "artist": "BOYNEXTDOOR",
+    "tag": "BOYNEXTDOOR",
+    "category": "J-POP",
+    "group": "BOYNEXTDOOR",
+    "tagKo": "보이넥스트도어",
+    "tags": [
+      "보넥도",
+      "붐 붐 붐"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "number": "71781",
+    "titleKo": "TRAUMA",
+    "titleOriginal": "TRAUMA",
+    "artist": "아이리제(IRISÉ)(Feat.Takanashi Kiara)",
+    "tag": "IRISÉ",
+    "category": "버츄얼 아티스트",
+    "group": "아이리제",
+    "tagKo": "아이리제",
+    "tags": [
+      "IRISE",
+      "패러블",
+      "타카나시 키아라",
+      "홀로라이브"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "number": "88010",
+    "titleKo": "날개",
+    "titleOriginal": "날개",
+    "artist": "아이리제(IRISÉ)",
+    "tag": "IRISÉ",
+    "category": "버츄얼 아티스트",
+    "group": "아이리제",
+    "tagKo": "아이리제",
+    "tags": [
+      "IRISE",
+      "패러블"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "number": "88070",
+    "titleKo": "IRIDESCENT",
+    "titleOriginal": "IRIDESCENT",
+    "artist": "아이리제(IRISÉ)",
+    "tag": "IRISÉ",
+    "category": "버츄얼 아티스트",
+    "group": "아이리제",
+    "tagKo": "아이리제",
+    "tags": [
+      "IRISE",
+      "패러블"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "number": "70840",
+    "titleKo": "HEART CRUSH!",
+    "titleOriginal": "HEART CRUSH!",
+    "artist": "아이리제(IRISÉ)",
+    "tag": "IRISÉ",
+    "category": "버츄얼 아티스트",
+    "group": "아이리제",
+    "tagKo": "아이리제",
+    "tags": [
+      "IRISE",
+      "패러블"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-17"
   }
 ];

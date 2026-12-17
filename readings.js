@@ -1051,6 +1051,8 @@ window.FLYLIST_READINGS = {
   "90261": ["sakihokore", "사키호코레", "サキホコレ"],
   "90262": ["nandemonaiyo", "난데모나이요", "ナンデモナイヨ"],
   "90264": ["usagirappurizumukannoarumonotachiver", "우사기랏푸리즈무칸노아루모노타치ver", "ウサギラップリズムカンノアルモノタチver", "우사기라푸리즈무칸노아루모노타치ver"],
+  "90268": ["シマノウタ セイレーン", "시마노우타 세이렌", "shimanouta seireen", "shimanouta seiren"],
+  "90273": ["シェードノホコリワエンチョウ", "シェードノホコリハエンチョウ", "셰도노호코리와엔초우", "셰이도노호코리와엔초", "sheedonohokoriwaenchou", "shedonohokoriwaencho"],
   "90279": ["batsubyou", "바츠뵤우", "バツビョウ", "batsubyo", "바츠뵤"],
   "90280": ["oobaaraido", "오바라이도", "obaraido", "override", "오버라이드"],
   "90281": ["kemuritoburuu", "케무리토부루", "ケムリトブルー", "kemuritoburu"],
