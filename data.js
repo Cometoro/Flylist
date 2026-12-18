@@ -18948,9 +18948,7 @@ window.FLYLIST_SONGS = [
       "드라마 OST",
       "아이시",
       "SHADE"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-17"
+    ]
   },
   {
     "number": "90268",
@@ -18965,9 +18963,7 @@ window.FLYLIST_SONGS = [
       "애니메이션",
       "치이카와",
       "인어의 섬의 비밀"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-17"
+    ]
   },
   {
     "number": "90267",
@@ -18981,9 +18977,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "보넥도",
       "붐 붐 붐"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-17"
+    ]
   },
   {
     "number": "71781",
@@ -18999,9 +18993,7 @@ window.FLYLIST_SONGS = [
       "패러블",
       "타카나시 키아라",
       "홀로라이브"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-17"
+    ]
   },
   {
     "number": "88010",
@@ -19015,9 +19007,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "IRISE",
       "패러블"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-17"
+    ]
   },
   {
     "number": "88070",
@@ -19031,9 +19021,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "IRISE",
       "패러블"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-17"
+    ]
   },
   {
     "number": "70840",
@@ -19047,8 +19035,119 @@ window.FLYLIST_SONGS = [
     "tags": [
       "IRISE",
       "패러블"
+    ]
+  },
+  {
+    "number": "71824",
+    "titleKo": "ZOOM",
+    "titleOriginal": "ZOOM",
+    "artist": "하데스(HADES)",
+    "tag": "HADES",
+    "category": "버츄얼 아티스트",
+    "group": "하데스",
+    "tagKo": "하데스",
+    "tags": [
+      "줌"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "number": "51498",
+    "titleKo": "두 번째 지구",
+    "titleOriginal": "두 번째 지구",
+    "artist": "하데스(HADES)",
+    "tag": "HADES",
+    "category": "버츄얼 아티스트",
+    "group": "하데스",
+    "tagKo": "하데스",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "number": "51417",
+    "titleKo": "MEGA PIECE HARMONY",
+    "titleOriginal": "MEGA PIECE HARMONY",
+    "artist": "하데스(HADES)",
+    "tag": "HADES",
+    "category": "버츄얼 아티스트",
+    "group": "하데스",
+    "tagKo": "하데스",
+    "tags": [
+      "메가 피스 하모니"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "number": "43375",
+    "titleKo": "시간으로",
+    "titleOriginal": "시간으로",
+    "artist": "강지",
+    "tag": "강지",
+    "category": "버츄얼 아티스트",
+    "group": "스텔라이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "number": "71418",
+    "titleKo": "생각나지 않는 척하는 게 익숙해졌어",
+    "titleOriginal": "생각나지 않는 척하는 게 익숙해졌어",
+    "artist": "강지",
+    "tag": "강지",
+    "category": "버츄얼 아티스트",
+    "group": "스텔라이브",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "number": "76046",
+    "titleKo": "동경 캐스터 (한국어 커버)",
+    "titleOriginal": "東京キャスター",
+    "artist": "강지 X 너불",
+    "tag": "강지",
+    "category": "버츄얼 아티스트",
+    "group": "스텔라이브",
+    "tags": [
+      "너불",
+      "도쿄 캐스터",
+      "Korean Cover"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "number": "76052",
+    "titleKo": "어젯밤도",
+    "titleOriginal": "어젯밤도",
+    "artist": "이한울(Feat.강지)",
+    "tag": "강지",
+    "category": "버츄얼 아티스트",
+    "group": "스텔라이브",
+    "tags": [
+      "이한울",
+      "강지"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "number": "42933",
+    "titleKo": "마지막으로",
+    "titleOriginal": "마지막으로",
+    "artist": "이한울(Feat.강지)",
+    "tag": "강지",
+    "category": "버츄얼 아티스트",
+    "group": "스텔라이브",
+    "tags": [
+      "이한울",
+      "강지"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-18"
   }
 ];

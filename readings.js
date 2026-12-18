@@ -1000,6 +1000,7 @@ window.FLYLIST_READINGS = {
   "6924": ["aporo", "아포로"],
   "6928": ["honnou", "혼노우", "ホンノウ", "honno", "혼노"],
   "6943": ["hitorinoyoru", "히토리노요루", "ヒトリノヨル"],
+  "76046": ["toukyoukyasutaa", "토우쿄우캬스타", "トウキョウキャスター", "tokyokyasuta", "토쿄캬스타"],
   "90147": ["tobutoki", "토부토키", "トブトキ"],
   "90148": ["heddorainaa", "헷도라이나", "heddoraina", "헤도라이나"],
   "90149": ["oorudofasshon", "오루도팟숀", "orudofasshon", "오루도파숀"],
