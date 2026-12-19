@@ -19048,9 +19048,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "하데스",
     "tags": [
       "줌"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-18"
+    ]
   },
   {
     "number": "51498",
@@ -19061,9 +19059,7 @@ window.FLYLIST_SONGS = [
     "category": "버츄얼 아티스트",
     "group": "하데스",
     "tagKo": "하데스",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-18"
+    "tags": []
   },
   {
     "number": "51417",
@@ -19076,9 +19072,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "하데스",
     "tags": [
       "메가 피스 하모니"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-18"
+    ]
   },
   {
     "number": "43375",
@@ -19088,9 +19082,7 @@ window.FLYLIST_SONGS = [
     "tag": "강지",
     "category": "버츄얼 아티스트",
     "group": "스텔라이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-18"
+    "tags": []
   },
   {
     "number": "71418",
@@ -19100,9 +19092,7 @@ window.FLYLIST_SONGS = [
     "tag": "강지",
     "category": "버츄얼 아티스트",
     "group": "스텔라이브",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-18"
+    "tags": []
   },
   {
     "number": "76046",
@@ -19116,9 +19106,7 @@ window.FLYLIST_SONGS = [
       "너불",
       "도쿄 캐스터",
       "Korean Cover"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-18"
+    ]
   },
   {
     "number": "76052",
@@ -19131,9 +19119,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "이한울",
       "강지"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-18"
+    ]
   },
   {
     "number": "42933",
@@ -19146,8 +19132,87 @@ window.FLYLIST_SONGS = [
     "tags": [
       "이한울",
       "강지"
+    ]
+  },
+  {
+    "number": "86661",
+    "titleKo": "나의 우주 (My Universe)",
+    "titleOriginal": "나의 우주 (My Universe)",
+    "artist": "한결(HANGYEOL)",
+    "tag": "HANGYEOL",
+    "category": "버츄얼 아티스트",
+    "group": "이브닛",
+    "tagKo": "한결",
+    "tags": [
+      "아카이브 스튜디오",
+      "IVNIT"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "number": "70816",
+    "titleKo": "Flower",
+    "titleOriginal": "Flower",
+    "artist": "한결(HANGYEOL)",
+    "tag": "HANGYEOL",
+    "category": "버츄얼 아티스트",
+    "group": "이브닛",
+    "tagKo": "한결",
+    "tags": [
+      "아카이브 스튜디오",
+      "IVNIT",
+      "플라워"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "number": "71277",
+    "titleKo": "이 세계가 무너진 그날 내일 따위 없다 해도",
+    "titleOriginal": "이 세계가 무너진 그날 내일 따위 없다 해도",
+    "artist": "한결(HANGYEOL)",
+    "tag": "HANGYEOL",
+    "category": "버츄얼 아티스트",
+    "group": "이브닛",
+    "tagKo": "한결",
+    "tags": [
+      "아카이브 스튜디오",
+      "IVNIT"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "number": "51113",
+    "titleKo": "Hummer",
+    "titleOriginal": "Hummer",
+    "artist": "IVNIT(이브닛)",
+    "tag": "IVNIT",
+    "category": "버츄얼 아티스트",
+    "group": "이브닛",
+    "tagKo": "이브닛",
+    "tags": [
+      "아카이브 스튜디오",
+      "허머"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "number": "51119",
+    "titleKo": "TASTE",
+    "titleOriginal": "TASTE",
+    "artist": "IVNIT(이브닛)",
+    "tag": "IVNIT",
+    "category": "버츄얼 아티스트",
+    "group": "이브닛",
+    "tagKo": "이브닛",
+    "tags": [
+      "아카이브 스튜디오",
+      "테이스트"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-19"
   }
 ];
