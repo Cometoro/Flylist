@@ -19146,9 +19146,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "아카이브 스튜디오",
       "IVNIT"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-19"
+    ]
   },
   {
     "number": "70816",
@@ -19163,9 +19161,7 @@ window.FLYLIST_SONGS = [
       "아카이브 스튜디오",
       "IVNIT",
       "플라워"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-19"
+    ]
   },
   {
     "number": "71277",
@@ -19179,9 +19175,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "아카이브 스튜디오",
       "IVNIT"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-19"
+    ]
   },
   {
     "number": "51113",
@@ -19195,9 +19189,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "아카이브 스튜디오",
       "허머"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-19"
+    ]
   },
   {
     "number": "51119",
@@ -19211,8 +19203,51 @@ window.FLYLIST_SONGS = [
     "tags": [
       "아카이브 스튜디오",
       "테이스트"
+    ]
+  },
+  {
+    "number": "51725",
+    "titleKo": "Nothing",
+    "titleOriginal": "Nothing",
+    "artist": "바밍",
+    "tag": "바밍",
+    "category": "버츄얼 아티스트",
+    "group": "샌드박스 네트워크",
+    "tags": [
+      "낫싱",
+      "프리아"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "number": "44869",
+    "titleKo": "Volcano",
+    "titleOriginal": "Volcano",
+    "artist": "리레볼루션",
+    "tag": "리레볼루션",
+    "category": "버츄얼 아티스트",
+    "group": "리레볼루션",
+    "tags": [
+      "RE:REVOLUTION",
+      "볼케이노"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "number": "50820",
+    "titleKo": "어때",
+    "titleOriginal": "어때",
+    "artist": "잭(JACK)",
+    "tag": "잭",
+    "category": "버츄얼 아티스트",
+    "group": "리레볼루션",
+    "tags": [
+      "RE:REVOLUTION",
+      "JACK"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-20"
   }
 ];
