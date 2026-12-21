@@ -19216,9 +19216,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "낫싱",
       "프리아"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-20"
+    ]
   },
   {
     "number": "44869",
@@ -19231,9 +19229,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "RE:REVOLUTION",
       "볼케이노"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-20"
+    ]
   },
   {
     "number": "50820",
@@ -19246,8 +19242,296 @@ window.FLYLIST_SONGS = [
     "tags": [
       "RE:REVOLUTION",
       "JACK"
+    ]
+  },
+  {
+    "number": "71841",
+    "titleKo": "정말 싫어하는 너에게",
+    "titleOriginal": "정말 싫어하는 너에게",
+    "artist": "박화애(attwn park)(Feat.SeeU)",
+    "tag": "attwn park",
+    "category": "보카로",
+    "group": "attwn park",
+    "tagKo": "박화애",
+    "tags": [
+      "시유"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "87531",
+    "titleKo": "압생트",
+    "titleOriginal": "압생트",
+    "artist": "박화애(attwn park)(Feat.SeeU)",
+    "tag": "attwn park",
+    "category": "보카로",
+    "group": "attwn park",
+    "tagKo": "박화애",
+    "tags": [
+      "시유"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "70585",
+    "titleKo": "피냐타와 나",
+    "titleOriginal": "피냐타와 나",
+    "artist": "박화애(attwn park)",
+    "tag": "attwn park",
+    "category": "보카로",
+    "group": "attwn park",
+    "tagKo": "박화애",
+    "tags": [
+      "유니",
+      "UNI"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "70799",
+    "titleKo": "모두가 나를 싫어해",
+    "titleOriginal": "모두가 나를 싫어해",
+    "artist": "박화애(attwn park)",
+    "tag": "attwn park",
+    "category": "보카로",
+    "group": "attwn park",
+    "tagKo": "박화애",
+    "tags": [
+      "유니",
+      "UNI"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "70784",
+    "titleKo": "Alone",
+    "titleOriginal": "Alone",
+    "artist": "김박사,45°(Feat.SeeU)",
+    "tag": "김박사,45°",
+    "category": "보카로",
+    "group": "김박사,45°",
+    "tags": [
+      "시유"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "71325",
+    "titleKo": "바다의 노래",
+    "titleOriginal": "바다의 노래",
+    "artist": "상록수(Feat.SeeU)",
+    "tag": "상록수",
+    "category": "보카로",
+    "group": "상록수",
+    "tags": [
+      "시유"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "70667",
+    "titleKo": "우산",
+    "titleOriginal": "우산",
+    "artist": "seibin(Feat.SeeU)",
+    "tag": "seibin",
+    "category": "보카로",
+    "group": "seibin",
+    "tagKo": "세이빈",
+    "tags": [
+      "시유"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "70462",
+    "titleKo": "I'm not a HERO",
+    "titleOriginal": "I'm not a HERO",
+    "artist": "WyvernP(와이번P)(Feat.SeeU)",
+    "tag": "WyvernP",
+    "category": "보카로",
+    "group": "WyvernP",
+    "tagKo": "와이번P",
+    "tags": [
+      "시유"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "70463",
+    "titleKo": "각개전투",
+    "titleOriginal": "각개전투",
+    "artist": "초롱아귀(Feat.SeeU)",
+    "tag": "초롱아귀",
+    "category": "보카로",
+    "group": "초롱아귀",
+    "tags": [
+      "시유"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "82810",
+    "titleKo": "흰 눈이 내려와",
+    "titleOriginal": "흰 눈이 내려와",
+    "artist": "REVOLUTION HEART",
+    "tag": "REVOLUTION HEART",
+    "category": "버츄얼 아티스트",
+    "group": "레볼루션 하트",
+    "tagKo": "레볼루션 하트",
+    "tags": [
+      "레하",
+      "리레볼루션"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "82534",
+    "titleKo": "TRIGGER",
+    "titleOriginal": "TRIGGER",
+    "artist": "REVOLUTION HEART",
+    "tag": "REVOLUTION HEART",
+    "category": "버츄얼 아티스트",
+    "group": "레볼루션 하트",
+    "tagKo": "레볼루션 하트",
+    "tags": [
+      "레하",
+      "리레볼루션",
+      "트리거"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "52800",
+    "titleKo": "사랑이 아니야",
+    "titleOriginal": "愛じゃない",
+    "artist": "DAZBEE",
+    "tag": "DAZBEE",
+    "category": "J-POP",
+    "group": "DAZBEE",
+    "tagKo": "다즈비",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "68694",
+    "titleKo": "카오스가 극에 달하다",
+    "titleOriginal": "カオスが極まる",
+    "artist": "UNISON SQUARE GARDEN",
+    "tag": "Unison Square Garden",
+    "category": "애니메이션",
+    "group": "블루 록",
+    "tagKo": "유니즌 스퀘어 가든",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "유니슨 스퀘어 가든"
+    ],
+    "jpopGroup": "Unison Square Garden",
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "28368",
+    "titleKo": "벚꽃이 진 뒤",
+    "titleOriginal": "桜のあと",
+    "artist": "Unison Square Garden",
+    "tag": "Unison Square Garden",
+    "category": "애니메이션",
+    "group": "벚꽃사중주 ~꽃의 노래~",
+    "tagKo": "유니즌 스퀘어 가든",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "유니슨 스퀘어 가든",
+      "요자쿠라 콰르텟",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "Unison Square Garden",
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "28788",
+    "titleKo": "fake town baby",
+    "titleOriginal": "fake town baby",
+    "artist": "Unison Square Garden",
+    "tag": "Unison Square Garden",
+    "category": "애니메이션",
+    "group": "혈계전선",
+    "tagKo": "유니즌 스퀘어 가든",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "유니슨 스퀘어 가든"
+    ],
+    "jpopGroup": "Unison Square Garden",
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "68808",
+    "titleKo": "Numbness like a ginger",
+    "titleOriginal": "Numbness like a ginger",
+    "artist": "UNISON SQUARE GARDEN",
+    "tag": "Unison Square Garden",
+    "category": "애니메이션",
+    "group": "블루 록",
+    "tagKo": "유니즌 스퀘어 가든",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "유니슨 스퀘어 가든"
+    ],
+    "jpopGroup": "Unison Square Garden",
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "28765",
+    "titleKo": "10% roll, 10% romance",
+    "titleOriginal": "10% roll, 10% romance",
+    "artist": "Unison Square Garden",
+    "tag": "Unison Square Garden",
+    "category": "애니메이션",
+    "group": "볼룸에 오신 것을 환영합니다",
+    "tagKo": "유니즌 스퀘어 가든",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "유니슨 스퀘어 가든"
+    ],
+    "jpopGroup": "Unison Square Garden",
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "number": "68914",
+    "titleKo": "안 돼 fool logic",
+    "titleOriginal": "いけない fool logic",
+    "artist": "UNISON SQUARE GARDEN",
+    "tag": "Unison Square Garden",
+    "category": "애니메이션",
+    "group": "카모노하시 론의 금단추리",
+    "tagKo": "유니즌 스퀘어 가든",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "유니슨 스퀘어 가든"
+    ],
+    "jpopGroup": "Unison Square Garden",
+    "updateType": "new",
+    "updatedAt": "2026-12-21"
   }
 ];
