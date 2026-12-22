@@ -19255,9 +19255,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "박화애",
     "tags": [
       "시유"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    ]
   },
   {
     "number": "87531",
@@ -19270,9 +19268,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "박화애",
     "tags": [
       "시유"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    ]
   },
   {
     "number": "70585",
@@ -19286,9 +19282,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "유니",
       "UNI"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    ]
   },
   {
     "number": "70799",
@@ -19302,9 +19296,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "유니",
       "UNI"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    ]
   },
   {
     "number": "70784",
@@ -19316,9 +19308,7 @@ window.FLYLIST_SONGS = [
     "group": "김박사,45°",
     "tags": [
       "시유"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    ]
   },
   {
     "number": "71325",
@@ -19330,9 +19320,7 @@ window.FLYLIST_SONGS = [
     "group": "상록수",
     "tags": [
       "시유"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    ]
   },
   {
     "number": "70667",
@@ -19345,9 +19333,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "세이빈",
     "tags": [
       "시유"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    ]
   },
   {
     "number": "70462",
@@ -19360,9 +19346,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "와이번P",
     "tags": [
       "시유"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    ]
   },
   {
     "number": "70463",
@@ -19374,9 +19358,7 @@ window.FLYLIST_SONGS = [
     "group": "초롱아귀",
     "tags": [
       "시유"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    ]
   },
   {
     "number": "82810",
@@ -19390,9 +19372,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "레하",
       "리레볼루션"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    ]
   },
   {
     "number": "82534",
@@ -19407,9 +19387,7 @@ window.FLYLIST_SONGS = [
       "레하",
       "리레볼루션",
       "트리거"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    ]
   },
   {
     "number": "52800",
@@ -19420,9 +19398,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "DAZBEE",
     "tagKo": "다즈비",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    "tags": []
   },
   {
     "number": "68694",
@@ -19438,9 +19414,7 @@ window.FLYLIST_SONGS = [
       "OP",
       "유니슨 스퀘어 가든"
     ],
-    "jpopGroup": "Unison Square Garden",
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    "jpopGroup": "Unison Square Garden"
   },
   {
     "number": "28368",
@@ -19458,9 +19432,7 @@ window.FLYLIST_SONGS = [
       "요자쿠라 콰르텟",
       "60시리즈 이상"
     ],
-    "jpopGroup": "Unison Square Garden",
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    "jpopGroup": "Unison Square Garden"
   },
   {
     "number": "28788",
@@ -19476,9 +19448,7 @@ window.FLYLIST_SONGS = [
       "OP",
       "유니슨 스퀘어 가든"
     ],
-    "jpopGroup": "Unison Square Garden",
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    "jpopGroup": "Unison Square Garden"
   },
   {
     "number": "68808",
@@ -19494,9 +19464,7 @@ window.FLYLIST_SONGS = [
       "ED",
       "유니슨 스퀘어 가든"
     ],
-    "jpopGroup": "Unison Square Garden",
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    "jpopGroup": "Unison Square Garden"
   },
   {
     "number": "28765",
@@ -19512,9 +19480,7 @@ window.FLYLIST_SONGS = [
       "OP",
       "유니슨 스퀘어 가든"
     ],
-    "jpopGroup": "Unison Square Garden",
-    "updateType": "new",
-    "updatedAt": "2026-12-21"
+    "jpopGroup": "Unison Square Garden"
   },
   {
     "number": "68914",
@@ -19530,8 +19496,83 @@ window.FLYLIST_SONGS = [
       "OP",
       "유니슨 스퀘어 가든"
     ],
-    "jpopGroup": "Unison Square Garden",
+    "jpopGroup": "Unison Square Garden"
+  },
+  {
+    "number": "90274",
+    "titleKo": "책과 혜성",
+    "titleOriginal": "本と彗星",
+    "artist": "Mrs. GREEN APPLE",
+    "tag": "Mrs. GREEN APPLE",
+    "category": "J-POP",
+    "group": "Mrs. GREEN APPLE",
+    "tagKo": "미세스 그린 애플",
+    "tags": [],
     "updateType": "new",
-    "updatedAt": "2026-12-21"
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "number": "90275",
+    "titleKo": "금시계",
+    "titleOriginal": "金時計",
+    "artist": "TakoyakiKZY(Feat.初音ミク)",
+    "tag": "TakoyakiKZY",
+    "category": "보카로",
+    "group": "TakoyakiKZY",
+    "tagKo": "타코야키KZY",
+    "tags": [
+      "하츠네 미쿠",
+      "타코야키 케이제트와이"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "number": "90276",
+    "titleKo": "BOY MEETS GIRL",
+    "titleOriginal": "BOY MEETS GIRL",
+    "artist": "NCT WISH",
+    "tag": "NCT WISH",
+    "category": "J-POP",
+    "group": "NCT WISH",
+    "tagKo": "엔시티 위시",
+    "tags": [
+      "보이 미츠 걸",
+      "TRF"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "number": "52714",
+    "titleKo": "Hands Up",
+    "titleOriginal": "Hands Up",
+    "artist": "NCT WISH",
+    "tag": "NCT WISH",
+    "category": "J-POP",
+    "group": "NCT WISH",
+    "tagKo": "엔시티 위시",
+    "tags": [
+      "핸즈 업"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "number": "68938",
+    "titleKo": "도화선",
+    "titleOriginal": "導火線",
+    "artist": "Gero×あらき×DECO*27",
+    "tag": "Gero",
+    "category": "J-POP",
+    "group": "Gero",
+    "tagKo": "게로",
+    "tags": [
+      "아라키",
+      "데코니나",
+      "DECO*27"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-22"
   }
 ];
