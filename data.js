@@ -19507,9 +19507,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Mrs. GREEN APPLE",
     "tagKo": "미세스 그린 애플",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-22"
+    "tags": []
   },
   {
     "number": "90275",
@@ -19523,9 +19521,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "하츠네 미쿠",
       "타코야키 케이제트와이"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "number": "90276",
@@ -19539,9 +19535,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "보이 미츠 걸",
       "TRF"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "number": "52714",
@@ -19554,9 +19548,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "엔시티 위시",
     "tags": [
       "핸즈 업"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "number": "68938",
@@ -19571,8 +19563,704 @@ window.FLYLIST_SONGS = [
       "아라키",
       "데코니나",
       "DECO*27"
+    ]
+  },
+  {
+    "number": "68755",
+    "titleKo": "No.1",
+    "titleOriginal": "No.1",
+    "artist": "夏川椎菜(Feat.HoneyWorks)",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "나츠카와 시이나",
+      "넘버원"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68764",
+    "titleKo": "나의 편",
+    "titleOriginal": "ワタシノミカタ",
+    "artist": "夏川椎菜(Feat.HoneyWorks)",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "나츠카와 시이나"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68827",
+    "titleKo": "하트의 주장",
+    "titleOriginal": "ハートの主張",
+    "artist": "CHiCO with HoneyWorks",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "치코"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68833",
+    "titleKo": "찌릿찌릿 러브",
+    "titleOriginal": "ビビっとラブ",
+    "artist": "CHiCO with HoneyWorks,まふまふ",
+    "tag": "HoneyWorks",
+    "category": "애니메이션",
+    "group": "이과가 사랑에 빠졌기에 증명해 보았다",
+    "tagKo": "허니웍스",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "치코",
+      "마후마후",
+      "비빗토 러브"
+    ],
+    "jpopGroup": "HoneyWorks",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "27705",
+    "titleKo": "사랑의 시나리오",
+    "titleOriginal": "アイのシナリオ",
+    "artist": "CHiCO with HoneyWorks",
+    "tag": "HoneyWorks",
+    "category": "애니메이션",
+    "group": "괴도 키드 1412",
+    "tagKo": "허니웍스",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "치코",
+      "매직 카이토"
+    ],
+    "jpopGroup": "HoneyWorks",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "27767",
+    "titleKo": "프라이드 혁명",
+    "titleOriginal": "プライド革命",
+    "artist": "CHiCO with HoneyWorks",
+    "tag": "HoneyWorks",
+    "category": "애니메이션",
+    "group": "은혼",
+    "tagKo": "허니웍스",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "치코"
+    ],
+    "jpopGroup": "HoneyWorks",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "28352",
+    "titleKo": "세계는 사랑에 빠져 있어",
+    "titleOriginal": "世界は恋に落ちている",
+    "artist": "CHiCO with HoneyWorks",
+    "tag": "HoneyWorks",
+    "category": "애니메이션",
+    "group": "아오하라이드",
+    "tagKo": "허니웍스",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "치코",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "HoneyWorks",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "28912",
+    "titleKo": "빛의 증명론",
+    "titleOriginal": "ヒカリ証明論",
+    "artist": "CHiCO with HoneyWorks",
+    "tag": "HoneyWorks",
+    "category": "애니메이션",
+    "group": "은혼",
+    "tagKo": "허니웍스",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "치코",
+      "은빛 영혼편"
+    ],
+    "jpopGroup": "HoneyWorks",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "28708",
+    "titleKo": "오늘도 벚꽃이 흩날리는 새벽에",
+    "titleOriginal": "今日もサクラ舞う暁に",
+    "artist": "CHiCO with HoneyWorks",
+    "tag": "HoneyWorks",
+    "category": "애니메이션",
+    "group": "은혼",
+    "tagKo": "허니웍스",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "치코"
+    ],
+    "jpopGroup": "HoneyWorks",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "28862",
+    "titleKo": "울프",
+    "titleOriginal": "ウルフ",
+    "artist": "CHiCO with HoneyWorks",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "치코",
+      "60시리즈 이상"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68813",
+    "titleKo": "비밀의 연심",
+    "titleOriginal": "ヒミツ恋ゴコロ",
+    "artist": "CHiCO with HoneyWorks",
+    "tag": "HoneyWorks",
+    "category": "애니메이션",
+    "group": "여친, 빌리겠습니다",
+    "tagKo": "허니웍스",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "치코"
+    ],
+    "jpopGroup": "HoneyWorks",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "27894",
+    "titleKo": "사랑빛으로 피어나라",
+    "titleOriginal": "恋色に咲け",
+    "artist": "CHiCO with HoneyWorks",
+    "tag": "HoneyWorks",
+    "category": "애니메이션",
+    "group": "예전부터 계속 좋아했어.",
+    "tagKo": "허니웍스",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "치코",
+      "고백실행위원회"
+    ],
+    "jpopGroup": "HoneyWorks",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68335",
+    "titleKo": "미스터 달링",
+    "titleOriginal": "ミスター・ダーリン",
+    "artist": "CHiCO with HoneyWorks meets 中川翔子",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "치코",
+      "나카가와 쇼코"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68930",
+    "titleKo": "Alive",
+    "titleOriginal": "Alive",
+    "artist": "Full Throttle4(Feat.HoneyWorks)",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "풀 스로틀 포",
+      "FT4"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68367",
+    "titleKo": "외로움쟁이",
+    "titleOriginal": "さみしがりや",
+    "artist": "HoneyWorks(Feat.江口拓也,島﨑信長)",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "에구치 타쿠야",
+      "시마자키 노부나가"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68682",
+    "titleKo": "선향불꽃",
+    "titleOriginal": "線香花火",
+    "artist": "HoneyWorks(Feat.木村良平)",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "키무라 료헤이"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68308",
+    "titleKo": "히로인이라는 자!",
+    "titleOriginal": "ヒロインたるもの！",
+    "artist": "HoneyWorks(Feat.水瀬いのり)",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "미나세 이노리"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68528",
+    "titleKo": "약혼전쟁",
+    "titleOriginal": "婚約戦争",
+    "artist": "HoneyWorks(Feat.神谷浩史,梶裕貴,鈴村健一)",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "카미야 히로시",
+      "카지 유우키",
+      "스즈무라 켄이치"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68245",
+    "titleKo": "나의 천사",
+    "titleOriginal": "ワタシノテンシ",
+    "artist": "HoneyWorks(Feat.雨宮天)",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "아마미야 소라"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68345",
+    "titleKo": "수요일의 약속 -another story-",
+    "titleOriginal": "水曜日の約束-another story-",
+    "artist": "HoneyWorks(Feat.雨宮天)",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "아마미야 소라"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68315",
+    "titleKo": "시스×러브",
+    "titleOriginal": "シス×ラブ",
+    "artist": "HoneyWorks(Feat.雨宮天,夏川椎菜)",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "허니웍스 프리미엄 라이브",
+      "게임 OST",
+      "아마미야 소라",
+      "나츠카와 시이나"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "28837",
+    "titleKo": "선배.",
+    "titleOriginal": "センパイ。",
+    "artist": "HoneyWorks meets TrySail",
+    "tag": "HoneyWorks",
+    "category": "애니메이션",
+    "group": "좋아하게 되는 그 순간을.",
+    "tagKo": "허니웍스",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "고백실행위원회",
+      "트라이세일"
+    ],
+    "jpopGroup": "HoneyWorks",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68773",
+    "titleKo": "도쿄 서니 파티",
+    "titleOriginal": "東京サニーパーティー",
+    "artist": "HoneyWorks(Feat.涼海ひより,服部樹里,中村千鶴)",
+    "tag": "HoneyWorks",
+    "category": "애니메이션",
+    "group": "히로인이라는 자!",
+    "tagKo": "허니웍스",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "미움받는 히로인과 비밀스러운 일"
+    ],
+    "jpopGroup": "HoneyWorks",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68645",
+    "titleKo": "렌즈 너머의 풍경",
+    "titleOriginal": "レンズ越しの景色",
+    "artist": "HoneyWorks(Feat.松岡禎丞)",
+    "tag": "HoneyWorks",
+    "category": "J-POP",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "마츠오카 요시츠구"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "68558",
+    "titleKo": "무작정",
+    "titleOriginal": "我武者羅",
+    "artist": "CHiCO with HoneyWorks",
+    "tag": "HoneyWorks",
+    "category": "애니메이션",
+    "group": "NARUTO 시리즈",
+    "tagKo": "허니웍스",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "치코",
+      "보루토",
+      "BORUTO"
+    ],
+    "jpopGroup": "HoneyWorks",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "26627",
+    "titleKo": "ALONES",
+    "titleOriginal": "ALONES",
+    "artist": "Aqua Timez",
+    "tag": "Aqua Timez",
+    "category": "애니메이션",
+    "group": "블리치",
+    "tagKo": "아쿠아 타임즈",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "BLEACH",
+      "얼론즈"
+    ],
+    "jpopGroup": "Aqua Timez",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "26864",
+    "titleKo": "Velonica",
+    "titleOriginal": "Velonica",
+    "artist": "Aqua Timez",
+    "tag": "Aqua Timez",
+    "category": "애니메이션",
+    "group": "블리치",
+    "tagKo": "아쿠아 타임즈",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "BLEACH",
+      "벨로니카"
+    ],
+    "jpopGroup": "Aqua Timez",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "26337",
+    "titleKo": "천의 밤을 넘어서",
+    "titleOriginal": "千の夜をこえて",
+    "artist": "Aqua Timez",
+    "tag": "Aqua Timez",
+    "category": "애니메이션",
+    "group": "블리치",
+    "tagKo": "아쿠아 타임즈",
+    "tags": [
+      "애니메이션",
+      "OST",
+      "BLEACH"
+    ],
+    "jpopGroup": "Aqua Timez",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "27644",
+    "titleKo": "한밤중의 오케스트라",
+    "titleOriginal": "真夜中のオーケストラ",
+    "artist": "Aqua Timez",
+    "tag": "Aqua Timez",
+    "category": "애니메이션",
+    "group": "NARUTO 시리즈",
+    "tagKo": "아쿠아 타임즈",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "나루토 질풍전"
+    ],
+    "jpopGroup": "Aqua Timez",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "28465",
+    "titleKo": "결의의 아침에",
+    "titleOriginal": "決意の朝に",
+    "artist": "Aqua Timez",
+    "tag": "Aqua Timez",
+    "category": "애니메이션",
+    "group": "브레이브 스토리",
+    "tagKo": "아쿠아 타임즈",
+    "tags": [
+      "애니메이션",
+      "OST",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "Aqua Timez",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "28601",
+    "titleKo": "에덴",
+    "titleOriginal": "エデン",
+    "artist": "Aqua Timez",
+    "tag": "Aqua Timez",
+    "category": "애니메이션",
+    "group": "마기",
+    "tagKo": "아쿠아 타임즈",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "Aqua Timez",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "26696",
+    "titleKo": "작은 손바닥",
+    "titleOriginal": "小さな掌",
+    "artist": "Aqua Timez",
+    "tag": "Aqua Timez",
+    "category": "J-POP",
+    "group": "Aqua Timez",
+    "tagKo": "아쿠아 타임즈",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "26520",
+    "titleKo": "책갈피",
+    "titleOriginal": "しおり",
+    "artist": "Aqua Timez",
+    "tag": "Aqua Timez",
+    "category": "J-POP",
+    "group": "Aqua Timez",
+    "tagKo": "아쿠아 타임즈",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "27679",
+    "titleKo": "살아가",
+    "titleOriginal": "生きて",
+    "artist": "Aqua Timez",
+    "tag": "Aqua Timez",
+    "category": "J-POP",
+    "group": "Aqua Timez",
+    "tagKo": "아쿠아 타임즈",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "26817",
+    "titleKo": "여름의 조각",
+    "titleOriginal": "夏のかけら",
+    "artist": "Aqua Timez",
+    "tag": "Aqua Timez",
+    "category": "J-POP",
+    "group": "Aqua Timez",
+    "tagKo": "아쿠아 타임즈",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "27615",
+    "titleKo": "소라닌",
+    "titleOriginal": "ソラニン",
+    "artist": "ASIAN KUNG-FU GENERATION",
+    "tag": "ASIAN KUNG-FU GENERATION",
+    "category": "J-POP",
+    "group": "ASIAN KUNG-FU GENERATION",
+    "tagKo": "아시안 쿵푸 제너레이션",
+    "tags": [
+      "아지캉",
+      "영화 OST"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "25804",
+    "titleKo": "아득한 저편",
+    "titleOriginal": "遥か彼方",
+    "artist": "ASIAN KUNG-FU GENERATION",
+    "tag": "ASIAN KUNG-FU GENERATION",
+    "category": "애니메이션",
+    "group": "NARUTO 시리즈",
+    "tagKo": "아시안 쿵푸 제너레이션",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "아지캉",
+      "나루토"
+    ],
+    "jpopGroup": "ASIAN KUNG-FU GENERATION",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "28167",
+    "titleKo": "애프터 다크",
+    "titleOriginal": "アフターダーク",
+    "artist": "ASIAN KUNG-FU GENERATION",
+    "tag": "ASIAN KUNG-FU GENERATION",
+    "category": "애니메이션",
+    "group": "블리치",
+    "tagKo": "아시안 쿵푸 제너레이션",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "아지캉",
+      "BLEACH",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "ASIAN KUNG-FU GENERATION",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "25882",
+    "titleKo": "너의 거리까지",
+    "titleOriginal": "君の街まで",
+    "artist": "ASIAN KUNG-FU GENERATION",
+    "tag": "ASIAN KUNG-FU GENERATION",
+    "category": "J-POP",
+    "group": "ASIAN KUNG-FU GENERATION",
+    "tagKo": "아시안 쿵푸 제너레이션",
+    "tags": [
+      "아지캉"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "52885",
+    "titleKo": "그럼, 또 내일",
+    "titleOriginal": "それでは、また明日",
+    "artist": "ASIAN KUNG-FU GENERATION",
+    "tag": "ASIAN KUNG-FU GENERATION",
+    "category": "애니메이션",
+    "group": "NARUTO 시리즈",
+    "tagKo": "아시안 쿵푸 제너레이션",
+    "tags": [
+      "애니메이션",
+      "OST",
+      "아지캉",
+      "나루토",
+      "로드 투 닌자"
+    ],
+    "jpopGroup": "ASIAN KUNG-FU GENERATION",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "number": "52435",
+    "titleKo": "블러드 서큘레이터",
+    "titleOriginal": "ブラッド サーキュレーター",
+    "artist": "ASIAN KUNG-FU GENERATION",
+    "tag": "ASIAN KUNG-FU GENERATION",
+    "category": "애니메이션",
+    "group": "NARUTO 시리즈",
+    "tagKo": "아시안 쿵푸 제너레이션",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "아지캉",
+      "나루토 질풍전"
+    ],
+    "jpopGroup": "ASIAN KUNG-FU GENERATION",
+    "updateType": "new",
+    "updatedAt": "2026-12-23"
   }
 ];
