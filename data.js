@@ -19577,9 +19577,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "나츠카와 시이나",
       "넘버원"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68764",
@@ -19592,9 +19590,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "허니웍스",
     "tags": [
       "나츠카와 시이나"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68827",
@@ -19607,9 +19603,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "허니웍스",
     "tags": [
       "치코"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68833",
@@ -19627,9 +19621,7 @@ window.FLYLIST_SONGS = [
       "마후마후",
       "비빗토 러브"
     ],
-    "jpopGroup": "HoneyWorks",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "HoneyWorks"
   },
   {
     "number": "27705",
@@ -19646,9 +19638,7 @@ window.FLYLIST_SONGS = [
       "치코",
       "매직 카이토"
     ],
-    "jpopGroup": "HoneyWorks",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "HoneyWorks"
   },
   {
     "number": "27767",
@@ -19664,9 +19654,7 @@ window.FLYLIST_SONGS = [
       "OP",
       "치코"
     ],
-    "jpopGroup": "HoneyWorks",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "HoneyWorks"
   },
   {
     "number": "28352",
@@ -19683,9 +19671,7 @@ window.FLYLIST_SONGS = [
       "치코",
       "60시리즈 이상"
     ],
-    "jpopGroup": "HoneyWorks",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "HoneyWorks"
   },
   {
     "number": "28912",
@@ -19702,9 +19688,7 @@ window.FLYLIST_SONGS = [
       "치코",
       "은빛 영혼편"
     ],
-    "jpopGroup": "HoneyWorks",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "HoneyWorks"
   },
   {
     "number": "28708",
@@ -19720,9 +19704,7 @@ window.FLYLIST_SONGS = [
       "OP",
       "치코"
     ],
-    "jpopGroup": "HoneyWorks",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "HoneyWorks"
   },
   {
     "number": "28862",
@@ -19736,9 +19718,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "치코",
       "60시리즈 이상"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68813",
@@ -19754,9 +19734,7 @@ window.FLYLIST_SONGS = [
       "OP",
       "치코"
     ],
-    "jpopGroup": "HoneyWorks",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "HoneyWorks"
   },
   {
     "number": "27894",
@@ -19773,9 +19751,7 @@ window.FLYLIST_SONGS = [
       "치코",
       "고백실행위원회"
     ],
-    "jpopGroup": "HoneyWorks",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "HoneyWorks"
   },
   {
     "number": "68335",
@@ -19789,9 +19765,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "치코",
       "나카가와 쇼코"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68930",
@@ -19805,9 +19779,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "풀 스로틀 포",
       "FT4"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68367",
@@ -19821,9 +19793,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "에구치 타쿠야",
       "시마자키 노부나가"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68682",
@@ -19836,9 +19806,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "허니웍스",
     "tags": [
       "키무라 료헤이"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68308",
@@ -19851,9 +19819,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "허니웍스",
     "tags": [
       "미나세 이노리"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68528",
@@ -19868,9 +19834,7 @@ window.FLYLIST_SONGS = [
       "카미야 히로시",
       "카지 유우키",
       "스즈무라 켄이치"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68245",
@@ -19883,9 +19847,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "허니웍스",
     "tags": [
       "아마미야 소라"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68345",
@@ -19898,9 +19860,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "허니웍스",
     "tags": [
       "아마미야 소라"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68315",
@@ -19916,9 +19876,7 @@ window.FLYLIST_SONGS = [
       "게임 OST",
       "아마미야 소라",
       "나츠카와 시이나"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "28837",
@@ -19935,9 +19893,7 @@ window.FLYLIST_SONGS = [
       "고백실행위원회",
       "트라이세일"
     ],
-    "jpopGroup": "HoneyWorks",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "HoneyWorks"
   },
   {
     "number": "68773",
@@ -19953,9 +19909,7 @@ window.FLYLIST_SONGS = [
       "ED",
       "미움받는 히로인과 비밀스러운 일"
     ],
-    "jpopGroup": "HoneyWorks",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "HoneyWorks"
   },
   {
     "number": "68645",
@@ -19968,9 +19922,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "허니웍스",
     "tags": [
       "마츠오카 요시츠구"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "68558",
@@ -19988,9 +19940,7 @@ window.FLYLIST_SONGS = [
       "보루토",
       "BORUTO"
     ],
-    "jpopGroup": "HoneyWorks",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "HoneyWorks"
   },
   {
     "number": "26627",
@@ -20007,9 +19957,7 @@ window.FLYLIST_SONGS = [
       "BLEACH",
       "얼론즈"
     ],
-    "jpopGroup": "Aqua Timez",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "Aqua Timez"
   },
   {
     "number": "26864",
@@ -20026,9 +19974,7 @@ window.FLYLIST_SONGS = [
       "BLEACH",
       "벨로니카"
     ],
-    "jpopGroup": "Aqua Timez",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "Aqua Timez"
   },
   {
     "number": "26337",
@@ -20044,9 +19990,7 @@ window.FLYLIST_SONGS = [
       "OST",
       "BLEACH"
     ],
-    "jpopGroup": "Aqua Timez",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "Aqua Timez"
   },
   {
     "number": "27644",
@@ -20062,9 +20006,7 @@ window.FLYLIST_SONGS = [
       "ED",
       "나루토 질풍전"
     ],
-    "jpopGroup": "Aqua Timez",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "Aqua Timez"
   },
   {
     "number": "28465",
@@ -20080,9 +20022,7 @@ window.FLYLIST_SONGS = [
       "OST",
       "60시리즈 이상"
     ],
-    "jpopGroup": "Aqua Timez",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "Aqua Timez"
   },
   {
     "number": "28601",
@@ -20098,9 +20038,7 @@ window.FLYLIST_SONGS = [
       "ED",
       "60시리즈 이상"
     ],
-    "jpopGroup": "Aqua Timez",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "Aqua Timez"
   },
   {
     "number": "26696",
@@ -20111,9 +20049,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Aqua Timez",
     "tagKo": "아쿠아 타임즈",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "tags": []
   },
   {
     "number": "26520",
@@ -20124,9 +20060,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Aqua Timez",
     "tagKo": "아쿠아 타임즈",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "tags": []
   },
   {
     "number": "27679",
@@ -20137,9 +20071,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Aqua Timez",
     "tagKo": "아쿠아 타임즈",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "tags": []
   },
   {
     "number": "26817",
@@ -20150,9 +20082,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "Aqua Timez",
     "tagKo": "아쿠아 타임즈",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "tags": []
   },
   {
     "number": "27615",
@@ -20166,9 +20096,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "아지캉",
       "영화 OST"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "25804",
@@ -20185,9 +20113,7 @@ window.FLYLIST_SONGS = [
       "아지캉",
       "나루토"
     ],
-    "jpopGroup": "ASIAN KUNG-FU GENERATION",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "ASIAN KUNG-FU GENERATION"
   },
   {
     "number": "28167",
@@ -20205,9 +20131,7 @@ window.FLYLIST_SONGS = [
       "BLEACH",
       "60시리즈 이상"
     ],
-    "jpopGroup": "ASIAN KUNG-FU GENERATION",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "ASIAN KUNG-FU GENERATION"
   },
   {
     "number": "25882",
@@ -20220,9 +20144,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "아시안 쿵푸 제너레이션",
     "tags": [
       "아지캉"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    ]
   },
   {
     "number": "52885",
@@ -20240,9 +20162,7 @@ window.FLYLIST_SONGS = [
       "나루토",
       "로드 투 닌자"
     ],
-    "jpopGroup": "ASIAN KUNG-FU GENERATION",
-    "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "jpopGroup": "ASIAN KUNG-FU GENERATION"
   },
   {
     "number": "52435",
@@ -20259,8 +20179,177 @@ window.FLYLIST_SONGS = [
       "아지캉",
       "나루토 질풍전"
     ],
-    "jpopGroup": "ASIAN KUNG-FU GENERATION",
+    "jpopGroup": "ASIAN KUNG-FU GENERATION"
+  },
+  {
+    "number": "90249",
+    "titleKo": "괴도",
+    "titleOriginal": "怪盗",
+    "artist": "back number",
+    "tag": "back number",
+    "category": "J-POP",
+    "group": "back number",
+    "tagKo": "백 넘버",
+    "tags": [
+      "드라마 OST",
+      "사랑은 Deep하게",
+      "恋はDeepに"
+    ],
     "updateType": "new",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "number": "90283",
+    "titleKo": "사랑의 앞으로 나란히",
+    "titleOriginal": "恋の前ならえ",
+    "artist": "Official髭男dism",
+    "tag": "Official髭男dism",
+    "category": "J-POP",
+    "group": "Official髭男dism",
+    "tagKo": "오피셜히게단디즘",
+    "tags": [
+      "CM송",
+      "삿포로 대학"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "number": "90285",
+    "titleKo": "크리스마스 이브",
+    "titleOriginal": "クリスマスイブ",
+    "artist": "優里",
+    "tag": "優里",
+    "category": "J-POP",
+    "group": "優里",
+    "tagKo": "유우리",
+    "tags": [
+      "Christmas Eve"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "number": "68843",
+    "titleKo": "역전극",
+    "titleOriginal": "逆転劇",
+    "artist": "月詠み",
+    "tag": "月詠み",
+    "category": "애니메이션",
+    "group": "이세계에서 치트 능력을 손에 넣은 나는, 현실 세계에서도 무쌍한다",
+    "tagKo": "츠쿠요미",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "유리이 카논",
+      "이세레베"
+    ],
+    "jpopGroup": "月詠み",
+    "updateType": "new",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "number": "68897",
+    "titleKo": "구세주",
+    "titleOriginal": "救世主",
+    "artist": "月詠み",
+    "tag": "月詠み",
+    "category": "애니메이션",
+    "group": "비극의 원흉이 되는 최강악역 최종보스 여왕은 국민을 위해 헌신합니다",
+    "tagKo": "츠쿠요미",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "유리이 카논",
+      "라스보스 여왕"
+    ],
+    "jpopGroup": "月詠み",
+    "updateType": "new",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "number": "68539",
+    "titleKo": "역시 비는 내리네",
+    "titleOriginal": "やっぱり雨は降るんだね",
+    "artist": "ツユ",
+    "tag": "ツユ",
+    "category": "J-POP",
+    "group": "ツユ",
+    "tagKo": "츠유",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "number": "68816",
+    "titleKo": "언더 키즈",
+    "titleOriginal": "アンダーキッズ",
+    "artist": "ツユ",
+    "tag": "ツユ",
+    "category": "J-POP",
+    "group": "ツユ",
+    "tagKo": "츠유",
+    "tags": [
+      "Under Kids"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "number": "68541",
+    "titleKo": "비교당하는 아이",
+    "titleOriginal": "くらべられっ子",
+    "artist": "ツユ",
+    "tag": "ツユ",
+    "category": "J-POP",
+    "group": "ツユ",
+    "tagKo": "츠유",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "number": "68811",
+    "titleKo": "상처받아도, 사랑해.",
+    "titleOriginal": "傷つけど、愛してる。",
+    "artist": "ツユ",
+    "tag": "ツユ",
+    "category": "애니메이션",
+    "group": "도쿄 리벤저스",
+    "tagKo": "츠유",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "성야결전편"
+    ],
+    "jpopGroup": "ツユ",
+    "updateType": "new",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "number": "68743",
+    "titleKo": "언젠가 어른이 될 수 있으면 좋겠네.",
+    "titleOriginal": "いつかオトナになれるといいね。",
+    "artist": "ツユ",
+    "tag": "ツユ",
+    "category": "J-POP",
+    "group": "ツユ",
+    "tagKo": "츠유",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "number": "68765",
+    "titleKo": "비가 올 듯한 날씨",
+    "titleOriginal": "雨模様",
+    "artist": "ツユ",
+    "tag": "ツユ",
+    "category": "J-POP",
+    "group": "ツユ",
+    "tagKo": "츠유",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-24"
   }
 ];
