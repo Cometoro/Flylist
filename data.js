@@ -20194,9 +20194,7 @@ window.FLYLIST_SONGS = [
       "드라마 OST",
       "사랑은 Deep하게",
       "恋はDeepに"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-24"
+    ]
   },
   {
     "number": "90283",
@@ -20210,9 +20208,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "CM송",
       "삿포로 대학"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-24"
+    ]
   },
   {
     "number": "90285",
@@ -20225,9 +20221,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "유우리",
     "tags": [
       "Christmas Eve"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-24"
+    ]
   },
   {
     "number": "68843",
@@ -20244,9 +20238,7 @@ window.FLYLIST_SONGS = [
       "유리이 카논",
       "이세레베"
     ],
-    "jpopGroup": "月詠み",
-    "updateType": "new",
-    "updatedAt": "2026-12-24"
+    "jpopGroup": "月詠み"
   },
   {
     "number": "68897",
@@ -20263,9 +20255,7 @@ window.FLYLIST_SONGS = [
       "유리이 카논",
       "라스보스 여왕"
     ],
-    "jpopGroup": "月詠み",
-    "updateType": "new",
-    "updatedAt": "2026-12-24"
+    "jpopGroup": "月詠み"
   },
   {
     "number": "68539",
@@ -20276,9 +20266,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "ツユ",
     "tagKo": "츠유",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-24"
+    "tags": []
   },
   {
     "number": "68816",
@@ -20291,9 +20279,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "츠유",
     "tags": [
       "Under Kids"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-24"
+    ]
   },
   {
     "number": "68541",
@@ -20304,9 +20290,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "ツユ",
     "tagKo": "츠유",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-24"
+    "tags": []
   },
   {
     "number": "68811",
@@ -20322,9 +20306,7 @@ window.FLYLIST_SONGS = [
       "ED",
       "성야결전편"
     ],
-    "jpopGroup": "ツユ",
-    "updateType": "new",
-    "updatedAt": "2026-12-24"
+    "jpopGroup": "ツユ"
   },
   {
     "number": "68743",
@@ -20335,9 +20317,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "ツユ",
     "tagKo": "츠유",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-24"
+    "tags": []
   },
   {
     "number": "68765",
@@ -20348,8 +20328,104 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "ツユ",
     "tagKo": "츠유",
-    "tags": [],
+    "tags": []
+  },
+  {
+    "number": "81440",
+    "titleKo": "없는계절",
+    "titleOriginal": "없는계절",
+    "artist": "그냥노창(Feat.아이네,씨잼,윤훼이)",
+    "tag": "그냥노창(Feat.아이네,씨잼,윤훼이)",
+    "category": "버츄얼 아티스트",
+    "group": "왁타버스",
+    "tags": [
+      "아이네",
+      "이세계아이돌",
+      "피처링"
+    ],
     "updateType": "new",
-    "updatedAt": "2026-12-24"
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "number": "26265",
+    "titleKo": "독점",
+    "titleOriginal": "ヒトリジメ",
+    "artist": "GUMI",
+    "tag": "GUMI",
+    "category": "애니메이션",
+    "group": "카드캡터 사쿠라",
+    "tagKo": "구미",
+    "tags": [
+      "애니메이션",
+      "삽입곡",
+      "카드캡터 체리",
+      "히나타 메구미",
+      "독차지"
+    ],
+    "jpopGroup": "GUMI",
+    "updateType": "new",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "number": "68469",
+    "titleKo": "MOTTAI",
+    "titleOriginal": "MOTTAI",
+    "artist": "P丸様。",
+    "tag": "真島ゆろ",
+    "category": "보카로",
+    "group": "真島ゆろ",
+    "tagKo": "마지마 유로",
+    "tags": [
+      "피마루사마",
+      "CM송",
+      "못타이"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "number": "68735",
+    "titleKo": "나이바이탈리티",
+    "titleOriginal": "ないばいたりてぃ",
+    "artist": "P丸様。",
+    "tag": "真島ゆろ",
+    "category": "보카로",
+    "group": "真島ゆろ",
+    "tagKo": "마지마 유로",
+    "tags": [
+      "피마루사마"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "number": "68744",
+    "titleKo": "소녀는 사이코패스",
+    "titleOriginal": "乙女はサイコパス",
+    "artist": "P丸様。",
+    "tag": "P丸様。",
+    "category": "J-POP",
+    "group": "P丸様。",
+    "tagKo": "피마루사마",
+    "tags": [
+      "코레사와"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "number": "68794",
+    "titleKo": "연애편차치 상승 중!",
+    "titleOriginal": "恋愛偏差値上昇中！",
+    "artist": "P丸様。",
+    "tag": "HoneyWorks",
+    "category": "보카로",
+    "group": "HoneyWorks",
+    "tagKo": "허니웍스",
+    "tags": [
+      "피마루사마"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-25"
   }
 ];
