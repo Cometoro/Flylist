@@ -20342,9 +20342,7 @@ window.FLYLIST_SONGS = [
       "아이네",
       "이세계아이돌",
       "피처링"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-25"
+    ]
   },
   {
     "number": "26265",
@@ -20362,9 +20360,7 @@ window.FLYLIST_SONGS = [
       "히나타 메구미",
       "독차지"
     ],
-    "jpopGroup": "GUMI",
-    "updateType": "new",
-    "updatedAt": "2026-12-25"
+    "jpopGroup": "GUMI"
   },
   {
     "number": "68469",
@@ -20379,9 +20375,7 @@ window.FLYLIST_SONGS = [
       "피마루사마",
       "CM송",
       "못타이"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-25"
+    ]
   },
   {
     "number": "68735",
@@ -20394,9 +20388,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "마지마 유로",
     "tags": [
       "피마루사마"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-25"
+    ]
   },
   {
     "number": "68744",
@@ -20409,9 +20401,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "피마루사마",
     "tags": [
       "코레사와"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-25"
+    ]
   },
   {
     "number": "68794",
@@ -20424,8 +20414,280 @@ window.FLYLIST_SONGS = [
     "tagKo": "허니웍스",
     "tags": [
       "피마루사마"
+    ]
+  },
+  {
+    "number": "71864",
+    "titleKo": "ABC",
+    "titleOriginal": "ABC",
+    "artist": "하데스(HADES)",
+    "tag": "HADES",
+    "category": "버츄얼 아티스트",
+    "group": "하데스",
+    "tagKo": "하데스",
+    "tags": [
+      "에이비씨"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "70437",
+    "titleKo": "어린 나(Little Me)",
+    "titleOriginal": "어린 나(Little Me)",
+    "artist": "키마",
+    "tag": "KYMA",
+    "category": "버츄얼 아티스트",
+    "group": "하데스",
+    "tagKo": "키마",
+    "tags": [
+      "리틀 미",
+      "HADES"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "68071",
+    "titleKo": "늑대소년 독백",
+    "titleOriginal": "オオカミ少年独白",
+    "artist": "sasakure.UK(Feat.Cana(Sotte Bosse))",
+    "tag": "sasakure.UK",
+    "category": "J-POP",
+    "group": "sasakure.UK",
+    "tagKo": "사사쿠레 유케이",
+    "tags": [
+      "사사쿠레",
+      "카나",
+      "60시리즈 이상"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "28993",
+    "titleKo": "심해의 리틀 크라이",
+    "titleOriginal": "深海のリトルクライ",
+    "artist": "sasakure.UK(Feat.土岐麻子)",
+    "tag": "sasakure.UK",
+    "category": "J-POP",
+    "group": "sasakure.UK",
+    "tagKo": "사사쿠레 유케이",
+    "tags": [
+      "사사쿠레",
+      "토키 아사코"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "26959",
+    "titleKo": "네가 모르는 이야기",
+    "titleOriginal": "君の知らない物語",
+    "artist": "supercell",
+    "tag": "supercell",
+    "category": "애니메이션",
+    "group": "이야기 시리즈",
+    "tagKo": "슈퍼셀",
+    "tags": [
+      "애니메이션",
+      "ryo",
+      "바케모노가타리",
+      "괴물 이야기",
+      "化物語",
+      "ED",
+      "너가 모르는 이야기"
+    ],
+    "jpopGroup": "supercell",
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "28140",
+    "titleKo": "The Bravery",
+    "titleOriginal": "The Bravery",
+    "artist": "supercell",
+    "tag": "supercell",
+    "category": "애니메이션",
+    "group": "마기",
+    "tagKo": "슈퍼셀",
+    "tags": [
+      "애니메이션",
+      "ryo",
+      "ED",
+      "더 브레이버리",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "supercell",
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "28294",
+    "titleKo": "고백",
+    "titleOriginal": "告白",
+    "artist": "supercell",
+    "tag": "supercell",
+    "category": "애니메이션",
+    "group": "길티 크라운",
+    "tagKo": "슈퍼셀",
+    "tags": [
+      "애니메이션",
+      "ryo",
+      "ED",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "supercell",
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "28062",
+    "titleKo": "Great Distance",
+    "titleOriginal": "Great Distance",
+    "artist": "ryo(supercell)(Feat.chelly)",
+    "tag": "supercell",
+    "category": "J-POP",
+    "group": "supercell",
+    "tagKo": "슈퍼셀",
+    "tags": [
+      "ryo",
+      "게임 OST",
+      "브레이블리 세컨드",
+      "OP",
+      "chelly",
+      "그레이트 디스턴스",
+      "60시리즈 이상"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "28333",
+    "titleKo": "박수갈채가합",
+    "titleOriginal": "拍手喝采歌合",
+    "artist": "supercell",
+    "tag": "supercell",
+    "category": "애니메이션",
+    "group": "칼 이야기",
+    "tagKo": "슈퍼셀",
+    "tags": [
+      "애니메이션",
+      "ryo",
+      "카타나가타리",
+      "刀語",
+      "OP",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "supercell",
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "28348",
+    "titleKo": "별이 반짝이는 이런 밤에",
+    "titleOriginal": "星が瞬くこんな夜に",
+    "artist": "supercell",
+    "tag": "supercell",
+    "category": "J-POP",
+    "group": "supercell",
+    "tagKo": "슈퍼셀",
+    "tags": [
+      "ryo",
+      "마법사의 밤",
+      "게임 OST",
+      "ED",
+      "60시리즈 이상"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "27553",
+    "titleKo": "사요나라 메모리즈",
+    "titleOriginal": "さよならメモリーズ",
+    "artist": "supercell",
+    "tag": "supercell",
+    "category": "J-POP",
+    "group": "supercell",
+    "tagKo": "슈퍼셀",
+    "tags": [
+      "ryo"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "27534",
+    "titleKo": "물거품 불꽃",
+    "titleOriginal": "うたかた花火",
+    "artist": "supercell",
+    "tag": "supercell",
+    "category": "애니메이션",
+    "group": "NARUTO 시리즈",
+    "tagKo": "슈퍼셀",
+    "tags": [
+      "애니메이션",
+      "ryo",
+      "나루토 질풍전",
+      "ED",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "supercell",
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "27809",
+    "titleKo": "히어로",
+    "titleOriginal": "ヒーロー",
+    "artist": "supercell",
+    "tag": "supercell",
+    "category": "J-POP",
+    "group": "supercell",
+    "tagKo": "슈퍼셀",
+    "tags": [
+      "ryo"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "28089",
+    "titleKo": "Love & Roll",
+    "titleOriginal": "Love & Roll",
+    "artist": "supercell",
+    "tag": "supercell",
+    "category": "애니메이션",
+    "group": "센코롤",
+    "tagKo": "슈퍼셀",
+    "tags": [
+      "애니메이션",
+      "ryo",
+      "CENCOROLL",
+      "OST",
+      "러브 앤 롤",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "supercell",
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "number": "26381",
+    "titleKo": "Summer Time Love",
+    "titleOriginal": "Summer Time Love",
+    "artist": "m-flo loves 日之内絵美＆Ryohei",
+    "tag": "m-flo",
+    "category": "J-POP",
+    "group": "m-flo",
+    "tagKo": "엠플로",
+    "tags": [
+      "히노우치 에미",
+      "료헤이",
+      "서머 타임 러브"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-26"
   }
 ];
