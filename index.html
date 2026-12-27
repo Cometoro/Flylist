@@ -5,7 +5,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'; manifest-src 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#11151b">
+  <meta name="theme-color" content="#15161d">
   <meta name="description" content="TJ 일본곡을 번호, 제목, 원제, 아티스트로 찾는 개인 노래방 아카이브">
   <link rel="canonical" href="https://cometoro.github.io/Flylist/">
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
@@ -24,13 +24,19 @@
   <meta name="twitter:description" content="TJ 일본곡 검색 아카이브">
   <link rel="stylesheet" href="./styles.css?v=20261214-1">
   <link rel="stylesheet" href="./custom.css?v=20260722-2">
-  <link rel="stylesheet" href="./redesign.css?v=20261214-1">
+  <link rel="stylesheet" href="./redesign.css?v=20261228-ui1">
   <script src="./data.js?v=20261227-1" defer></script>
   <script src="./readings.js?v=20261227-1" defer></script>
-  <script src="./app.js?v=20261214-1" defer></script>
+  <script src="./app.js?v=20261228-ui1" defer></script>
 </head>
 <body id="top" class="redesign">
-  <div id="mainApp">
+  <section class="load-state" id="loadState" role="status">
+    <strong>Flylist</strong>
+    <p>곡 목록을 불러오는 중이에요.</p>
+    <a href="./index.html">다시 불러오기</a>
+    <noscript>곡을 검색하려면 자바스크립트를 켜 주세요.</noscript>
+  </section>
+  <div id="mainApp" hidden>
     <header class="app-header">
       <div class="brand-row">
         <div>
@@ -46,7 +52,8 @@
         <div class="search-field">
           <svg class="search-icon ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           <input id="searchInput" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="곡명, 가수, 번호, 초성, 발음 검색"
-            role="combobox" aria-autocomplete="list" aria-controls="searchSuggestionList" aria-expanded="false">
+            maxlength="200" aria-keyshortcuts="/" role="combobox" aria-autocomplete="list" aria-controls="searchSuggestionList" aria-expanded="false">
+          <kbd aria-hidden="true">/</kbd>
           <div id="searchSuggestions" class="search-suggestions" hidden>
             <div id="searchSuggestionList" class="search-suggestion-list" role="listbox" aria-label="검색 제안"></div>
             <button id="clearRecentSearches" class="recent-clear" type="button" hidden>최근 검색어 전체 삭제</button>
@@ -55,15 +62,15 @@
         <button id="clearSearch" class="icon-button" type="button" aria-label="검색어 지우기" title="검색어 지우기"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 6-12 12M6 6l12 12"/></svg></button>
       </form>
 
-      <div id="stats" class="stats" aria-label="곡 수"></div>
+      <div id="stats" class="stats"></div>
     </header>
-    <div class="library-shell">
+    <div class="library-shell" role="main">
     <nav id="categoryTabs" class="tabs" aria-label="카테고리" role="tablist"></nav>
-    <main id="mainView">
+    <div id="mainView" role="tabpanel" aria-labelledby="categoryTabs">
       <div class="toolbar">
-        <div id="resultSummary" class="result-summary"></div>
+        <div id="resultSummary" class="result-summary" role="status" aria-atomic="true"></div>
         <div class="toolbar-actions">
-          <button class="index-button" type="button" data-open-index aria-label="빠른 이동 열기"><span class="index-button-icon" aria-hidden="true">⚡︎</span><span class="index-button-label">빠른 이동</span></button>
+          <button class="index-button" type="button" data-open-index aria-haspopup="dialog" aria-controls="indexDrawer" aria-label="빠른 이동 열기"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h2m4 0h10M4 12h2m4 0h10M4 18h2m4 0h10"/></svg><span class="index-button-label">빠른 이동</span></button>
           <label class="select-wrap">
             <span class="visually-hidden">정렬</span>
             <select id="sortSelect"></select>
@@ -74,36 +81,35 @@
       <section id="updateSummary" class="update-summary" hidden></section>
       <nav class="pagination" data-pagination="main" aria-label="곡 목록 페이지" hidden></nav>
       <div class="content-layout">
-        <section id="songList" class="song-list" aria-live="polite"></section>
+        <section id="songList" class="song-list"></section>
       </div>
       <nav class="pagination pagination-bottom" data-pagination="main" aria-label="곡 목록 페이지 하단" hidden></nav>
       <p id="emptyState" class="empty-state" hidden>검색 결과가 없습니다.</p>
-    </main>
+    </div>
     <aside id="mascotGuide" class="mascot-guide" aria-label="Heki">
       <img src="./assets/heki-guide.webp" width="320" height="320" alt="곡 목록을 안내하는 Heki">
       <p>어떤 곡을 부를까?</p>
     </aside>
-    <aside id="songDetails" class="song-details" aria-label="선택한 곡 정보" hidden></aside>
     </div>
   </div>
 
-  <section id="favoritesView" class="favorites-view" hidden>
-    <header class="favorites-header">
+  <div id="favoritesView" class="favorites-view" role="main" hidden>
+    <div class="favorites-header">
       <div class="favorites-header-inner">
         <button id="favoritesBack" class="back-button" type="button" aria-label="Flylist로 돌아가기">←</button>
         <div>
-          <h2>즐겨찾기</h2>
+          <h1>즐겨찾기</h1>
           <p>빠른 예약 목록</p>
         </div>
         <span class="favorites-mark" aria-hidden="true">♥</span>
       </div>
-    </header>
+    </div>
 
     <div class="favorites-inner">
       <div class="favorite-command-row">
         <form id="favoriteSearchForm" class="favorite-search" role="search">
           <svg class="ui-icon favorite-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="favoriteSearchInput" type="search" aria-label="즐겨찾기 검색" placeholder="즐겨찾기 검색" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+          <input id="favoriteSearchInput" maxlength="200" type="search" aria-label="즐겨찾기 검색" placeholder="즐겨찾기 검색" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
           <button id="clearFavoriteSearch" class="favorite-search-clear" type="button" aria-label="즐겨찾기 검색어 지우기" title="검색어 지우기" hidden><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 6-12 12M6 6l12 12"/></svg></button>
         </form>
         <div id="favoriteModeControl" class="favorite-mode-control" role="group" aria-label="즐겨찾기 보기 방식">
@@ -113,7 +119,7 @@
       </div>
       <nav id="favoriteCategoryTabs" class="favorite-tabs" aria-label="즐겨찾기 카테고리" role="tablist"></nav>
       <div class="favorite-toolbar">
-        <div id="favoriteResultSummary" class="result-summary"></div>
+        <div id="favoriteResultSummary" class="result-summary" role="status" aria-atomic="true"></div>
         <div class="favorite-toolbar-actions">
           <details class="favorite-manage">
             <summary aria-label="즐겨찾기 관리" title="즐겨찾기 관리"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-2.83 2.83-.06-.06a1.7 1.7 0 0 0-1.88-.34 1.7 1.7 0 0 0-1.03 1.56V21h-4v-.09A1.7 1.7 0 0 0 8.94 19.4a1.7 1.7 0 0 0-1.88.34l-.06.06-2.83-2.83.06-.06A1.7 1.7 0 0 0 4.6 15 1.7 1.7 0 0 0 3.09 14H3v-4h.09A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.88L4.2 7.06 7.03 4.2l.06.06A1.7 1.7 0 0 0 8.97 4.6 1.7 1.7 0 0 0 10 3.09V3h4v.09a1.7 1.7 0 0 0 1.03 1.56 1.7 1.7 0 0 0 1.88-.34l.06-.06 2.83 2.83-.06.06A1.7 1.7 0 0 0 19.4 9 1.7 1.7 0 0 0 20.91 10H21v4h-.09A1.7 1.7 0 0 0 19.4 15Z"/></svg></summary>
@@ -123,23 +129,23 @@
             </div>
           </details>
           <input id="importFavoritesFile" type="file" accept="application/json,.json" hidden>
-          <button class="index-button" type="button" data-open-index aria-label="즐겨찾기 빠른 이동 열기"><span class="index-button-icon" aria-hidden="true">⚡︎</span><span class="index-button-label">빠른 이동</span></button>
+          <button class="index-button" type="button" data-open-index aria-haspopup="dialog" aria-controls="indexDrawer" aria-label="즐겨찾기 빠른 이동 열기"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h2m4 0h10M4 12h2m4 0h10M4 18h2m4 0h10"/></svg><span class="index-button-label">빠른 이동</span></button>
         </div>
       </div>
       <nav class="pagination" data-pagination="favorites" aria-label="즐겨찾기 페이지" hidden></nav>
       <div class="content-layout">
-        <section id="favoriteSongList" class="song-list" aria-live="polite"></section>
+        <section id="favoriteSongList" class="song-list" role="tabpanel" aria-labelledby="favoriteCategoryTabs"></section>
       </div>
       <nav class="pagination pagination-bottom" data-pagination="favorites" aria-label="즐겨찾기 페이지 하단" hidden></nav>
-      <p id="favoriteEmptyState" class="empty-state" hidden>즐겨찾기한 곡이 없다요.</p>
+      <p id="favoriteEmptyState" class="empty-state" hidden>아직 담은 곡이 없어요.</p>
     </div>
-  </section>
+  </div>
 
   <div id="indexDrawer" class="index-drawer" hidden>
-    <button class="index-drawer-backdrop" type="button" data-close-index aria-label="목차 닫기"></button>
+    <button class="index-drawer-backdrop" type="button" data-close-index aria-label="목차 닫기" tabindex="-1"></button>
     <section class="index-drawer-panel" role="dialog" aria-modal="true" aria-labelledby="indexDrawerTitle">
       <div class="index-drawer-head">
-        <h2 id="indexDrawerTitle">빠른 이동</h2>
+        <h2 id="indexDrawerTitle">이 페이지에서 빠른 이동</h2>
         <button class="drawer-close" type="button" data-close-index aria-label="목차 닫기">×</button>
       </div>
       <label class="index-drawer-filter-wrap">
@@ -152,13 +158,13 @@
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <nav class="bottom-nav" aria-label="주요 메뉴">
+  <nav class="bottom-nav" hidden aria-label="주요 메뉴">
     <button type="button" id="navHome"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z M9 20v-7h6v7"/></svg><span>홈</span></button>
     <button type="button" id="navSearch"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>검색</span></button>
     <button type="button" id="navFavorites"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg><span>즐겨찾기</span></button>
   </nav>
-  <button class="top-link" type="button" aria-label="맨 위로" title="맨 위로">↑</button>
-  <footer class="site-footer">
+  <button class="top-link" hidden type="button" aria-label="맨 위로" title="맨 위로">↑</button>
+  <footer class="site-footer" hidden>
     <span>DATA VERIFIED</span>
     <time datetime="2026-12-27">2026.12.27</time>
   </footer>
