@@ -20427,9 +20427,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "하데스",
     "tags": [
       "에이비씨"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    ]
   },
   {
     "number": "70437",
@@ -20443,9 +20441,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "리틀 미",
       "HADES"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    ]
   },
   {
     "number": "68071",
@@ -20460,9 +20456,7 @@ window.FLYLIST_SONGS = [
       "사사쿠레",
       "카나",
       "60시리즈 이상"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    ]
   },
   {
     "number": "28993",
@@ -20476,9 +20470,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "사사쿠레",
       "토키 아사코"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    ]
   },
   {
     "number": "26959",
@@ -20498,9 +20490,7 @@ window.FLYLIST_SONGS = [
       "ED",
       "너가 모르는 이야기"
     ],
-    "jpopGroup": "supercell",
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    "jpopGroup": "supercell"
   },
   {
     "number": "28140",
@@ -20518,9 +20508,7 @@ window.FLYLIST_SONGS = [
       "더 브레이버리",
       "60시리즈 이상"
     ],
-    "jpopGroup": "supercell",
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    "jpopGroup": "supercell"
   },
   {
     "number": "28294",
@@ -20537,9 +20525,7 @@ window.FLYLIST_SONGS = [
       "ED",
       "60시리즈 이상"
     ],
-    "jpopGroup": "supercell",
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    "jpopGroup": "supercell"
   },
   {
     "number": "28062",
@@ -20558,9 +20544,7 @@ window.FLYLIST_SONGS = [
       "chelly",
       "그레이트 디스턴스",
       "60시리즈 이상"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    ]
   },
   {
     "number": "28333",
@@ -20579,9 +20563,7 @@ window.FLYLIST_SONGS = [
       "OP",
       "60시리즈 이상"
     ],
-    "jpopGroup": "supercell",
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    "jpopGroup": "supercell"
   },
   {
     "number": "28348",
@@ -20598,9 +20580,7 @@ window.FLYLIST_SONGS = [
       "게임 OST",
       "ED",
       "60시리즈 이상"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    ]
   },
   {
     "number": "27553",
@@ -20613,9 +20593,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "슈퍼셀",
     "tags": [
       "ryo"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    ]
   },
   {
     "number": "27534",
@@ -20633,9 +20611,7 @@ window.FLYLIST_SONGS = [
       "ED",
       "60시리즈 이상"
     ],
-    "jpopGroup": "supercell",
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    "jpopGroup": "supercell"
   },
   {
     "number": "27809",
@@ -20648,9 +20624,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "슈퍼셀",
     "tags": [
       "ryo"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    ]
   },
   {
     "number": "28089",
@@ -20669,9 +20643,7 @@ window.FLYLIST_SONGS = [
       "러브 앤 롤",
       "60시리즈 이상"
     ],
-    "jpopGroup": "supercell",
-    "updateType": "new",
-    "updatedAt": "2026-12-26"
+    "jpopGroup": "supercell"
   },
   {
     "number": "26381",
@@ -20686,8 +20658,942 @@ window.FLYLIST_SONGS = [
       "히노우치 에미",
       "료헤이",
       "서머 타임 러브"
+    ]
+  },
+  {
+    "number": "81947",
+    "titleKo": "바람이 되고 싶었던 아이",
+    "titleOriginal": "바람이 되고 싶었던 아이",
+    "artist": "상록수(Feat.밤푸딩)",
+    "tag": "밤푸딩",
+    "category": "버츄얼 아티스트",
+    "group": "밤푸딩",
+    "tags": [
+      "栗プリン",
+      "쿠리푸린",
+      "상록수",
+      "피처링"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "70776",
+    "titleKo": "INSTALLATION",
+    "titleOriginal": "INSTALLATION",
+    "artist": "상록수(Feat.Uni)",
+    "tag": "상록수",
+    "category": "보카로",
+    "group": "상록수",
+    "tags": [
+      "유니",
+      "UNI",
+      "인스톨레이션"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "25945",
+    "titleKo": "Life Goes On",
+    "titleOriginal": "Life Goes On",
+    "artist": "有坂美香",
+    "tag": "有坂美香",
+    "category": "애니메이션",
+    "group": "기동전사 건담 시리즈",
+    "tagKo": "아리사카 미카",
+    "tags": [
+      "애니메이션",
+      "기동전사 건담 SEED DESTINY",
+      "ED",
+      "라이프 고즈 온"
+    ],
+    "jpopGroup": "有坂美香",
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "25531",
+    "titleKo": "dis-",
+    "titleOriginal": "dis-",
+    "artist": "有坂美香",
+    "tag": "有坂美香",
+    "category": "애니메이션",
+    "group": "무한의 리바이어스",
+    "tagKo": "아리사카 미카",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "디스"
+    ],
+    "jpopGroup": "有坂美香",
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "25939",
+    "titleKo": "월미풍영",
+    "titleOriginal": "月迷風影",
+    "artist": "有坂美香",
+    "tag": "有坂美香",
+    "category": "애니메이션",
+    "group": "십이국기",
+    "tagKo": "아리사카 미카",
+    "tags": [
+      "애니메이션",
+      "ED"
+    ],
+    "jpopGroup": "有坂美香",
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26929",
+    "titleKo": "오늘, 만개한 나의 색",
+    "titleOriginal": "本日、満開ワタシ色",
+    "artist": "桂ヒナギクwith白皇学院生徒会三人娘",
+    "tag": "桂ヒナギク",
+    "category": "애니메이션",
+    "group": "하야테처럼!",
+    "tagKo": "카츠라 히나기쿠",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "백황학원 학생회 삼인방"
+    ],
+    "jpopGroup": "桂ヒナギク",
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "52995",
+    "titleKo": "좋아좋아 성인",
+    "titleOriginal": "スキスキ星人",
+    "artist": "すとぷり",
+    "tag": "すとぷり",
+    "category": "J-POP",
+    "group": "すとぷり",
+    "tagKo": "스토푸리",
+    "tags": [
+      "Strawberry Prince",
+      "게임 OST",
+      "스키스키 성인"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "68587",
+    "titleKo": "청춘 초콜릿",
+    "titleOriginal": "青春チョコレート",
+    "artist": "すとぷり",
+    "tag": "すとぷり",
+    "category": "J-POP",
+    "group": "すとぷり",
+    "tagKo": "스토푸리",
+    "tags": [
+      "Strawberry Prince"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "52964",
+    "titleKo": "참 잘했어요◎",
+    "titleOriginal": "よくできました◎",
+    "artist": "莉犬",
+    "tag": "莉犬",
+    "category": "J-POP",
+    "group": "莉犬",
+    "tagKo": "리이누",
+    "tags": [
+      "스토푸리",
+      "すとぷり"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "68598",
+    "titleKo": "셔터 찬스!",
+    "titleOriginal": "シャッターチャンス!",
+    "artist": "莉犬",
+    "tag": "莉犬",
+    "category": "J-POP",
+    "group": "莉犬",
+    "tagKo": "리이누",
+    "tags": [
+      "스토푸리",
+      "すとぷり"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "68153",
+    "titleKo": "1・2・3",
+    "titleOriginal": "1・2・3",
+    "artist": "After the Rain",
+    "tag": "まふまふ",
+    "category": "애니메이션",
+    "group": "포켓몬스터",
+    "tagKo": "마후마후",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "원 투 쓰리",
+      "소라루",
+      "애프터 더 레인"
+    ],
+    "jpopGroup": "まふまふ",
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28685",
+    "titleKo": "안티 클록와이즈",
+    "titleOriginal": "アンチクロックワイズ",
+    "artist": "After the Rain",
+    "tag": "まふまふ",
+    "category": "애니메이션",
+    "group": "클락워크 플래닛",
+    "tagKo": "마후마후",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "소라루",
+      "애프터 더 레인",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "まふまふ",
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28722",
+    "titleKo": "해독불능",
+    "titleOriginal": "解読不能",
+    "artist": "After the Rain",
+    "tag": "まふまふ",
+    "category": "애니메이션",
+    "group": "아톰 더 비기닝",
+    "tagKo": "마후마후",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "소라루",
+      "애프터 더 레인",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "まふまふ",
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "68222",
+    "titleKo": "절대 착한 아이의 에트세트라",
+    "titleOriginal": "絶対よい子のエトセトラ",
+    "artist": "After the Rain",
+    "tag": "まふまふ",
+    "category": "J-POP",
+    "group": "まふまふ",
+    "tagKo": "마후마후",
+    "tags": [
+      "소라루",
+      "애프터 더 레인"
+    ],
+    "jpopGroup": "まふまふ",
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "68072",
+    "titleKo": "월요일의 우울",
+    "titleOriginal": "月曜日の憂鬱",
+    "artist": "天月 -あまつき-",
+    "tag": "天月",
+    "category": "J-POP",
+    "group": "天月",
+    "tagKo": "아마츠키",
+    "tags": [
+      "HoneyWorks",
+      "허니웍스",
+      "60시리즈 이상"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28921",
+    "titleKo": "회심의 일격!",
+    "titleOriginal": "かいしんのいちげき!",
+    "artist": "天月 -あまつき-",
+    "tag": "天月",
+    "category": "J-POP",
+    "group": "天月",
+    "tagKo": "아마츠키",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "68093",
+    "titleKo": "너만은.",
+    "titleOriginal": "きみだけは。",
+    "artist": "天月 -あまつき-",
+    "tag": "天月",
+    "category": "J-POP",
+    "group": "天月",
+    "tagKo": "아마츠키",
+    "tags": [
+      "드라마 OST",
+      "해시태그",
+      "60시리즈 이상"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "68949",
+    "titleKo": "르 말 소르시에",
+    "titleOriginal": "ルマルソルシエ",
+    "artist": "天月 -あまつき-",
+    "tag": "天月",
+    "category": "J-POP",
+    "group": "天月",
+    "tagKo": "아마츠키",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28659",
+    "titleKo": "거짓말의 불꽃",
+    "titleOriginal": "嘘の火花",
+    "artist": "96猫",
+    "tag": "96猫",
+    "category": "애니메이션",
+    "group": "쓰레기의 본망",
+    "tagKo": "쿠로네코",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "96네코"
+    ],
+    "jpopGroup": "96猫",
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28390",
+    "titleKo": "절망성 히어로 치료약",
+    "titleOriginal": "絶望性： ヒーロー治療薬",
+    "artist": "スズム(Feat.そらる)",
+    "tag": "スズム",
+    "category": "애니메이션",
+    "group": "단간론파",
+    "tagKo": "스즈무",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "소라루",
+      "희망의 학원과 절망의 고교생",
+      "60시리즈 이상"
+    ],
+    "jpopGroup": "スズム",
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "68858",
+    "titleKo": "냥냥 비요리",
+    "titleOriginal": "猫猫日和",
+    "artist": "伊東歌詞太郎",
+    "tag": "伊東歌詞太郎",
+    "category": "애니메이션",
+    "group": "밤은 고양이와 함께",
+    "tagKo": "이토 카시타로",
+    "tags": [
+      "애니메이션",
+      "OST",
+      "이토 카시타로우"
+    ],
+    "jpopGroup": "伊東歌詞太郎",
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "68705",
+    "titleKo": "우라타네코♀",
+    "titleOriginal": "うらたねこ♀",
+    "artist": "うらたぬき",
+    "tag": "うらたぬき",
+    "category": "J-POP",
+    "group": "うらたぬき",
+    "tagKo": "우라타누키",
+    "tags": [
+      "우라시마사카타센"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26270",
+    "titleKo": "Ark",
+    "titleOriginal": "Ark",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "아크",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26677",
+    "titleKo": "종단의 왕과 이세계의 기사",
+    "titleOriginal": "終端の王と 異世界の 騎士",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26671",
+    "titleKo": "돌계단의 붉은 샤이탄",
+    "titleOriginal": "石畳の緋きシャイタン",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "돌바닥의 붉은 샤이탄",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26420",
+    "titleKo": "연인을 쏘아 떨어뜨린 날",
+    "titleOriginal": "恋人を打ち落とした日",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26401",
+    "titleKo": "STARDUST",
+    "titleOriginal": "STARDUST",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "스타더스트",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26298",
+    "titleKo": "아침과 밤의 이야기",
+    "titleOriginal": "朝と夜の物語",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28327",
+    "titleKo": "아름다운 것",
+    "titleOriginal": "美しきもの",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26857",
+    "titleKo": "불꽃",
+    "titleOriginal": "焔",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "화염",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26281",
+    "titleKo": "진홍의 풍차",
+    "titleOriginal": "緋色の風車",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "붉은 풍차",
+      "Moulin Rouge",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26786",
+    "titleKo": "보이지 않는 팔",
+    "titleOriginal": "見えざる腕",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "27064",
+    "titleKo": "빛과 어둠의 동화",
+    "titleOriginal": "光と闇の童話",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26279",
+    "titleKo": "Yield",
+    "titleOriginal": "Yield",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "일드",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26297",
+    "titleKo": "레인의 세계",
+    "titleOriginal": "レインの世界",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "澪音の世界",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26812",
+    "titleKo": "엘의 낙원 [→side:E→]",
+    "titleOriginal": "エルの楽園[→side:E→]",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "side E",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "27645",
+    "titleKo": "쏙독새의 별",
+    "titleOriginal": "よだかの星",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28180",
+    "titleKo": "엘의 그림책 ~피리 부는 사나이와 퍼레이드~",
+    "titleOriginal": "エルの絵本 ~笛吹き男とパレード~",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26808",
+    "titleKo": "명왕",
+    "titleOriginal": "冥王",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "타나토스",
+      "Thanatos",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28340",
+    "titleKo": "죽어가는 자들의 이야기",
+    "titleOriginal": "死せる者達の物語",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "죽은 자들의 이야기",
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28994",
+    "titleKo": "11글자의 전언",
+    "titleOriginal": "11文字の伝言",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "11문자의 전언",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28349",
+    "titleKo": "별가루의 가죽끈",
+    "titleOriginal": "星屑の革紐",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28355",
+    "titleKo": "땅거미의 노래",
+    "titleOriginal": "宵闇の唄",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "해질녘의 노래",
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "68189",
+    "titleKo": "침략하는 자 당하는 자",
+    "titleOriginal": "侵略する者される者",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "68205",
+    "titleKo": "저주받은 보석",
+    "titleOriginal": "呪われし宝石",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28629",
+    "titleKo": "엘의 낙원 [→side:A→]",
+    "titleOriginal": "エルの楽園 [→side:A→]",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "side A",
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28387",
+    "titleKo": "다툼의 계보",
+    "titleOriginal": "争いの系譜",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "분쟁의 계보",
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26814",
+    "titleKo": "Sacrifice",
+    "titleOriginal": "Sacrifice",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "새크리파이스",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26938",
+    "titleKo": "노예시장",
+    "titleOriginal": "奴隷市場",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28339",
+    "titleKo": "죽어가는 소녀 그 손에는 수월",
+    "titleOriginal": "死せる乙女その 手には水月",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "파르테노스",
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26905",
+    "titleKo": "죽어가는 영웅들의 싸움",
+    "titleOriginal": "死せる英雄達の戦い",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "26875",
+    "titleKo": "황혼의 현자",
+    "titleOriginal": "黄昏の賢者",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28413",
+    "titleKo": "우리 안의 모형 정원",
+    "titleOriginal": "檻の中の箱庭",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28391",
+    "titleKo": "아침까지 할로윈",
+    "titleOriginal": "朝までハロウィン",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "number": "28414",
+    "titleKo": "우리 안의 꽃",
+    "titleOriginal": "檻の中の花",
+    "artist": "Sound Horizon",
+    "tag": "Sound Horizon",
+    "category": "J-POP",
+    "group": "Sound Horizon",
+    "tagKo": "사운드 호라이즌",
+    "tags": [
+      "60시리즈 이상",
+      "Revo",
+      "사호"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-27"
   }
 ];
