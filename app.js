@@ -31,7 +31,8 @@
   const favoriteKeys = {
     favorites: "flylist:favorites",
     artistFavorites: "flylist:favorite-artists",
-    favoriteExclusions: "flylist:favorite-exclusions"
+    favoriteExclusions: "flylist:favorite-exclusions",
+    folderItems: "flylist:folder-items"
   };
   const unreadableFavoriteKeys = new Set();
   const pendingFavoriteWrites = new Map();
@@ -345,7 +346,18 @@
   const tabPages = {};
   const tabSorts = {};
   const favoriteIcon = document.querySelector("#navFavorites svg");
+  const folderFilter = document.getElementById("folderFilter");
+  const allMatches = document.getElementById("allMatches");
+  const queueKey = "flylist:queue";
+  const recentKey = "flylist:recent-songs";
+  let queue = loadList(queueKey);
+  let recent = loadList(recentKey);
+  let activeFolder = "";
+  let directory = [];
+  let initialFilter = "";
+  let copyTimer;
   init();
+  setupLibrary();
   document.getElementById("loadState").remove();
   document.querySelector(".bottom-nav").hidden = false;
   document.querySelector(".site-footer").hidden = false;
@@ -541,7 +553,7 @@
     });
     document.getElementById("navSearch").addEventListener("click", focusSearch);
     document.addEventListener("keydown", event => {
-      if (event.defaultPrevented || event.isComposing || !els.indexDrawer.hidden) return;
+      if (event.defaultPrevented || event.isComposing || !els.indexDrawer.hidden || document.querySelector("dialog[open]")) return;
       if (event.key === "Escape" && els.favoriteManage.open) {
         els.favoriteManage.open = false;
         els.favoriteManage.querySelector("summary").focus();
@@ -566,7 +578,7 @@
       const button = event.target.closest("[data-target]");
       if (!button) return;
       closeIndexDrawer();
-      jumpToSection(button.dataset.target);
+      goToEntry(directory[Number(button.dataset.target)]);
     });
     els.indexDrawerFilter.addEventListener("input", () => {
       filterIndexItems(els.indexDrawerNav, els.indexDrawerFilter.value, els.indexDrawerEmpty);
@@ -591,6 +603,7 @@
       empty.addEventListener("click", event => {
         if (!event.target.closest("[data-reset-filters]")) return;
         if (state.view === "favorites") {
+          activeFolder = "";
           state.favoriteCategory = "전체";
           state.favoriteQuery = "";
           els.favoriteSearchInput.value = "";
@@ -873,6 +886,7 @@
     const selectButton = event.target.closest(".song-select");
     if (selectButton) {
       selectedNumber = selectedNumber === selectButton.dataset.number ? null : selectButton.dataset.number;
+      if (selectedNumber) rememberSong(selectedNumber);
       syncSongSelection();
       selectButton.closest(".song-card").scrollIntoView({ block: "nearest", behavior: "instant" });
       return;
@@ -1025,7 +1039,7 @@
   }
 
   function renderFavoriteTabs() {
-    const favoriteSongs = songs.filter(isSongFavorite);
+    const favoriteSongs = songs.filter(inFavoriteFolder);
     const tabs = favoriteCategoryLabels.map(label => {
       const count = label === "전체"
         ? favoriteSongs.length
@@ -1088,13 +1102,13 @@
   function paginate(items, view, key, grouped) {
     const paging = pageState[view];
     const searching = view === "main" ? state.query : state.favoriteQuery;
-    const tab = view === "main" ? "main:" + state.category : "favorites:" + state.favoriteCategory + ":" + state.favoriteMode;
+    const tab = view === "main" ? "main:" + state.category : "favorites:" + state.favoriteCategory + ":" + state.favoriteMode + ":" + activeFolder;
     if (paging.key !== key) {
       paging.key = key;
       const last = tabPages[tab] ?? savedPages[tab];
       paging.page = !searching && Number.isSafeInteger(last) ? last : 1;
     }
-    const pageSize = grouped ? 24 : 60;
+    const pageSize = getPageSize(grouped);
     paging.totalPages = Math.max(1, Math.ceil(items.length / pageSize));
     paging.page = Math.max(1, Math.min(paging.page, paging.totalPages));
     if (!searching) tabPages[tab] = paging.page;
@@ -1207,6 +1221,16 @@
       button.textContent = "전체 곡에서 검색";
       els.emptyState.append(button);
     }
+    allMatches.hidden = true;
+    if (state.query && getCategorySongs(state.category) !== songs) {
+      const search = prepareSearch(els.searchInput.value);
+      const total = songs.filter(song => scoreSong(song, search) > 0).length;
+      if (total > filtered.length) {
+        allMatches.textContent = "현재 목록 밖에 " + (total - filtered.length) + "곡 더 있어요 · 전체 " + total + "곡 보기 →";
+        allMatches.hidden = false;
+        els.emptyState.hidden = true;
+      }
+    }
     els.songList.hidden = filtered.length === 0;
 
     els.updateSummary.hidden = state.category !== "업데이트" || Boolean(state.query);
@@ -1238,7 +1262,8 @@
         );
     els.songList.replaceChildren(...content);
     syncSongSelection();
-    els.mainIndexButton.hidden = Boolean(state.query) || entries.length < 2;
+    els.mainIndexButton.hidden = Boolean(state.query) || ordered.length < 2;
+    if (state.view === "main") state.indexSource = { ordered, grouped, forcedCategory };
     if (state.view === "main") activateIndex(entries);
     persistBrowseState();
   }
@@ -1247,11 +1272,12 @@
     window.clearTimeout(favoriteSearchTimer);
     sectionSequence = 0;
     sectionPrefix = "favorites";
+    renderFolderFilter();
     renderFavoriteTabs();
     const favoriteSearch = prepareSearch(els.favoriteSearchInput.value);
     const favoriteSongs = songs.filter(song => {
       const categoryMatched = state.favoriteCategory === "전체" || hasCategory(song, state.favoriteCategory);
-      return categoryMatched && isSongFavorite(song)
+      return categoryMatched && inFavoriteFolder(song)
         && (!state.favoriteQuery || scoreSong(song, favoriteSearch) > 0);
     });
     const entries = [];
@@ -1266,7 +1292,7 @@
     els.favoriteEmptyState.hidden = favoriteSongs.length > 0;
     els.favoriteEmptyState.textContent = state.favoriteQuery ? "검색 결과가 없습니다." : "즐겨찾기한 곡이 없습니다.";
     const noFavorites = !favoriteSongs.length && !songs.some(isSongFavorite);
-    if (noFavorites) {
+    if (noFavorites && !activeFolder) {
       els.favoriteEmptyState.replaceChildren();
       const portrait = document.createElement("img");
       portrait.src = "./assets/heki-thinking.webp";
@@ -1283,7 +1309,7 @@
       browse.addEventListener("click", () => els.favoritesBack.click());
       els.favoriteEmptyState.append(portrait, message, browse);
     }
-    if (!noFavorites && !favoriteSongs.length && (state.favoriteQuery || state.favoriteCategory !== "전체")) {
+    if (!favoriteSongs.length && (activeFolder || (!noFavorites && (state.favoriteQuery || state.favoriteCategory !== "전체")))) {
       const button = document.createElement("button");
       button.type = "button";
       button.className = "empty-action";
@@ -1300,7 +1326,7 @@
     const ordered = grouped
       ? favoriteCategories.flatMap(category => groupFavoriteSongs(favoriteSongs.filter(song => state.favoriteCategory === "전체" ? song.category === category : hasCategory(song, category)), category))
       : sortFavoriteSongs(favoriteSongs);
-    const pageItems = paginate(ordered, "favorites", JSON.stringify([state.favoriteCategory, state.favoriteQuery, state.favoriteMode]), grouped);
+    const pageItems = paginate(ordered, "favorites", JSON.stringify([state.favoriteCategory, state.favoriteQuery, state.favoriteMode, activeFolder]), grouped);
     const content = grouped
       ? buildFavoriteSections(pageItems, entries)
       : buildFavoriteQuickList(pageItems);
@@ -1308,7 +1334,8 @@
     syncSongSelection();
     els.favoriteIndexButton.hidden = state.favoriteMode === "quick"
       || Boolean(state.favoriteQuery)
-      || entries.length < 2;
+      || ordered.length < 2;
+    if (state.view === "favorites") state.indexSource = { ordered, grouped };
     if (state.view === "favorites") activateIndex(entries);
     persistBrowseState();
   }
@@ -1760,7 +1787,13 @@
     expanded.className = "song-expanded";
     expanded.id = "songDetails";
     expanded.setAttribute("role", "group");
-    expanded.setAttribute("aria-label", "관련 곡 검색");
+    expanded.setAttribute("aria-label", "곡 정보와 선곡");
+    const reading = titleReading(song);
+    if (reading) expanded.append(element("p", "reading", "발음  " + reading));
+    const actions = element("div", "song-actions");
+    actions.append(queueButton(song), action("번호 확대", () => showNumber(song)),
+      action("폴더", () => editFolders(song)), action("공유", () => shareSong(song)));
+    expanded.append(actions);
     const chipRow = document.createElement("div");
     chipRow.className = "song-tags";
     const chips = getVisibleChips(song);
@@ -1872,7 +1905,8 @@
     return {
       favorites: new Set(state.favorites),
       artistFavorites: new Set(state.artistFavorites),
-      favoriteExclusions: new Set(state.favoriteExclusions)
+      favoriteExclusions: new Set(state.favoriteExclusions),
+      folderItems: new Set(state.folderItems)
     };
   }
 
@@ -1912,7 +1946,7 @@
     });
   }
 
-  async function copyNumber(number) {
+  async function copyText(number) {
     let copied = false;
     try {
       await navigator.clipboard.writeText(number);
@@ -1923,7 +1957,7 @@
       input.className = "clipboard-buffer";
       input.value = number;
       input.readOnly = true;
-      document.body.append(input);
+      ([...document.querySelectorAll("dialog[open]")].pop() || document.body).append(input);
       input.focus({ preventScroll: true });
       input.select();
       input.setSelectionRange(0, number.length);
@@ -1937,8 +1971,18 @@
         syncEditingState();
       }
     }
-    if (copied) showHekiToast("번호 복사했어", "copy");
-    else showToast(`복사할 수 없습니다. TJ ${number}`);
+    return copied;
+  }
+
+  async function copyNumber(number) {
+    rememberSong(number);
+    if (!await copyText(number)) return notify("복사할 수 없어요. TJ " + number);
+    document.querySelectorAll(".just-copied").forEach(el => el.classList.remove("just-copied"));
+    const buttons = document.querySelectorAll('.song-number[data-number="' + number + '"]');
+    buttons.forEach(el => el.classList.add("just-copied"));
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => buttons.forEach(el => el.classList.remove("just-copied")), 2400);
+    notify(number + " · " + songsByNumber.get(number).titleKo + " 복사 완료");
   }
 
   function exportFavorites() {
@@ -1948,7 +1992,8 @@
       exportedAt: new Date().toISOString(),
       favorites: [...state.favorites].sort(collator.compare),
       artistFavorites: [...state.artistFavorites].sort(collator.compare),
-      favoriteExclusions: [...state.favoriteExclusions].sort(collator.compare)
+      favoriteExclusions: [...state.favoriteExclusions].sort(collator.compare),
+      folders: [...folderMap()].map(([name, ids]) => ({ name, numbers: [...ids] }))
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], {
       type: "application/json;charset=utf-8"
@@ -1982,7 +2027,7 @@
       const importedArtists = new Set(getStringArray(payload.artistFavorites)
         .map(migrateGroupId).filter(id => validGroups.has(id)));
       const importedExclusions = new Set(getStringArray(payload.favoriteExclusions));
-      if (!importedFavorites.size && !importedArtists.size) {
+      if (!importedFavorites.size && !importedArtists.size && !payload.folders?.length) {
         showToast("현재 곡 목록과 일치하는 즐겨찾기가 없어요.");
         return;
       }
@@ -2001,6 +2046,13 @@
         }
       }
       importedArtists.forEach(id => state.artistFavorites.add(id));
+      for (const folder of payload.folders || []) {
+        state.folderItems.add(folderKey(folder.name));
+        for (const id of folder.numbers) {
+          const song = songsByNumber.get(id);
+          if (song && isSongFavorite(song)) state.folderItems.add(folderKey(folder.name, id));
+        }
+      }
       if (!saveFavoriteChanges(previous)) {
         showToast("이미 저장된 즐겨찾기예요.");
         return;
@@ -2015,6 +2067,9 @@
   function isFavoritesBackup(payload) {
     if (!payload || typeof payload !== "object" || Array.isArray(payload)) return false;
     if (payload.version !== undefined && payload.version !== 1) return false;
+    if (payload.folders !== undefined && (!Array.isArray(payload.folders) || !payload.folders.every(folder =>
+      validFolderName(folder?.name) && Array.isArray(folder.numbers)
+      && folder.numbers.every(id => typeof id === "string" && /^\d+$/.test(id))))) return false;
     const fields = ["favorites", "artistFavorites", "favoriteExclusions"];
     return fields.every(key => {
       const values = payload[key];
@@ -2051,6 +2106,7 @@
       try {
         const values = JSON.parse(localStorage.getItem(key) ?? "[]");
         if (!Array.isArray(values)) throw new Error("Invalid saved favorites");
+        if (field === "folderItems" && !values.every(validFolderKey)) throw new Error("Invalid folders");
         const ids = getStringArray(values);
         result[field] = new Set(field === "artistFavorites" ? ids.map(migrateGroupId) : ids);
         unreadableFavoriteKeys.delete(key);
@@ -2081,6 +2137,10 @@
   }
 
   function saveFavoriteChanges(previous) {
+    for (const key of state.folderItems) {
+      const [, id] = JSON.parse(key);
+      if (id && songsByNumber.has(id) && !isSongFavorite(songsByNumber.get(id))) state.folderItems.delete(key);
+    }
     const retrying = pendingFavoriteWrites.size > 0;
     const changes = Object.keys(favoriteKeys).filter(field => !sameSet(previous[field], state[field]));
     for (const field of changes) {
@@ -2489,15 +2549,17 @@
     }).slice(0, 4).map(entry => ({ ...entry, meta: "비슷한 검색어 · " + entry.meta }));
   }
 
-  function makeIndexButton(entry) {
+  function makeIndexButton(entry, index) {
     const button = document.createElement("button");
     button.type = "button";
     button.className = `section-index-item is-${entry.level}`;
-    button.dataset.target = entry.id;
+    button.dataset.target = index;
     button.dataset.search = entry.search || entry.label;
     if (entry.category) button.dataset.accent = entry.category;
-    button.setAttribute("aria-current", String(entry.id === activeIndexId));
+    button.setAttribute("aria-current", String(entry.current));
     button.textContent = entry.label;
+    button.dataset.initial = entry.initial;
+    button.append(element("small", "", entry.page + "p"));
     return button;
   }
 
@@ -2554,7 +2616,8 @@
     const query = normalize(value);
     let visibleCount = 0;
     container.querySelectorAll(".section-index-item").forEach(button => {
-      const visible = !query || normalize(button.dataset.search).includes(query);
+      const visible = (!initialFilter || button.dataset.initial === initialFilter)
+        && (!query || button.dataset.search.includes(query));
       button.hidden = !visible;
       if (visible) visibleCount += 1;
     });
@@ -2565,7 +2628,7 @@
     if (!els.indexDrawer.hidden) return;
     closeSearchSuggestions();
     indexDrawerTrigger = event?.currentTarget instanceof HTMLElement ? event.currentTarget : null;
-    els.indexDrawerNav.replaceChildren(...state.activeIndexEntries.map(makeIndexButton));
+    buildDirectory();
     els.indexDrawerFilter.value = "";
     els.indexDrawerEmpty.hidden = true;
     els.indexDrawer.hidden = false;
@@ -2642,16 +2705,6 @@
     });
   }
 
-  function jumpToSection(id) {
-    const target = document.getElementById(id);
-    if (!target) return;
-    const control = target.querySelector(".group-toggle, .song-select") || target;
-    if (control === target) target.tabIndex = -1;
-    control.focus({ preventScroll: true });
-    target.scrollIntoView({ behavior: "instant", block: "start" });
-    setActiveIndex(id);
-  }
-
   function nextSectionId(prefix) {
     sectionSequence += 1;
     return `${sectionPrefix}-${prefix}-${sectionSequence}`;
@@ -2687,8 +2740,16 @@
 
   function syncViewFromLocation() {
     closeIndexDrawer();
+    document.querySelectorAll("dialog[open]").forEach(dialog => dialog.close());
     if (location.hash === "#favorites") openFavorites(false);
-    else showMainView();
+    else {
+      showMainView();
+      const id = /^#song=(\d+)$/.exec(location.hash)?.[1];
+      if (id) {
+        if (songsByNumber.has(id)) showNumber(songsByNumber.get(id));
+        else showToast("이 TJ 번호를 찾지 못했어요.");
+      }
+    }
   }
 
   function getCurrentScrollKey() {
@@ -2775,6 +2836,642 @@
       const open = hits.has(i - 1) ? "" : '<mark class="search-match">';
       return open + escapeHtml(char) + (hits.has(i + 1) ? "" : "</mark>");
     }).join("");
+  }
+
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function action(label, run, className = "") {
+    const button = element("button", className, label);
+    button.type = "button";
+    button.addEventListener("click", run);
+    return button;
+  }
+
+  function getPageSize(grouped) {
+    return grouped ? 24 : 60;
+  }
+
+  // Build on demand using the same order, filters and page size as the list.
+  function buildDirectory() {
+    const { ordered, grouped, forcedCategory } = state.indexSource;
+    const current = state.activeIndexEntries.find(item => item.id === activeIndexId);
+    const seen = new Set();
+    directory = [];
+    const consonants = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ";
+    ordered.forEach((item, i) => {
+      const info = grouped ? item.info : getGroupInfo(item, forcedCategory || item.category);
+      const key = info.category + ":" + info.id;
+      if (seen.has(key)) return;
+      seen.add(key);
+      const label = formatGroupName(info);
+      const first = initials(normalize(info.alias || info.name)).charCodeAt(0) - 0x1100;
+      const initial = consonants[first] || (/^[a-z]/i.test(info.name) ? "A-Z" : "기타");
+      const search = normalize([label, ...getSearchAliases(info.name)].join(" "));
+      directory.push({
+        label, initial, search: search + " " + initials(search), level: "group",
+        page: Math.floor(i / getPageSize(grouped)) + 1, category: info.category,
+        group: grouped ? info.id : "", number: grouped ? "" : item.number,
+        current: current?.label === info.name && current?.category === info.category
+      });
+    });
+    initialFilter = "";
+    const bar = document.getElementById("initials");
+    const available = new Set(directory.map(item => item.initial));
+    const buttons = ["", ...consonants, "A-Z", "기타"].filter(key => !key || available.has(key)).map(key => {
+      const button = action(key || "전체", () => {
+        initialFilter = key;
+        buttons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+        filterIndexItems(els.indexDrawerNav, els.indexDrawerFilter.value, els.indexDrawerEmpty);
+        els.indexDrawerNav.scrollTop = 0;
+      });
+      button.setAttribute("aria-pressed", String(!key));
+      return button;
+    });
+    bar.replaceChildren(...buttons);
+    bar.scrollLeft = 0;
+    els.indexDrawerNav.replaceChildren(...directory.map(makeIndexButton));
+    els.indexDrawerNav.scrollTop = 0;
+  }
+
+  function goToEntry(entry) {
+    if (!entry) return;
+    const paging = pageState[state.view];
+    if (paging.page !== entry.page) {
+      saveCurrentScrollPosition();
+      paging.page = entry.page;
+      state.view === "main" ? renderMain() : renderFavorites();
+    }
+    const list = state.view === "main" ? els.songList : els.favoriteSongList;
+    const target = entry.group
+      ? list.querySelector('.group-toggle[data-group-id="' + cssEscape(entry.group) + '"]')
+      : list.querySelector('.song-select[data-number="' + entry.number + '"]');
+    if (!target) return;
+    target.focus({ preventScroll: true });
+    const row = target.closest(".group-title-wrap, .song-card");
+    row.scrollIntoView({ block: "start", behavior: "instant" });
+    if (row.id) setActiveIndex(row.id);
+    saveCurrentScrollPosition();
+  }
+
+  function setupLibrary() {
+    allMatches.onclick = () => {
+      state.category = "전체";
+      renderTabs();
+      renderMain();
+      els.resultSummary.tabIndex = -1;
+      els.resultSummary.focus({ preventScroll: true });
+    };
+    folderFilter.onchange = () => {
+      activeFolder = folderFilter.value;
+      state.favoriteCategory = "전체";
+      renderFavorites();
+    };
+    document.getElementById("manageFolders").onclick = () => editFolders();
+    document.getElementById("resetFavorites").onclick = resetFavorites;
+    document.querySelectorAll(".open-library").forEach(button => button.onclick = openLibrary);
+    updateQueueButtons();
+    window.addEventListener("storage", event => {
+      if (!event.key || event.key === queueKey) {
+        queue = loadList(queueKey);
+        updateQueueButtons();
+      }
+      if (!event.key || event.key === recentKey) recent = loadList(recentKey);
+      if (!event.key || [recentKey, queueKey].includes(event.key)) refreshLibrary();
+    });
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      const status = document.getElementById("offlineStatus");
+      const showStatus = ready => {
+        status.hidden = false;
+        status.textContent = ready ? (navigator.onLine ? "오프라인 준비됨" : "오프라인") : "오프라인 저장 불가";
+      };
+      navigator.serviceWorker.register("./sw.js").then(() => navigator.serviceWorker.ready)
+        .then(() => {
+          showStatus(true);
+          window.addEventListener("online", () => showStatus(true));
+          window.addEventListener("offline", () => showStatus(true));
+        }).catch(() => showStatus(false));
+    }
+  }
+
+  function panel(title, className = "") {
+    const dialog = element("dialog", "fly-panel " + className);
+    const head = element("div", "panel-head");
+    const close = action("×", () => dialog.close(), "panel-close");
+    close.setAttribute("aria-label", "닫기");
+    head.append(element("h2", "", title), close);
+    const body = element("div", "panel-body");
+    const status = element("div", "panel-message");
+    status.setAttribute("role", "status");
+    dialog.setAttribute("aria-label", title);
+    dialog.append(head, body, status);
+    document.body.append(dialog);
+    dialog.addEventListener("close", () => dialog.remove(), { once: true });
+    dialog.addEventListener("click", event => {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.showModal();
+    return { dialog, body };
+  }
+
+  function notify(message) {
+    const status = [...document.querySelectorAll("dialog[open] .panel-message")].pop();
+    if (!status) return showToast(message);
+    status.textContent = message;
+    clearTimeout(status.timer);
+    status.timer = setTimeout(() => status.textContent = "", 2800);
+  }
+
+  function confirmAction(title, description, label, accept) {
+    const { dialog, body } = panel(title, "confirm-dialog");
+    const cancel = action("취소", () => dialog.close());
+    body.append(element("p", "", description), cancel, action(label, () => {
+      dialog.close();
+      accept();
+    }, "danger"));
+    cancel.focus();
+  }
+
+  function titleReading(song) {
+    const values = window.FLYLIST_READINGS?.[song.number];
+    if (!Array.isArray(values) || !/[ぁ-ヿ一-龥]/.test(song.titleOriginal || "")) return "";
+    return values.find(value => /^[가-힣\s]+$/.test(value) && normalize(value) !== normalize(song.titleKo)) || "";
+  }
+
+  function showNumber(song) {
+    rememberSong(song.number);
+    const { dialog, body } = panel("TJ 번호", "number-dialog");
+    body.append(element("strong", "large-number", song.number), element("h3", "", song.titleKo));
+    if (song.titleOriginal && song.titleOriginal !== song.titleKo) body.append(element("p", "", song.titleOriginal));
+    if (titleReading(song)) body.append(element("p", "reading", titleReading(song)));
+    body.append(element("p", "", song.artist));
+    const actions = element("div", "number-actions");
+    actions.append(action("번호 복사", () => copyNumber(song.number), "primary"), queueButton(song),
+      action("공유", () => shareSong(song)));
+    body.append(actions);
+    dialog.addEventListener("close", () => {
+      if (location.hash === "#song=" + song.number) history.replaceState({}, "", location.pathname + location.search);
+    });
+  }
+
+  async function shareSong(song) {
+    const url = new URL("./", location.href).href + "#song=" + song.number;
+    const text = "TJ " + song.number + " · " + song.titleKo + " — " + song.artist;
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: "Flylist", text, url });
+        return;
+      } catch (error) {
+        if (error.name === "AbortError") return;
+      }
+    }
+    if (await copyText(text + "\n" + url)) notify("곡 정보와 링크를 복사했어요.");
+    else {
+      const { body } = panel("곡 링크");
+      const input = element("input");
+      input.value = url;
+      input.readOnly = true;
+      input.setAttribute("aria-label", "공유 링크");
+      body.append(input);
+      input.select();
+    }
+  }
+
+  function loadList(key) {
+    try {
+      const seen = new Set();
+      const list = JSON.parse(localStorage.getItem(key) || "[]");
+      return list.filter(item => {
+        const id = key === queueKey ? item?.number : item;
+        if (!songsByNumber.has(id) || seen.has(id)) return false;
+        seen.add(id);
+        return true;
+      });
+    } catch {
+      return [];
+    }
+  }
+
+  function saveList(key, list) {
+    try {
+      localStorage.setItem(key, JSON.stringify(list));
+      return true;
+    } catch {
+      notify("브라우저 저장이 제한돼 이번 화면에서만 유지돼요.");
+      return false;
+    }
+  }
+
+  function rememberSong(id) {
+    recent = [id, ...recent.filter(number => number !== id)].slice(0, 30);
+    saveList(recentKey, recent);
+  }
+
+  function syncQueueButton(button) {
+    const entry = queue.find(item => item.number === button.dataset.queue);
+    button.textContent = entry ? (entry.done ? "✓ 부른 곡" : "✓ 담은 곡") : "＋ 오늘 담기";
+    button.setAttribute("aria-pressed", String(Boolean(entry)));
+    button.title = entry ? "오늘 부를 곡에서 빼기" : "오늘 부를 곡에 추가";
+  }
+
+  function updateQueueButtons() {
+    const remaining = queue.filter(item => !item.done).length;
+    document.querySelectorAll(".open-library small").forEach(counter => {
+      counter.textContent = remaining;
+      counter.hidden = remaining === 0;
+    });
+    document.querySelectorAll("[data-queue]").forEach(syncQueueButton);
+  }
+
+  function refreshLibrary() {
+    document.querySelector(".library-dialog[open]")?.dispatchEvent(new Event("refresh"));
+  }
+
+  function saveQueue() {
+    updateQueueButtons();
+    return saveList(queueKey, queue);
+  }
+
+  function queueButton(song) {
+    const button = action("", () => {
+      const index = queue.findIndex(item => item.number === song.number);
+      if (index === -1) queue.push({ number: song.number, done: false });
+      else queue.splice(index, 1);
+      if (saveQueue()) notify(index < 0 ? "오늘 부를 곡에 담았어요." : "오늘 목록에서 뺐어요.");
+      refreshLibrary();
+    });
+    button.dataset.queue = song.number;
+    syncQueueButton(button);
+    return button;
+  }
+
+  function openLibrary() {
+    const { dialog, body } = panel("선곡함", "library-dialog");
+    const tabs = element("div", "library-tabs");
+    const list = element("div", "library-list");
+    body.append(tabs, list);
+    let mode = 0;
+    let scope = "전체";
+    let pick = null;
+    let showDone = false;
+    ["오늘 부를 곡", "최근 본 곡", "랜덤 선곡"].forEach((label, i) => tabs.append(action(label, () => {
+      mode = i;
+      list.scrollTop = 0;
+      render();
+    })));
+
+    function render() {
+      [...tabs.children].forEach((button, i) => button.setAttribute("aria-pressed", String(i === mode)));
+      const top = list.scrollTop;
+      list.replaceChildren();
+      if (mode === 0) renderQueue();
+      if (mode === 1) renderRecent();
+      if (mode === 2) renderRandom();
+      list.scrollTop = top;
+    }
+
+    function songRow(song) {
+      const row = element("div", "library-row");
+      row.dataset.track = song.number;
+      const name = action(song.titleKo, () => showNumber(song), "track-name");
+      name.append(element("small", "", song.artist));
+      name.title = "번호 확대";
+      const number = action(song.number, () => copyNumber(song.number), "track-number");
+      number.title = "TJ 번호 복사";
+      row.append(name, number);
+      return row;
+    }
+
+    function empty(message) {
+      const block = element("div", "library-empty");
+      block.append(element("p", "", message), action("곡 고르기", () => dialog.close(), "primary"));
+      list.append(block);
+    }
+
+    function saveAndRender(focusId, selector = ".track-name") {
+      saveQueue();
+      render();
+      const target = list.querySelector('[data-track="' + focusId + '"] ' + selector);
+      (target && !target.disabled ? target : tabs.children[mode]).focus({ preventScroll: true });
+      target?.closest(".library-row").scrollIntoView({ block: "nearest" });
+    }
+
+    function move(source, destination, selector) {
+      const current = queue.indexOf(source);
+      const to = queue.indexOf(destination);
+      if (current < 0 || to < 0 || current === to) return;
+      queue.splice(current, 1);
+      queue.splice(to, 0, source);
+      saveAndRender(source.number, selector);
+    }
+
+    function renderQueue() {
+      if (!queue.length) return empty("곡 제목을 누르고 ‘오늘 담기’로 첫 곡을 골라 보세요.");
+      const pending = queue.filter(item => !item.done);
+      const done = queue.filter(item => item.done);
+      const tools = element("div", "library-tools");
+      tools.append(element("strong", "", "남은 곡 " + pending.length + " · 부른 곡 " + done.length),
+        action("목록 비우기", () => confirmAction("오늘 목록 비우기", "부른 곡을 포함해 오늘 목록만 비워요.", "비우기", () => {
+          queue = [];
+          saveAndRender();
+        })));
+      list.append(tools);
+      const rows = element("div", "queue-rows");
+      list.append(rows);
+      for (const [i, entry] of pending.entries()) {
+        const song = songsByNumber.get(entry.number);
+        const row = songRow(song);
+        const handle = element("span", "drag-grip", "⠿");
+        handle.setAttribute("aria-hidden", "true");
+        handle.title = "드래그하여 순서 변경";
+        row.prepend(handle);
+        const controls = element("div", "track-tools");
+        const up = action("↑", () => move(entry, pending[i - 1], ".move-up"), "move-up");
+        const down = action("↓", () => move(entry, pending[i + 1], ".move-down"), "move-down");
+        up.setAttribute("aria-label", song.titleKo + " 위로");
+        down.setAttribute("aria-label", song.titleKo + " 아래로");
+        up.disabled = !i;
+        down.disabled = i === pending.length - 1;
+        const next = pending[i + 1]?.number || pending[i - 1]?.number;
+        controls.append(up, down, action("부름 ✓", () => {
+          entry.done = true;
+          showDone = pending.length === 1;
+          saveAndRender(next);
+        }, "mark-done"), action("빼기", () => {
+          queue.splice(queue.indexOf(entry), 1);
+          saveAndRender(next);
+        }));
+        row.append(controls);
+        rows.append(row);
+        handle.onpointerdown = event => {
+          if (!event.isPrimary || event.button !== 0) return;
+          handle.setPointerCapture(event.pointerId);
+          row.classList.add("dragging");
+          let target;
+          handle.onpointermove = e => {
+            const rect = list.getBoundingClientRect();
+            if (e.clientY < rect.top + 38) list.scrollTop -= 12;
+            if (e.clientY > rect.bottom - 38) list.scrollTop += 12;
+            target?.classList.remove("drop-target");
+            target = document.elementFromPoint(e.clientX, e.clientY)?.closest(".queue-rows .library-row");
+            if (target !== row) target?.classList.add("drop-target");
+          };
+          handle.onlostpointercapture = () => {
+            row.classList.remove("dragging");
+            target?.classList.remove("drop-target");
+            handle.onpointermove = null;
+            if (target) move(entry, pending.find(item => item.number === target.dataset.track));
+          };
+          handle.onpointercancel = () => {
+            target?.classList.remove("drop-target");
+            target = null;
+          };
+        };
+      }
+      if (!done.length) return;
+      const fold = action((showDone ? "▾ " : "▸ ") + "부른 곡 " + done.length, () => {
+        showDone = !showDone;
+        render();
+        list.querySelector(".fold-done").focus({ preventScroll: true });
+      }, "fold-done");
+      fold.setAttribute("aria-expanded", String(showDone));
+      list.append(fold);
+      if (showDone) done.forEach(entry => {
+        const row = songRow(songsByNumber.get(entry.number));
+        row.append(action("다시 담기", () => {
+          entry.done = false;
+          saveAndRender(entry.number);
+        }));
+        list.append(row);
+      });
+    }
+
+    function renderRecent() {
+      if (!recent.length) return empty("제목을 펼치거나 번호를 복사한 곡이 여기에 표시돼요.");
+      const tools = element("div", "library-tools");
+      tools.append(element("strong", "", "최근 " + recent.length + "곡"), action("기록 지우기", () =>
+        confirmAction("최근 본 곡 지우기", "이 기기의 최근 본 곡 기록만 지워요.", "지우기", () => {
+          recent = [];
+          saveList(recentKey, recent);
+          render();
+        })));
+      list.append(tools);
+      for (const id of recent) {
+        const song = songsByNumber.get(id);
+        const row = songRow(song);
+        row.append(queueButton(song));
+        list.append(row);
+      }
+    }
+
+    function renderRandom() {
+      const select = element("select");
+      select.setAttribute("aria-label", "랜덤 선곡 범위");
+      for (const label of ["전체", ...categories, "즐겨찾기", "오늘 부를 곡"]) select.add(new Option(label, label));
+      select.value = scope;
+      const result = element("div", "random-pick");
+      function draw() {
+        const done = new Set(queue.filter(item => item.done).map(item => item.number));
+        const source = scope === "즐겨찾기" ? songs.filter(isSongFavorite)
+          : scope === "오늘 부를 곡" ? queue.map(item => songsByNumber.get(item.number)) : getCategorySongs(scope);
+        const choices = source.filter(song => !done.has(song.number));
+        if (!choices.length) {
+          result.textContent = "이 범위에서 부를 수 있는 곡이 없어요.";
+          return;
+        }
+        if (!choices.includes(pick)) pick = choices[Math.floor(Math.random() * choices.length)];
+        const song = pick;
+        const again = action("다시 뽑기", () => {
+          const others = choices.filter(item => item !== pick);
+          pick = others[Math.floor(Math.random() * others.length)];
+          draw();
+          result.querySelector(".reroll").focus({ preventScroll: true });
+        }, "reroll");
+        again.disabled = choices.length < 2;
+        result.replaceChildren(element("p", "random-count", "부른 곡 제외 · " + choices.length + "곡"),
+          element("h3", "", song.titleKo), element("p", "", song.artist),
+          action(song.number, () => copyNumber(song.number), "pick-number"), queueButton(song), again);
+      }
+      select.onchange = () => { scope = select.value; pick = null; draw(); };
+      list.append(select, result);
+      draw();
+    }
+    dialog.addEventListener("refresh", render);
+    render();
+  }
+
+  // Store individual memberships to preserve unrelated changes during merge and undo.
+  function folderKey(name, id = "") {
+    return JSON.stringify([name, id]);
+  }
+
+  function validFolderName(name) {
+    return typeof name === "string" && name.length > 0 && name.length <= 32 && name.trim() === name;
+  }
+
+  function validFolderKey(value) {
+    if (typeof value !== "string") return false;
+    const pair = JSON.parse(value);
+    return Array.isArray(pair) && pair.length === 2 && validFolderName(pair[0]) && typeof pair[1] === "string"
+      && /^\d*$/.test(pair[1]) && value === folderKey(...pair);
+  }
+
+  function folderMap() {
+    const map = new Map();
+    for (const key of state.folderItems) {
+      const [name, id] = JSON.parse(key);
+      if (!map.has(name)) map.set(name, new Set());
+      if (id) map.get(name).add(id);
+    }
+    return map;
+  }
+
+  function inFavoriteFolder(song) {
+    return isSongFavorite(song) && (!activeFolder || state.folderItems.has(folderKey(activeFolder, song.number)));
+  }
+
+  function renderFolderFilter() {
+    const folders = folderMap();
+    if (!folders.has(activeFolder)) activeFolder = "";
+    folderFilter.replaceChildren(new Option("모든 폴더", ""));
+    folders.forEach((ids, name) => folderFilter.add(new Option(name + " · " + ids.size + "곡", name)));
+    folderFilter.value = activeFolder;
+    folderFilter.disabled = !folders.size;
+  }
+
+  function editFolders(song) {
+    syncStoredFavorites();
+    const { dialog, body } = panel(song ? "폴더에 담기" : "폴더 관리", "folder-dialog");
+    const selected = new Set();
+    if (song) {
+      body.append(element("strong", "", song.titleKo), element("p", "", "폴더에 담으면 즐겨찾기에도 저장돼요."));
+      folderMap().forEach((ids, name) => { if (ids.has(song.number)) selected.add(name); });
+    }
+    const list = element("div", "folder-list");
+    const form = element("div", "folder-form");
+    const input = element("input");
+    input.placeholder = "새 폴더 이름";
+    input.setAttribute("aria-label", "폴더 이름");
+    input.maxLength = 32;
+    let editing = "";
+    const create = action("만들기", () => {
+      const name = input.value.trim();
+      if (!validFolderName(name)) return notify("폴더 이름을 입력해 주세요.");
+      syncStoredFavorites();
+      const folders = folderMap();
+      if (folders.has(name)) return notify("같은 이름의 폴더가 있어요.");
+      const previous = captureFavorites();
+      state.folderItems.add(folderKey(name));
+      if (editing && folders.has(editing)) {
+        state.folderItems.delete(folderKey(editing));
+        folders.get(editing).forEach(id => {
+          state.folderItems.delete(folderKey(editing, id));
+          state.folderItems.add(folderKey(name, id));
+        });
+        if (activeFolder === editing) activeFolder = name;
+      }
+      if (song) selected.add(name);
+      saveFavoriteChanges(previous);
+      renderCurrentView();
+      editing = input.value = "";
+      create.textContent = "만들기";
+      draw();
+    });
+    input.onkeydown = event => {
+      if (event.key === "Enter" && !event.isComposing && event.keyCode !== 229) create.click();
+    };
+    form.append(input, create);
+    function draw() {
+      list.replaceChildren();
+      for (const [name, ids] of folderMap()) {
+        const row = element(song ? "label" : "div", "folder-row");
+        const title = element("span", "", name + " · " + ids.size + "곡");
+        if (song) {
+          const check = element("input");
+          check.type = "checkbox";
+          check.checked = selected.has(name);
+          check.onchange = () => check.checked ? selected.add(name) : selected.delete(name);
+          row.append(check, title);
+        } else {
+          row.append(title, action("이름 변경", () => {
+            editing = input.value = name;
+            input.select();
+            create.textContent = "변경";
+          }), action("삭제", () => {
+            confirmAction("폴더 삭제", "‘" + name + "’ 폴더만 삭제해요. 곡은 즐겨찾기에 남아요.", "삭제", () => {
+              syncStoredFavorites();
+              const previous = captureFavorites();
+              for (const key of state.folderItems) if (JSON.parse(key)[0] === name) state.folderItems.delete(key);
+              saveFavoriteChanges(previous);
+              if (editing === name) {
+                editing = input.value = "";
+                create.textContent = "만들기";
+              }
+              renderCurrentView();
+              draw();
+            });
+          }, "danger"));
+        }
+        list.append(row);
+      }
+    }
+    body.append(form, list);
+    if (song) body.append(action("선택 저장", () => {
+      syncStoredFavorites();
+      const previous = captureFavorites();
+      let added = false;
+      folderMap().forEach((ids, name) => {
+        const key = folderKey(name, song.number);
+        if (selected.has(name)) {
+          state.folderItems.add(key);
+          added = true;
+        } else state.folderItems.delete(key);
+      });
+      if (added && !isSongFavorite(song)) {
+        state.favoriteExclusions.delete(song.number);
+        if (!isSongFavorite(song)) state.favorites.add(song.number);
+      }
+      dialog.close();
+      if (saveFavoriteChanges(previous)) {
+        renderCurrentView();
+        offerFavoriteUndo(previous, "폴더 선택을 저장했어요.");
+      }
+    }, "primary"));
+    draw();
+  }
+
+  function resetFavorites() {
+    syncStoredFavorites();
+    const previous = captureFavorites();
+    const fields = Object.keys(favoriteKeys);
+    if (unreadableFavoriteKeys.size) return showToast("저장된 목록을 읽을 수 없어 초기화를 중단했어요.");
+    if (!fields.some(field => previous[field].size)) return showToast("초기화할 즐겨찾기가 없어요.");
+    const count = songs.filter(isSongFavorite).length;
+    confirmAction("즐겨찾기 초기화", "즐겨찾기 " + count + "곡과 아티스트 선택, 제외 기록, 폴더를 모두 지워요. 오늘 목록과 최근 기록은 유지돼요.", "모두 초기화", () => {
+      syncStoredFavorites();
+      if (unreadableFavoriteKeys.size || fields.some(field => !sameSet(previous[field], state[field]))) {
+        showToast("목록이 변경되었어요. 다시 확인해 주세요.");
+        return;
+      }
+      fields.forEach(field => state[field].clear());
+      saveFavoriteChanges(previous);
+      if (pendingFavoriteWrites.size) {
+        const cleared = captureFavorites();
+        Object.assign(state, previous);
+        saveFavoriteChanges(cleared);
+        showToast("저장에 실패해 초기화를 취소했어요.");
+        return;
+      }
+      activeFolder = state.favoriteQuery = els.favoriteSearchInput.value = "";
+      state.favoriteCategory = "전체";
+      pageState.favorites.page = 1;
+      renderFavorites();
+      offerFavoriteUndo(previous, "즐겨찾기를 초기화했어요.");
+    });
   }
 
   function showHekiToast(message, kind) {
