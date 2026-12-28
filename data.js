@@ -20673,9 +20673,7 @@ window.FLYLIST_SONGS = [
       "쿠리푸린",
       "상록수",
       "피처링"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "70776",
@@ -20689,9 +20687,7 @@ window.FLYLIST_SONGS = [
       "유니",
       "UNI",
       "인스톨레이션"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "25945",
@@ -20708,9 +20704,7 @@ window.FLYLIST_SONGS = [
       "ED",
       "라이프 고즈 온"
     ],
-    "jpopGroup": "有坂美香",
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "jpopGroup": "有坂美香"
   },
   {
     "number": "25531",
@@ -20726,9 +20720,7 @@ window.FLYLIST_SONGS = [
       "OP",
       "디스"
     ],
-    "jpopGroup": "有坂美香",
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "jpopGroup": "有坂美香"
   },
   {
     "number": "25939",
@@ -20743,9 +20735,7 @@ window.FLYLIST_SONGS = [
       "애니메이션",
       "ED"
     ],
-    "jpopGroup": "有坂美香",
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "jpopGroup": "有坂美香"
   },
   {
     "number": "26929",
@@ -20761,9 +20751,7 @@ window.FLYLIST_SONGS = [
       "ED",
       "백황학원 학생회 삼인방"
     ],
-    "jpopGroup": "桂ヒナギク",
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "jpopGroup": "桂ヒナギク"
   },
   {
     "number": "52995",
@@ -20778,9 +20766,7 @@ window.FLYLIST_SONGS = [
       "Strawberry Prince",
       "게임 OST",
       "스키스키 성인"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "68587",
@@ -20793,9 +20779,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "스토푸리",
     "tags": [
       "Strawberry Prince"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "52964",
@@ -20809,9 +20793,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "스토푸리",
       "すとぷり"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "68598",
@@ -20825,9 +20807,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "스토푸리",
       "すとぷり"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "68153",
@@ -20845,9 +20825,7 @@ window.FLYLIST_SONGS = [
       "소라루",
       "애프터 더 레인"
     ],
-    "jpopGroup": "まふまふ",
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "jpopGroup": "まふまふ"
   },
   {
     "number": "28685",
@@ -20865,9 +20843,7 @@ window.FLYLIST_SONGS = [
       "애프터 더 레인",
       "60시리즈 이상"
     ],
-    "jpopGroup": "まふまふ",
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "jpopGroup": "まふまふ"
   },
   {
     "number": "28722",
@@ -20885,9 +20861,7 @@ window.FLYLIST_SONGS = [
       "애프터 더 레인",
       "60시리즈 이상"
     ],
-    "jpopGroup": "まふまふ",
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "jpopGroup": "まふまふ"
   },
   {
     "number": "68222",
@@ -20902,9 +20876,7 @@ window.FLYLIST_SONGS = [
       "소라루",
       "애프터 더 레인"
     ],
-    "jpopGroup": "まふまふ",
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "jpopGroup": "まふまふ"
   },
   {
     "number": "68072",
@@ -20919,9 +20891,7 @@ window.FLYLIST_SONGS = [
       "HoneyWorks",
       "허니웍스",
       "60시리즈 이상"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28921",
@@ -20932,9 +20902,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "天月",
     "tagKo": "아마츠키",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "tags": []
   },
   {
     "number": "68093",
@@ -20949,9 +20917,7 @@ window.FLYLIST_SONGS = [
       "드라마 OST",
       "해시태그",
       "60시리즈 이상"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "68949",
@@ -20962,9 +20928,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "天月",
     "tagKo": "아마츠키",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "tags": []
   },
   {
     "number": "28659",
@@ -20980,9 +20944,7 @@ window.FLYLIST_SONGS = [
       "OP",
       "96네코"
     ],
-    "jpopGroup": "96猫",
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "jpopGroup": "96猫"
   },
   {
     "number": "28390",
@@ -21000,9 +20962,7 @@ window.FLYLIST_SONGS = [
       "희망의 학원과 절망의 고교생",
       "60시리즈 이상"
     ],
-    "jpopGroup": "スズム",
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "jpopGroup": "スズム"
   },
   {
     "number": "68858",
@@ -21018,9 +20978,7 @@ window.FLYLIST_SONGS = [
       "OST",
       "이토 카시타로우"
     ],
-    "jpopGroup": "伊東歌詞太郎",
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "jpopGroup": "伊東歌詞太郎"
   },
   {
     "number": "68705",
@@ -21033,9 +20991,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "우라타누키",
     "tags": [
       "우라시마사카타센"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26270",
@@ -21050,9 +21006,7 @@ window.FLYLIST_SONGS = [
       "아크",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26677",
@@ -21066,9 +21020,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26671",
@@ -21083,9 +21035,7 @@ window.FLYLIST_SONGS = [
       "돌바닥의 붉은 샤이탄",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26420",
@@ -21099,9 +21049,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26401",
@@ -21116,9 +21064,7 @@ window.FLYLIST_SONGS = [
       "스타더스트",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26298",
@@ -21132,9 +21078,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28327",
@@ -21149,9 +21093,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26857",
@@ -21166,9 +21108,7 @@ window.FLYLIST_SONGS = [
       "화염",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26281",
@@ -21184,9 +21124,7 @@ window.FLYLIST_SONGS = [
       "Moulin Rouge",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26786",
@@ -21200,9 +21138,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "27064",
@@ -21216,9 +21152,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26279",
@@ -21233,9 +21167,7 @@ window.FLYLIST_SONGS = [
       "일드",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26297",
@@ -21250,9 +21182,7 @@ window.FLYLIST_SONGS = [
       "澪音の世界",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26812",
@@ -21267,9 +21197,7 @@ window.FLYLIST_SONGS = [
       "side E",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "27645",
@@ -21283,9 +21211,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28180",
@@ -21300,9 +21226,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26808",
@@ -21318,9 +21242,7 @@ window.FLYLIST_SONGS = [
       "Thanatos",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28340",
@@ -21336,9 +21258,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28994",
@@ -21353,9 +21273,7 @@ window.FLYLIST_SONGS = [
       "11문자의 전언",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28349",
@@ -21370,9 +21288,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28355",
@@ -21388,9 +21304,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "68189",
@@ -21405,9 +21319,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "68205",
@@ -21422,9 +21334,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28629",
@@ -21440,9 +21350,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28387",
@@ -21458,9 +21366,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26814",
@@ -21475,9 +21381,7 @@ window.FLYLIST_SONGS = [
       "새크리파이스",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26938",
@@ -21491,9 +21395,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28339",
@@ -21509,9 +21411,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26905",
@@ -21525,9 +21425,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "26875",
@@ -21541,9 +21439,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28413",
@@ -21558,9 +21454,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28391",
@@ -21575,9 +21469,7 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-27"
+    ]
   },
   {
     "number": "28414",
@@ -21592,8 +21484,44 @@ window.FLYLIST_SONGS = [
       "60시리즈 이상",
       "Revo",
       "사호"
+    ]
+  },
+  {
+    "number": "71900",
+    "titleKo": "귀귀·강강술래",
+    "titleOriginal": "귀귀·강강술래",
+    "artist": "AnythingBecomeMoe(Feat.Kasane Teto,GUMI,오토마치우나)",
+    "tag": "AnythingBecomeMoe",
+    "category": "보카로",
+    "group": "AnythingBecomeMoe",
+    "tagKo": "뭐든지모에화",
+    "tags": [
+      "ABM",
+      "카사네 테토",
+      "구미",
+      "오토마치 우나"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
+  },
+  {
+    "number": "74208",
+    "titleKo": "THE BADDEST",
+    "titleOriginal": "THE BADDEST",
+    "artist": "i-dle(아이들) 외 4명",
+    "tag": "K/DA",
+    "category": "버츄얼 아티스트",
+    "group": "K/DA",
+    "tagKo": "케이디에이",
+    "tags": [
+      "리그 오브 레전드",
+      "League of Legends OST",
+      "미연",
+      "소연",
+      "Bea Miller",
+      "Wolftyla"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-28"
   }
 ];
