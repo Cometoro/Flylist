@@ -309,6 +309,7 @@ window.FLYLIST_READINGS = {
   "28391": ["アサマデハロウィン", "아사마데하로윈", "asamadeharowin"],
   "28393": ["chikyuusaigonokokuhakuwo", "치큐우사이고노코쿠하쿠오", "チキュウサイゴノコクハクヲ", "chikyuusaigonokokuhakuo"],
   "28397": ["tennojaku", "텐노자쿠", "テンノジャク"],
+  "28401": ["セイシュンキョウソウキョク", "세이슌쿄우소우쿄쿠", "세이슌쿄소쿄쿠", "세이슌쿄오소오쿄쿠", "seishunkyousoukyoku", "seishunkyosokyoku"],
   "28402": ["hatsunemikunoshoushitsudeadend", "하츠네미쿠노쇼우시츠DeadEnd", "ハツネミクノショウシツDeadEnd", "hatsunemikunoshoshitsudeadend", "하츠네미쿠노쇼시츠DeadEnd"],
   "28413": ["オリノナカノハコニワ", "오리노나카노하코니와", "orinonakanohakoniwa"],
   "28414": ["オリノナカノハナ", "오리노나카노하나", "orinonakanohana"],
@@ -686,6 +687,7 @@ window.FLYLIST_READINGS = {
   "52853": ["douseshinunara", "도우세시누나라", "ドウセシヌナラ", "doseshinunara", "도세시누나라"],
   "52856": ["apuriori", "아푸리오리", "アプリオリ"],
   "52857": ["watashi", "와타시", "ワタシ"],
+  "52858": ["ヒトリゴト", "히토리고토", "hitorigoto"],
   "52860": ["birimirion", "비리미리온"],
   "52862": ["michiteyuku", "미치테유쿠", "ミチテユク"],
   "52876": ["insomunia", "인소무니아"],
@@ -1093,6 +1095,7 @@ window.FLYLIST_READINGS = {
   "68938": ["ドウカセン", "도우카센", "도카센", "doukasen", "dokasen"],
   "68940": ["hananinatte", "하나니낫테", "ハナニナッテ", "하나니나테"],
   "68949": ["ルマルソルシエ", "루마루소루시에", "rumarusorushie"],
+  "68951": ["イクオクコウネン", "이쿠오쿠코우넨", "이쿠오쿠코넨", "ikuokukounen", "ikuokukonen"],
   "68953": ["haru", "하루", "ハル"],
   "68956": ["matsuri", "마츠리", "マツリ"],
   "68957": ["watashinoringo", "와타시노린고", "ワタシノリンゴ"],
@@ -1167,5 +1170,8 @@ window.FLYLIST_READINGS = {
   "90281": ["kemuritoburuu", "케무리토부루", "ケムリトブルー", "kemuritoburu"],
   "90282": ["aposuteriori", "아포스테리오리", "アポステリオリ"],
   "90283": ["コイノマエナラエ", "코이노마에나라에", "koinomaenarae"],
-  "90285": ["クリスマスイブ", "쿠리스마스이부", "쿠리스마스이브", "kurisumasuibu"]
+  "90285": ["クリスマスイブ", "쿠리스마스이부", "쿠리스마스이브", "kurisumasuibu"],
+  "90286": ["デキッコナイヲヤラナクチャ", "데킷코나이오야라나쿠차", "데킷코나이오야라나쿠챠", "dekikkonaioyaranakucha", "dekikkonaiwoyaranakucha"],
+  "90289": ["キミガトビオリルノナラ", "키미가토비오리루노나라", "kimigatobiorirunonara"],
+  "90293": ["バブル", "바부루", "baburu"]
 };

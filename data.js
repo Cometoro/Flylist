@@ -21500,9 +21500,7 @@ window.FLYLIST_SONGS = [
       "카사네 테토",
       "구미",
       "오토마치 우나"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-28"
+    ]
   },
   {
     "number": "74208",
@@ -21520,8 +21518,124 @@ window.FLYLIST_SONGS = [
       "소연",
       "Bea Miller",
       "Wolftyla"
+    ]
+  },
+  {
+    "number": "90286",
+    "titleKo": "안 될 것 같아도 해야만 해",
+    "titleOriginal": "できっこないを やらなくちゃ",
+    "artist": "サンボマスター",
+    "tag": "サンボマスター",
+    "category": "J-POP",
+    "group": "サンボマスター",
+    "tagKo": "삼보마스터",
+    "tags": [
+      "Sambomaster",
+      "닛산 세레나 CM"
     ],
     "updateType": "new",
-    "updatedAt": "2026-12-28"
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "number": "90289",
+    "titleKo": "네가 뛰어내린다면",
+    "titleOriginal": "君が飛び降りるのなら",
+    "artist": "Omoi(Feat.初音ミク)",
+    "tag": "Omoi",
+    "category": "보카로",
+    "group": "Omoi",
+    "tagKo": "오모이",
+    "tags": [
+      "하츠네 미쿠"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "number": "90293",
+    "titleKo": "버블",
+    "titleOriginal": "バブル - Bubble",
+    "artist": "tuki.",
+    "tag": "tuki.",
+    "category": "J-POP",
+    "group": "tuki.",
+    "tagKo": "츠키",
+    "tags": [],
+    "updateType": "new",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "number": "28401",
+    "titleKo": "청춘광소곡",
+    "titleOriginal": "青春狂騒曲",
+    "artist": "サンボマスター",
+    "tag": "サンボマスター",
+    "category": "애니메이션",
+    "group": "NARUTO 시리즈",
+    "tagKo": "삼보마스터",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "나루토",
+      "60시리즈 이상",
+      "청춘 광상곡",
+      "Sambomaster"
+    ],
+    "jpopGroup": "サンボマスター",
+    "updateType": "new",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "number": "68951",
+    "titleKo": "수억 광년",
+    "titleOriginal": "幾億光年",
+    "artist": "Omoinotake",
+    "tag": "Omoinotake",
+    "category": "J-POP",
+    "group": "Omoinotake",
+    "tagKo": "오모이노타케",
+    "tags": [
+      "Eye Love You",
+      "아이 러브 유",
+      "드라마 OST"
+    ],
+    "updateType": "new",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "number": "52858",
+    "titleKo": "혼잣말",
+    "titleOriginal": "ひとりごと",
+    "artist": "Omoinotake",
+    "tag": "Omoinotake",
+    "category": "애니메이션",
+    "group": "약사의 혼잣말",
+    "tagKo": "오모이노타케",
+    "tags": [
+      "애니메이션",
+      "ED",
+      "약사의 혼잣말 2기"
+    ],
+    "jpopGroup": "Omoinotake",
+    "updateType": "new",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "number": "52839",
+    "titleKo": "EVERBLUE",
+    "titleOriginal": "EVERBLUE",
+    "artist": "Omoinotake",
+    "tag": "Omoinotake",
+    "category": "애니메이션",
+    "group": "블루 피리어드",
+    "tagKo": "오모이노타케",
+    "tags": [
+      "애니메이션",
+      "OP",
+      "에버블루"
+    ],
+    "jpopGroup": "Omoinotake",
+    "updateType": "new",
+    "updatedAt": "2026-12-30"
   }
 ];
