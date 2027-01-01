@@ -1173,5 +1173,7 @@ window.FLYLIST_READINGS = {
   "90285": ["クリスマスイブ", "쿠리스마스이부", "쿠리스마스이브", "kurisumasuibu"],
   "90286": ["デキッコナイヲヤラナクチャ", "데킷코나이오야라나쿠차", "데킷코나이오야라나쿠챠", "dekikkonaioyaranakucha", "dekikkonaiwoyaranakucha"],
   "90289": ["キミガトビオリルノナラ", "키미가토비오리루노나라", "kimigatobiorirunonara"],
-  "90293": ["バブル", "바부루", "baburu"]
+  "90293": ["バブル", "바부루", "baburu"],
+  "90295": ["マーシャルマキシマイザー", "마아샤루마키시마이자아", "마샤루마키시마이자", "maasharumakishimaizaa", "masharumakishimaiza"],
+  "90300": ["シンデレラ", "신데레라", "shinderera"]
 };

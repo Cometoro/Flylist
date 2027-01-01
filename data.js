@@ -21532,9 +21532,7 @@ window.FLYLIST_SONGS = [
     "tags": [
       "Sambomaster",
       "닛산 세레나 CM"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-30"
+    ]
   },
   {
     "number": "90289",
@@ -21547,9 +21545,7 @@ window.FLYLIST_SONGS = [
     "tagKo": "오모이",
     "tags": [
       "하츠네 미쿠"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-30"
+    ]
   },
   {
     "number": "90293",
@@ -21560,9 +21556,7 @@ window.FLYLIST_SONGS = [
     "category": "J-POP",
     "group": "tuki.",
     "tagKo": "츠키",
-    "tags": [],
-    "updateType": "new",
-    "updatedAt": "2026-12-30"
+    "tags": []
   },
   {
     "number": "28401",
@@ -21581,9 +21575,7 @@ window.FLYLIST_SONGS = [
       "청춘 광상곡",
       "Sambomaster"
     ],
-    "jpopGroup": "サンボマスター",
-    "updateType": "new",
-    "updatedAt": "2026-12-30"
+    "jpopGroup": "サンボマスター"
   },
   {
     "number": "68951",
@@ -21598,9 +21590,7 @@ window.FLYLIST_SONGS = [
       "Eye Love You",
       "아이 러브 유",
       "드라마 OST"
-    ],
-    "updateType": "new",
-    "updatedAt": "2026-12-30"
+    ]
   },
   {
     "number": "52858",
@@ -21616,9 +21606,7 @@ window.FLYLIST_SONGS = [
       "ED",
       "약사의 혼잣말 2기"
     ],
-    "jpopGroup": "Omoinotake",
-    "updateType": "new",
-    "updatedAt": "2026-12-30"
+    "jpopGroup": "Omoinotake"
   },
   {
     "number": "52839",
@@ -21634,8 +21622,53 @@ window.FLYLIST_SONGS = [
       "OP",
       "에버블루"
     ],
-    "jpopGroup": "Omoinotake",
+    "jpopGroup": "Omoinotake"
+  },
+  {
+    "number": "71895",
+    "titleKo": "작별 카운트다운",
+    "titleOriginal": "작별 카운트다운",
+    "artist": "WyvernP(와이번P)(Feat.Uni)",
+    "tag": "WyvernP",
+    "category": "보카로",
+    "group": "WyvernP",
+    "tagKo": "와이번P",
+    "tags": [
+      "유니"
+    ],
     "updateType": "new",
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "number": "90295",
+    "titleKo": "마셜 맥시마이저",
+    "titleOriginal": "マーシャル・ マキシマイザー",
+    "artist": "柊マグネタイト(Feat.可不)",
+    "tag": "柊マグネタイト",
+    "category": "보카로",
+    "group": "柊マグネタイト",
+    "tagKo": "히이라기 마그네타이트",
+    "tags": [
+      "카후",
+      "마샬 맥시마이저",
+      "Marshall Maximizer"
+    ],
+    "updateType": "new",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "number": "90300",
+    "titleKo": "신데렐라",
+    "titleOriginal": "シンデレラ",
+    "artist": "Mrs. GREEN APPLE",
+    "tag": "Mrs. GREEN APPLE",
+    "category": "J-POP",
+    "group": "Mrs. GREEN APPLE",
+    "tagKo": "미세스 그린 애플",
+    "tags": [
+      "Cinderella"
+    ],
+    "updateType": "new",
+    "updatedAt": "2027-01-01"
   }
 ];
